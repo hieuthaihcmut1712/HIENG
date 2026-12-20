@@ -20,6 +20,48 @@ services:
       timeout: 5s
       retries: 5
 
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: hieng_backend
+    restart: unless-stopped
+    ports:
+      - "8081:8080"
+    env_file:
+      - .env
+    environment:
+      # Override DB_URL from .env so container connects to service "postgres"
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${DB_NAME:-vocabulary_db}
+      SPRING_DATASOURCE_USERNAME: ${DB_USERNAME:-postgres}
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:-123456}
+    volumes:
+      - ./backend:/app
+      - hieng_m2:/root/.m2
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - hieng_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: hieng_frontend
+    restart: unless-stopped
+    ports:
+      - "5174:5173"
+    environment:
+      VITE_API_TARGET: http://backend:8080
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    networks:
+      - hieng_net
+
 networks:
   hieng_net:
     driver: bridge
@@ -27,3 +69,4 @@ networks:
 volumes:
   vocabulary_pgdata:
     external: true
+  hieng_m2:
