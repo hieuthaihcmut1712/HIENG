@@ -1,8 +1,22 @@
+### Backend (Java / Spring Boot / Maven) ###
 HELP.md
 target/
-.mvn/wrapper/maven-wrapper.jar
+**/.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+
+### Frontend (Node.js / React / Vite / Next.js) ###
+node_modules/
+dist/
+.next/
+out/
+coverage/
+.vite/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
 ### Environment & Secrets ###
 .env

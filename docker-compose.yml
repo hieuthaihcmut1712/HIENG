@@ -1,0 +1,29 @@
+services:
+  postgres:
+    # Giữ postgres:latest + /var/lib/postgresql để tương thích với volume cũ vocabulary_pgdata
+    image: postgres:latest
+    container_name: hieng_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-vocabulary_db}
+      POSTGRES_USER: ${DB_USERNAME:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-123456}
+    ports:
+      - "5432:5432"
+    volumes:
+      - vocabulary_pgdata:/var/lib/postgresql
+    networks:
+      - hieng_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 4s
+      timeout: 5s
+      retries: 5
+
+networks:
+  hieng_net:
+    driver: bridge
+
+volumes:
+  vocabulary_pgdata:
+    external: true
