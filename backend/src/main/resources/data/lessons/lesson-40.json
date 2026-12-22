@@ -1,0 +1,635 @@
+{
+  "lessonId": 40,
+  "title": "Car Rentals",
+  "audioUrl": "/api/exercises/lessons/40/audio",
+  "photoUrl": "/images/lessons/lesson-40.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "busy",
+      "coincided",
+      "confusing",
+      "contacted",
+      "disappointment",
+      "intended",
+      "license",
+      "nervous",
+      "optional",
+      "tempted",
+      "thrill",
+      "tier"
+    ],
+    "passage": "Many travelers taking a driving vacation simply rent a car. Yoko called ahead to rent a car at her vacation destination. Although she was {{1}} to book a car once she arrived at her destination, Yoko was {{2}} about not having a reservation. Her vacation {{3}} with a holiday, so she knew many other people would also be renting cars. Yoko wanted to avoid the {{4}} of finding that a car was not available at this {{5}} travel time. There are a lot of car rental firms, so Yoko {{6}} several of them to compare rates and requirements. At each company she called, she learned she would need a valid driver's {{7}} and a major credit card to rent a car. Yoko found the many different rates for renting cars {{8}}. Some companies offered substantial discounts provided that the car was reserved for a certain number of days. One company offered her a great daily rate, but it was based on a threeday rental. Since she only {{9}} to rent the car for two days, the discount did not apply to her. Also, the base price did not cover {{10}} costs, like collision insurance or gas refills. Another factor influencing the rate was the type of car. Rentals are based on a {{11}} price system. The more luxurious or sporty, or the larger the car, the higher the daily rate. Since Yoko needed only a small reliable car, she found a reasonable rate— although she would have liked the {{12}} of driving a convertible!",
+    "answers": {
+      "1": "tempted",
+      "2": "nervous",
+      "3": "coincided",
+      "4": "disappointment",
+      "5": "busy",
+      "6": "contacted",
+      "7": "license",
+      "8": "confusing",
+      "9": "intended",
+      "10": "optional",
+      "11": "tier",
+      "12": "thrill"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/40/audio",
+      "photoUrl": "/images/lessons/lesson-40.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who is the man speaking with?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "An insurance agent"
+            },
+            {
+              "letter": "B",
+              "text": "A police officer"
+            },
+            {
+              "letter": "C",
+              "text": "Another customer"
+            },
+            {
+              "letter": "D",
+              "text": "A car rental agent"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How much does insurance cost?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "$4"
+            },
+            {
+              "letter": "B",
+              "text": "$9"
+            },
+            {
+              "letter": "C",
+              "text": "$13"
+            },
+            {
+              "letter": "D",
+              "text": "$30"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How will the man pay?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Cash"
+            },
+            {
+              "letter": "B",
+              "text": "Check"
+            },
+            {
+              "letter": "C",
+              "text": "Credit card"
+            },
+            {
+              "letter": "D",
+              "text": "Money order. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the audience for this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "People who work in travel agencies"
+            },
+            {
+              "letter": "B",
+              "text": "People who rent cars locally"
+            },
+            {
+              "letter": "C",
+              "text": "People who work in car rental agencies"
+            },
+            {
+              "letter": "D",
+              "text": "People who travel to other countries"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When should a traveler get an international driver's license?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "After arriving in another country"
+            },
+            {
+              "letter": "B",
+              "text": "After contacting a local rental agency"
+            },
+            {
+              "letter": "C",
+              "text": "Before leaving on a trip"
+            },
+            {
+              "letter": "D",
+              "text": "When signing a car rental contract"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What should a traveler do when picking up a rental car?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Look for damage"
+            },
+            {
+              "letter": "B",
+              "text": "Sign a check"
+            },
+            {
+              "letter": "C",
+              "text": "Drive it right away"
+            },
+            {
+              "letter": "D",
+              "text": "Make an appointment"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) He's disappointed in the movie.\n(B) He's showing his driver's license.\n(C) He's contacting the agency to rent a car.\n(D) He's tempted to have more cake.\nPart 2: Question—Response\nNumber 2.\nIs collision insurance optional with a rental car?\nNo, we haven't yet made a decision.\n(B) Yes, but we recommend you get it.\n(C) We hope to rent a luxury car.\nNumber 3.\nHow many car rental agencies have you contacted?\n(A) We asked for a compact car.\n(B) I've only called two or three.\n(C) Each agency has its own contract.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation,\n[WI Would you like collision insurance on your rental\ncar? It's optional, though we do recommend it.\n[M] I doubt that we'll have an accident, but I'd feel less\nnervous with the insurance.\n[WI No one ever intends to have an accident, of course,\nbut most customers opt for the insurance when they rent\nfrom us. Let me just check the price .... 0K, the cost\nof insurance for this car is just thirty dollars.\n[M] Fine. Here's my credit card. You can charge\neverything on that.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nIf you are traveling to another country and intend to rent\na car while there, there are several things to do before\nyou ieave. First, get an international driver's license.\nThen contact your local car rental agency to find out if\nthey have offices abroad. If so, you can arrange to rent\nyour car through them and avoid the confusion of\nsigning a contract in a foreign language. This way, when\nyou arrive and pick up your car, you won't be\ndisappointed. It is tempting when you pick up your rental\ncar to jump right in and drive away. Don't do this. First,\ncheck the car carefully for signs of damage. If you see\nany, point them out to the agent. You don't want to have\nto pay for damage that you didn't cause."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The constant road repair work made driving through the city",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "confuse"
+            },
+            {
+              "letter": "B",
+              "text": "confuses"
+            },
+            {
+              "letter": "C",
+              "text": "confusion"
+            },
+            {
+              "letter": "D",
+              "text": "confusing"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I don't think it is a _____ that the special discount rate for renting a car expires right before the holiday weekend",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "coincidental"
+            },
+            {
+              "letter": "B",
+              "text": "coincidentally"
+            },
+            {
+              "letter": "C",
+              "text": "coincidence"
+            },
+            {
+              "letter": "D",
+              "text": "coincide"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It was _____ to discover that the car rental company had only compact cars available",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "disappointing"
+            },
+            {
+              "letter": "B",
+              "text": "disappointed"
+            },
+            {
+              "letter": "C",
+              "text": "disappointment"
+            },
+            {
+              "letter": "D",
+              "text": "disappoints"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Our _____ is to rent a comfortable car and spend several weeks driving through the mountains",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "intent"
+            },
+            {
+              "letter": "B",
+              "text": "intently"
+            },
+            {
+              "letter": "C",
+              "text": "intention"
+            },
+            {
+              "letter": "D",
+              "text": "intend"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Tito _____ drove the rental car through the crowded garage following the signs to the car rental return location",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "nerve"
+            },
+            {
+              "letter": "B",
+              "text": "nervousness"
+            },
+            {
+              "letter": "C",
+              "text": "nervous"
+            },
+            {
+              "letter": "D",
+              "text": "nervously"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The new car rental company _____ me to try them by offering a discount coupon toward my next rental",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "tempted"
+            },
+            {
+              "letter": "B",
+              "text": "tempting"
+            },
+            {
+              "letter": "C",
+              "text": "temptation"
+            },
+            {
+              "letter": "D",
+              "text": "temptress"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Are you looking for a reliable rental car? Look no more.\nRiverton Rent-a-Car offers the most reliable and economical rental cars in town.\nYou are sure to find the car you want at Riverton Rent-a-Car. We have several tiers of cars, from budget to luxury.\nOur rates start at $19.99 daily for a compact car, with several ______(16)______ available including two-door and four-door\nsedans and hatchbacks.\nHave you always wanted to experience the _I_Z_ of driving a luxury sports car? Live your dream by renting a sports\ncar from Riverton Rent-a-Car. Daily and weekly rates are available. Contact us to find out more.\nRent a car from Riverton Rent-a-Car. You wont —I.E.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "optics"
+              },
+              {
+                "letter": "B",
+                "text": "options"
+              },
+              {
+                "letter": "C",
+                "text": "optimists"
+              },
+              {
+                "letter": "D",
+                "text": "opticians"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "thrill"
+              },
+              {
+                "letter": "B",
+                "text": "thriller"
+              },
+              {
+                "letter": "C",
+                "text": "thrilled"
+              },
+              {
+                "letter": "D",
+                "text": "thrilling"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "disappoint"
+              },
+              {
+                "letter": "B",
+                "text": "disappointed"
+              },
+              {
+                "letter": "C",
+                "text": "be disappointed"
+              },
+              {
+                "letter": "D",
+                "text": "are disappointed"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "254 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following article.\nWill your next trip involve a rental car? With a little careful planning, you can prevent some common headaches. If your travel plans coincide with\na holiday, you need to plan well ahead of tiJne. Car\nrental agencies are very busy at such times, and you\nwon't be guaranteed a car unless you make your\nreservation well in advance. Contact the car rental\nagency and specify the länd of car you want and the\ndates you will need it. It's a good idea to call the\nagency again shortly before you begin your trip to\nconfirm your reservation. This is the best way to\navoid disappointment.\nAnother common problem that car renters face is\nextra charges. Some agencies add charges for\noptions without letting the renter know about\nthem. Sometimes renters aren't aware of this until\nthey receive their credit card bill. Read the contract carefully before you sign it to make sure that\nyou are paying only for what you requested. And\ndon't be tempted to pay for things you don't need.\nIt might be fun to drive a large, luxury car, but if\nyou are traveling alone and are on a budget, it\nprobably isn't worth paying for such a car."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is the audience for this article?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Car rental agents"
+              },
+              {
+                "letter": "B",
+                "text": "Travel agents"
+              },
+              {
+                "letter": "C",
+                "text": "Car renters"
+              },
+              {
+                "letter": "D",
+                "text": "Car owners"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is a problem for holiday travelers?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Businesses are closed"
+              },
+              {
+                "letter": "B",
+                "text": "Rental agencies are very busy"
+              },
+              {
+                "letter": "C",
+                "text": "Rental rates go up"
+              },
+              {
+                "letter": "D",
+                "text": "People get headaches"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How can a car renter avoid paying extra charges?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Read the contract"
+              },
+              {
+                "letter": "B",
+                "text": "Confirm reservations"
+              },
+              {
+                "letter": "C",
+                "text": "Pay with a credit card"
+              },
+              {
+                "letter": "D",
+                "text": "Make a budget"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word disappointment in the first paragraph, line 12 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "expense"
+              },
+              {
+                "letter": "B",
+                "text": "disagreement"
+              },
+              {
+                "letter": "C",
+                "text": "cancellation"
+              },
+              {
+                "letter": "D",
+                "text": "unhappiness"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word options in the second paragraph, line 3 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "features"
+              },
+              {
+                "letter": "B",
+                "text": "choices"
+              },
+              {
+                "letter": "C",
+                "text": "purchases"
+              },
+              {
+                "letter": "D",
+                "text": "customers"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

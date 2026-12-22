@@ -1,0 +1,635 @@
+{
+  "lessonId": 41,
+  "title": "Movies",
+  "audioUrl": "/api/exercises/lessons/41/audio",
+  "photoUrl": "/images/lessons/lesson-41.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "attain",
+      "combines",
+      "continues",
+      "descriptions",
+      "disperse",
+      "entertaining",
+      "influence",
+      "range",
+      "released",
+      "represent",
+      "separate",
+      "successive"
+    ],
+    "passage": "The popularity of the movies began early in the 20th century and {{1}} BLANK _____ today. People of all ages find movies {{2}} Movies are a worldwide phenomenon, as the internationalism of movie distribution has helped to {{3}} ideas around the globe. One movie can quickly {{4}} other movies. But why are movies so popular? Movies are a kind of storytelling. They try to describe an idea or record an observation about our culture. These {{5}} are recorded using moving visual images. Some movies portray the situation accurately and realistically, whereas other movies find visual symbols to {{6}} those situations. On the most simple level, movies are a succession of moving images. These {{7}} images are captured on film. Directors film a wide {{8}} of shots—long, medium, and close up—to create a visual composition. The visual images, along with plot, characterization, and sound, produce the desired narrative. The shots are joined together in any number of combinations in a process called editing. Making a film js a massive, complex, and expensive task that {{9}} art and business. Making a movie involves the talents of hundreds, and sometimes thousands, of artists, producers, and business people. It can take months, even years, for a film to be {{10}} into a movie theater. Like a novel, a movie is not just a story, but a story told a certain way. A film director may want to make a movie that tells a meaningful story or one that is primarily entertaining, and will use different filming techniques to {{11}} that goal. It is impossible to {{12}} what is told in a movie from how it is told. A director's artistic vision can range from improvised to carefully controlled. Think about the complexity of a movie the next time you one.",
+    "answers": {
+      "1": "continues",
+      "2": "entertaining",
+      "3": "disperse",
+      "4": "influence",
+      "5": "descriptions",
+      "6": "represent",
+      "7": "successive",
+      "8": "range",
+      "9": "combines",
+      "10": "released",
+      "11": "attain",
+      "12": "separate"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/41/audio",
+      "photoUrl": "/images/lessons/lesson-41.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What are the speakers discussing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The lighting in the theater"
+            },
+            {
+              "letter": "B",
+              "text": "The price of entertainment"
+            },
+            {
+              "letter": "C",
+              "text": "Shows on television"
+            },
+            {
+              "letter": "D",
+              "text": "An actor's acting style"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What type of movie does the woman prefer?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Comedy"
+            },
+            {
+              "letter": "B",
+              "text": "Drama"
+            },
+            {
+              "letter": "C",
+              "text": "Mystery"
+            },
+            {
+              "letter": "D",
+              "text": "Documentary"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How many movies has the actor made this year?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "One"
+            },
+            {
+              "letter": "B",
+              "text": "Two"
+            },
+            {
+              "letter": "C",
+              "text": "Three"
+            },
+            {
+              "letter": "D",
+              "text": "Ten. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is Ms. Moreno?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A director"
+            },
+            {
+              "letter": "B",
+              "text": "An actress"
+            },
+            {
+              "letter": "C",
+              "text": "A movie producer"
+            },
+            {
+              "letter": "D",
+              "text": "A movie reviewer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What will Ms. Moreno do next week?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She witl attend a performance"
+            },
+            {
+              "letter": "B",
+              "text": "She will start a trip around the world"
+            },
+            {
+              "letter": "C",
+              "text": "She will be interviewed"
+            },
+            {
+              "letter": "D",
+              "text": "She will start a new career"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the movie be released?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Next month"
+            },
+            {
+              "letter": "B",
+              "text": "In several weeks"
+            },
+            {
+              "letter": "C",
+              "text": "Next year"
+            },
+            {
+              "letter": "D",
+              "text": "In several years"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) There are four separate movie posters on\nthe wall.\n(B) The film description is read to the\nmoviegoers.\n(C) The pedestrians are being entertained.\n(D) The fans are continuing to buy tickets.\nPart 2: Question—Response\nNumber 2.\nWhen will the movie be released?\n(A) It'll be reviewed in next Friday's paper.\n(B) It'll be over in about 30 minutes.\n(C) It'll be in theaters next month.\nNumber 3.\nHow would you describe that movie?\n(A) It was the most romantic film I've ever seen.\n(B) I'd move it over here.\n(C) We decided it together.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WJ Sam Peterson is one of my favorite actors. I\nthought his latest movie was even more entertaining\nthan his previous ones. It's easy to see how he's been\ninfluenced by situation comedies on television.\n[M] He certainly has developed a broader range of\nstyles over the past two years.\n[W] Yes, though I prefer him in his recent comedies\nmore than in his earlier movies. I guess I just like\ncomedy movies more than dramas or mysteries. I like to\nlaugh.\n[MI I think he's brilliant in all his movies, and I have no\ndoubt that his success will continue. He's already made\nthree movies this year, and another will be released\nbefore the end of this month.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nOn next week's show we'll interview a big name in the\nentertainment industry, Maria Moreno. Ms. Moreno's\ncombined beauty and talent have made her popular\neverywhere. She's attained worldwide fame over the last\nseveral years through her outstanding performances in\nseveral hit movies. Her impressive acting abilities range\nfrom the comedic to the dramatic. Ms. Moreno will\ndescribe for us her latest movie, which has recently\nfinished production and will be released next month.\nWe'll also talk about the directors and feltow actors who\nhave influenced her career."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Do you think this actor will _____ the heights of his famous father?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "attain"
+            },
+            {
+              "letter": "B",
+              "text": "attaining"
+            },
+            {
+              "letter": "C",
+              "text": "attainable"
+            },
+            {
+              "letter": "D",
+              "text": "attainment"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "A sequel is a _____ of a story set in motion by a previous film",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "continuity"
+            },
+            {
+              "letter": "B",
+              "text": "continuing"
+            },
+            {
+              "letter": "C",
+              "text": "continuation"
+            },
+            {
+              "letter": "D",
+              "text": "continues"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Each director has a uniquely _____ style of storytelling",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "descriptive"
+            },
+            {
+              "letter": "B",
+              "text": "describe"
+            },
+            {
+              "letter": "C",
+              "text": "description"
+            },
+            {
+              "letter": "D",
+              "text": "descriptively"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "_____ is one of the fastest growing sectors of the economy",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Entertained"
+            },
+            {
+              "letter": "B",
+              "text": "Entertainment"
+            },
+            {
+              "letter": "C",
+              "text": "Entertain"
+            },
+            {
+              "letter": "D",
+              "text": "Entertainingly"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We were impressed by the director's _____ of the conflict between good and evil",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "representative"
+            },
+            {
+              "letter": "B",
+              "text": "represented"
+            },
+            {
+              "letter": "C",
+              "text": "represents"
+            },
+            {
+              "letter": "D",
+              "text": "representation"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The actors left the hotel _____ in order to avoid attracting a lot of attention",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "separate"
+            },
+            {
+              "letter": "B",
+              "text": "separately"
+            },
+            {
+              "letter": "C",
+              "text": "separation"
+            },
+            {
+              "letter": "D",
+              "text": "separating"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "The Silver Screen Movie House is a new entertainment option in the downtown area. The Silver Screen is not your\ntypical movie house. It combines a movie theater with a coffeehouse, so that patrons can relu with coffee and snacks\nwhile they enjoy the show. In addition to a menu of delicious homemade sandwiches and tempting pastries, the Silver\nScreen offers a 16 of movies to suit all tastes. Everything from comedy to drama to action js on their schedule.\nPrices are reasonable, and frequent customers can take advantage of the ticket special. A booklet of five tickets for\nthe price of four is available, or individual tickets can be bought _I_Z_ for each show. The place tends to fill up for\nthe evening show, but if you like quiet, you can stay later. The crowds _l_a_ when the last movie is over, but the\ncafé stays open until 1 A.M., so night owls can enjoy a quiet cup of coffee into the wee hours. We predict that the\nSilver Screen will soon attain the status of one of the most popular entertainment venues in the city.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "ridge"
+              },
+              {
+                "letter": "B",
+                "text": "rage"
+              },
+              {
+                "letter": "C",
+                "text": "rouge"
+              },
+              {
+                "letter": "D",
+                "text": "range"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "separate"
+              },
+              {
+                "letter": "B",
+                "text": "separator"
+              },
+              {
+                "letter": "C",
+                "text": "separately"
+              },
+              {
+                "letter": "D",
+                "text": "separation"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "remain"
+              },
+              {
+                "letter": "B",
+                "text": "settle"
+              },
+              {
+                "letter": "C",
+                "text": "converge"
+              },
+              {
+                "letter": "D",
+                "text": "disperse"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "262 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following movie review and e-mail message.\nTo: Madeline Wrightwood\nThe newly released romantic comedy, West Wind,\nFrom: Dan Green\nopens this week at the State. Street Cinema. The\nSubject: Let's go to the movies\ncombination of a great script with superb acting\ntalent results in a movie that you won't soon forget.\nHi Maddy,\nThe show is entertaining from start to finish, and\nyou'll still be laughing when you leave the theater.\nDid you see the review in todays paper of West Wind?\nIf you've been bored to tears by movies recently,\nI think it's worth seeing. T don't usually go for\ndon't give up on the cinema yet. Give West Wind a\nromances, but you know how I love comedies, and the\nfry. You're sure to love it.\ndescription of this one sounds really good. There's also\nan action movie playing next door, but I know you\nWest Wind continues at the State Street Cinema\ndon't like that kind of movie, and I don't really, either.\nthrough next week with shows at 5:15, 7:00, and\n9:15 nightly,\nI can't leave work before 5:15, so we should go to the\nsecond show. I'd like to invite you to have dinner\naftervvards. I can make reservations at that restaurant\nyou like for 9:00. We should make it there by then easily. Since we'll each be coming from work, we'll have\nto arrive at the theater separately. If you get there\nfirst, would you mind getting the tickets? Thanks. See\nyou tonight.\nDan"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the reviewer's opinion of the movie?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It's sad"
+              },
+              {
+                "letter": "B",
+                "text": "It's boring"
+              },
+              {
+                "letter": "C",
+                "text": "It's funny"
+              },
+              {
+                "letter": "D",
+                "text": "It's forgettable"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What kind of movie does Dan like?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Action"
+              },
+              {
+                "letter": "B",
+                "text": "Comedy"
+              },
+              {
+                "letter": "C",
+                "text": "Romance"
+              },
+              {
+                "letter": "D",
+                "text": "Drama"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What time does Dan want to go to the movies?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "5:15"
+              },
+              {
+                "letter": "B",
+                "text": "7:00"
+              },
+              {
+                "letter": "C",
+                "text": "9:00"
+              },
+              {
+                "letter": "D",
+                "text": "9:15"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word entertaining in line 5 of the movie review is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "enjoyable"
+              },
+              {
+                "letter": "B",
+                "text": "educational"
+              },
+              {
+                "letter": "C",
+                "text": "lengthy"
+              },
+              {
+                "letter": "D",
+                "text": "describing"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word separately in the e-mail, second paragraph, line 6, is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "connected"
+              },
+              {
+                "letter": "B",
+                "text": "jointly"
+              },
+              {
+                "letter": "C",
+                "text": "slowly"
+              },
+              {
+                "letter": "D",
+                "text": "alone"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

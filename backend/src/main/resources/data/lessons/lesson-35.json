@@ -1,0 +1,635 @@
+{
+  "lessonId": 35,
+  "title": "Events",
+  "audioUrl": "/api/exercises/lessons/35/audio",
+  "photoUrl": "/images/lessons/lesson-35.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "assist",
+      "coordinated",
+      "dimensions",
+      "exact",
+      "general",
+      "ideally",
+      "lead time",
+      "planning",
+      "proximity",
+      "regulations",
+      "site",
+      "stage"
+    ],
+    "passage": "Planning an event is not simple. There are hundreds of details that have to be {{1}} whether it is a wedding or a business conference. Early in the {{2}} process, you need to decide on the {{3}} If you know where you want to {{4}} the event, you should contact the site representative for an {{5}} description of the facility. The staff will provide you with information about room {{6}}; food and beverage arrangements, including whether there are local {{7}} or restrictions for serving alcoholic beverages; and required {{8}} for reserving the site. If you decide that the first site is not {{9}} suited for your specific requirements, a guidebook will {{10}} you in finding an altemative setting. In considering tocation, you should also think about its {{11}} to public transportation. With a {{12}} idea of how many people will attend, and how much money you can spend, you can narrow down the available sites to the ones that best accommodate the needs of your group.",
+    "answers": {
+      "1": "coordinated",
+      "2": "planning",
+      "3": "site",
+      "4": "stage",
+      "5": "exact",
+      "6": "dimensions",
+      "7": "regulations",
+      "8": "lead time",
+      "9": "ideally",
+      "10": "assist",
+      "11": "proximity",
+      "12": "general"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/35/audio",
+      "photoUrl": "/images/lessons/lesson-35.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What are the speakers discussing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The wedding coordinator"
+            },
+            {
+              "letter": "B",
+              "text": "The place for the wedding reception"
+            },
+            {
+              "letter": "C",
+              "text": "The decorations for the reception"
+            },
+            {
+              "letter": "D",
+              "text": "The wedding date"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Where does the man want to hold the wedding reception?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "At a hotel"
+            },
+            {
+              "letter": "B",
+              "text": "In a park"
+            },
+            {
+              "letter": "C",
+              "text": "At a club"
+            },
+            {
+              "letter": "D",
+              "text": "In his backyard"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When do they have to sign the contract?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Right now"
+            },
+            {
+              "letter": "B",
+              "text": "Later today"
+            },
+            {
+              "letter": "C",
+              "text": "This week"
+            },
+            {
+              "letter": "D",
+              "text": "In four weeks. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What event is being planned?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A meeting"
+            },
+            {
+              "letter": "B",
+              "text": "An awards ceremony"
+            },
+            {
+              "letter": "C",
+              "text": "A formal dance"
+            },
+            {
+              "letter": "D",
+              "text": "An office party"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the event take place?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Next week"
+            },
+            {
+              "letter": "B",
+              "text": "Next month"
+            },
+            {
+              "letter": "C",
+              "text": "In the afternoon"
+            },
+            {
+              "letter": "D",
+              "text": "Next weekend"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What kind of site are they looking for?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "One that is near the office"
+            },
+            {
+              "letter": "B",
+              "text": "A small one"
+            },
+            {
+              "letter": "C",
+              "text": "One that has a stage"
+            },
+            {
+              "letter": "D",
+              "text": "An inexpensive one"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The exact number of guests is ten.\n(B) The location is ideal for a playground.\nThe regulations limit parking at night\n(D) The banquet is staged in the ballroom.\nPart 2: Question—Response\nNumber 2.\nCan you give me a general idea of the number of\nguests you expect?\n(A) That's the ideal number.\n(B) About 150 people will attend.\n(C) Generally, I have good expectations.\nNumber 3.\nHow much lead time will we need?\n(A) The event should last about three or four\nhours.\n(B) I was the leader last time.\n(C) The hall has to be reserved a month in\nadvance.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] I've found the ideal site for our wedding reception.\nThe dimensions are just right, and the manager will\nassist us with coordinating all the details.\n[W] But you didn't tell me where it is.\n[M] It's at the Berkshire Country Club. It's exactly what\nwe wanted, and there's plenty of parking. I want you to\nsee it right away because we have to sign the contract\nbefore the end of the week.\n[W] That won't be hard. I'm free all day. Let's go look at\nit now.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nI am coordinating the plans for our next big event, the\nyear-end office party. Tom is assisting me, and we have\nalready had several meetings. The event isnt until next\nmonth, so we've given ourselves plenty of lead time.\nRight now we're looking for a site that is in close\nproximity to the office and isn't too small to stage our\nevent. You all know that the event is informal and that\nthere won't be any ceremony or speeches. However, we\nwill need to have more than just a generat idea of how\nmany will attend. We'll need an exact count by the end\nof the week, so please let us know soon if you plan to\nattend."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Do you need our _____ with any of the evening's details?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "assist"
+            },
+            {
+              "letter": "B",
+              "text": "assisting"
+            },
+            {
+              "letter": "C",
+              "text": "assistance"
+            },
+            {
+              "letter": "D",
+              "text": "assistant"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The event did not go off well because the did a poor job of organizing it",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "coordinator"
+            },
+            {
+              "letter": "B",
+              "text": "coordination"
+            },
+            {
+              "letter": "C",
+              "text": "coordinated"
+            },
+            {
+              "letter": "D",
+              "text": "coordinates"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "_____ speaking, the event was poorly organized",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "General"
+            },
+            {
+              "letter": "B",
+              "text": "Generally"
+            },
+            {
+              "letter": "C",
+              "text": "Generality"
+            },
+            {
+              "letter": "D",
+              "text": "Generalizations"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "When the event planner saw the hotel ballroom, she knew that the size wasn't _____ , but the price was right",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "ideal"
+            },
+            {
+              "letter": "B",
+              "text": "ideally"
+            },
+            {
+              "letter": "C",
+              "text": "idealize"
+            },
+            {
+              "letter": "D",
+              "text": "idealist"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Joshua quit his job and started his own business as an events",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "planned"
+            },
+            {
+              "letter": "B",
+              "text": "plans"
+            },
+            {
+              "letter": "C",
+              "text": "planner"
+            },
+            {
+              "letter": "D",
+              "text": "planning"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Like restaurants, caterers are subject to conceming safe food handling",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "regulate"
+            },
+            {
+              "letter": "B",
+              "text": "regulations"
+            },
+            {
+              "letter": "C",
+              "text": "regulatory"
+            },
+            {
+              "letter": "D",
+              "text": "regulating"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "The most important part of _1_6_ a successful event is to give yourself plenty of lead time. You don't want to leave\nimportant details untit the last minute. Ideally, you should give yourself several weeks to plan your event, or several\nmonths if it will be a large affair. The first step is to find a suitable ______(17)______ for your event. You want a place that is\npleasant and convenient. You also need a place that is the right size. If you have even a general idea of the number\nof guests you can expect to attend, it will be easy to calculate the 18 of the room that you will need. Many places\nthat rent rooms for events can also provide food and entertainment, and may also assist you with your plans.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "plan"
+              },
+              {
+                "letter": "B",
+                "text": "plans"
+              },
+              {
+                "letter": "C",
+                "text": "to plan"
+              },
+              {
+                "letter": "D",
+                "text": "planning"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "site"
+              },
+              {
+                "letter": "B",
+                "text": "stage"
+              },
+              {
+                "letter": "C",
+                "text": "assistant"
+              },
+              {
+                "letter": "D",
+                "text": "regulation"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "dimities"
+              },
+              {
+                "letter": "B",
+                "text": "dimmers"
+              },
+              {
+                "letter": "C",
+                "text": "dimensions"
+              },
+              {
+                "letter": "D",
+                "text": "diminishments"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "600 ESSENTIAL WORDS FOR THE TOEtC TEST\nQuestions 19—23 refer to the following advertisement and e-mail message.\nTo: Prisca Haines\nHold your next event at the\nFrom: Peter Richards\nStarlight Hotel\nSubject: Event room\nThe grandest hotel in Weston\nDate: September 22\nAre you planning a party, banquet, reception, or\nDear Ms. Ilaines,\nconference? We Irave the ideal location for you. We\ncan accommodate groups of all sizes. Choose from\nI saw the ad for event rooms at the Starlight Hotel\nany of our elegant event rooms:\nin the Weston Daily News of September 20th. I am\ncoordinating our company's annual awards banquet,\nThe Garden View Room—holds up to 100 people\nwhich will be held on the 18th of next month. We\nThe Starlight Room—holds up to 200 people\nwould like to stage a simple but elegant affair. We\nThe Banquet Hall—holds up to 250 people\ndon't expect more than about 75—85 guests. We would\nThe Stardust Ballroom—holds up to 350 people.\nlike to have a dinner followed by speechcs and presentations of awards. Other than that, we don't plan to\nWe are ready to assist you with planning food,\nhave any special entertainlnent. I would like to discuss\nentertainment, invitations, and decorations.\nthe menu with you. Ideally, we would like to provide\nour guests with a choice of a meat entrée and a vege-\nWe are conveniently located in the heart of the\ntarian entrée. I would like to know if your hotel\ndowntown entertainment district, in proximity to\nkitchen can provide that, and which dishes you would\nmajor bus and subway lines.\nspecifically recommend.\nContact Prisca Haines, Site Coordinator\nPlease call me before the weekend to discuss planning\nphone: 953-9172\nthis event. I can be reached at 953-0955. Thank you.\ne-mail: p_haines@starlight.com\nPeter Richards"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When will the company banquet take place?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "This weekend"
+              },
+              {
+                "letter": "B",
+                "text": "September 20"
+              },
+              {
+                "letter": "C",
+                "text": "September 22"
+              },
+              {
+                "letter": "D",
+                "text": "October 18"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Which room will Ms. Haines probably recommend for the banquet?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The Garden View Room"
+              },
+              {
+                "letter": "B",
+                "text": "The Starlight Room"
+              },
+              {
+                "letter": "C",
+                "text": "The Banquet Hall"
+              },
+              {
+                "letter": "D",
+                "text": "The Stardust Ballroom"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What will Mr. Richards need assistance with?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The entertainment"
+              },
+              {
+                "letter": "B",
+                "text": "The decorations"
+              },
+              {
+                "letter": "C",
+                "text": "The invitations"
+              },
+              {
+                "letter": "D",
+                "text": "The food"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word ideal in line 5 of the advertisement is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "large"
+              },
+              {
+                "letter": "B",
+                "text": "perfect"
+              },
+              {
+                "letter": "C",
+                "text": "beautiful"
+              },
+              {
+                "letter": "D",
+                "text": "convenient"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word coordinating in tine 3 of the e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "hosting"
+              },
+              {
+                "letter": "B",
+                "text": "presenting"
+              },
+              {
+                "letter": "C",
+                "text": "arranging"
+              },
+              {
+                "letter": "D",
+                "text": "discussing"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

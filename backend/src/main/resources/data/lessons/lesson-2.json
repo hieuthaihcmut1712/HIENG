@@ -1,0 +1,635 @@
+{
+  "lessonId": 2,
+  "title": "Marketing",
+  "audioUrl": "/api/exercises/lessons/2/audio",
+  "photoUrl": "/images/lessons/lesson-2.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "attract",
+      "compared",
+      "competes",
+      "consumers",
+      "convince",
+      "current",
+      "fad",
+      "inspire",
+      "market",
+      "persuaded",
+      "product",
+      "satisfied"
+    ],
+    "passage": "Yassir is getting ready to realize his dream: opening a business that sells plants on the Internet. After completing a business plan that helped him to determine that there was demand for his {{1}} BLANK _____ in the {{2}} Yassir is ready to start promoting his business. Having {{3}} the bank that there was a market—that there were consumers willing to buy plants on the Intemet—he needed to find these {{4}} Once he has an established base, Yassir, like other business owners, will have to continually {{5}} new customers. At the same time, he must make sure current customers are {{6}} In order to be satisfied, {{7}} customers must be happy with the product they receive. Yassir's job is to {{8}} these customers to gain their repeat business. To do this, he will have to {{9}} consumers that he offers a good product at a good price, especially when {{10}} to the businesses with which he {{11}} He hopes that Intemet plant buyers are here to stay and not just part of a {{12}}",
+    "answers": {
+      "1": "product",
+      "2": "market",
+      "3": "persuaded",
+      "4": "consumers",
+      "5": "attract",
+      "6": "satisfied",
+      "7": "current",
+      "8": "inspire",
+      "9": "convince",
+      "10": "compared",
+      "11": "competes",
+      "12": "fad"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/2/audio",
+      "photoUrl": "/images/lessons/lesson-2.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why does the store need to be more competitive?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "There's currently a recession"
+            },
+            {
+              "letter": "B",
+              "text": "Productivity has dropped lately"
+            },
+            {
+              "letter": "C",
+              "text": "There's a new competitor nearby"
+            },
+            {
+              "letter": "D",
+              "text": "New employees have little experience"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How will the store attract more customers?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By giving them trial products"
+            },
+            {
+              "letter": "B",
+              "text": "By giving them discounts"
+            },
+            {
+              "letter": "C",
+              "text": "By selling new products"
+            },
+            {
+              "letter": "D",
+              "text": "By featuring happy customers in ads"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who will the woman call?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A photographer"
+            },
+            {
+              "letter": "B",
+              "text": "A photocopy salesperson"
+            },
+            {
+              "letter": "C",
+              "text": "A customer"
+            },
+            {
+              "letter": "D",
+              "text": "A marketing executive. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who would listen to this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Customers"
+            },
+            {
+              "letter": "B",
+              "text": "Competitors"
+            },
+            {
+              "letter": "C",
+              "text": "Students"
+            },
+            {
+              "letter": "D",
+              "text": "Salespeople"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What are they trying to identify?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Their weaknesses"
+            },
+            {
+              "letter": "B",
+              "text": "How to price their service"
+            },
+            {
+              "letter": "C",
+              "text": "Their strong points"
+            },
+            {
+              "letter": "D",
+              "text": "Who the competition is. the best response"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where will the listeners be this afternoon?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "At home"
+            },
+            {
+              "letter": "B",
+              "text": "In a workshop"
+            },
+            {
+              "letter": "C",
+              "text": "At a store"
+            },
+            {
+              "letter": "D",
+              "text": "With a client"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The clerk is competing with others.\n(B) The shoppers are comparing prices.\nThe man is not attracting a crowd.\n(D) The consumer is convincing the sales person.\nPart 2: Question—Response\nNumber 2.\nAren't pop-up ads on the Internet just a fad?\n(A) No, they're here to Stay.\n(B) I put up with a lot.\n(C) She's not fat.\nNumber 3.\nWas the customer satisfied with our work?\n(A) Satisfaction is guaranteed.\n(B) Very.\n(C) i found a new customer today.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI With a new store opening across the street, we'll\nhave to work harder to compete in our market. We need\nto attract more customers to our store and our products.\n[M] Perhaps our ads could show some of our satisfied\ncustomers and have them talk about their experiences\nshopping with us. Ads like that are often persuasive.\n[VVI What an inspired idea. Let's get to work on it right\naway. I'll catl a photographer to come over and shoot\npictures of people shopping in our store.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nTo attract new customers, we must first convince them\nthat we offer something worthwhile. We need to inspire\nthem to try our services, just once, so that they can\nmake their own comparison. Their experience will\npersuade them that we are better than the competition.\nBut what is it that we offer that makes us unique? What\ndo you think we offer that the competition does not? We\nwill discuss these questions during our workshop this\nafternoon, but our task doesnt stop there. When you go\nhome tonight, I want each of you to think about how you\ncan best promote our company's products, so that when\nyou meet with our store clients you give us the best\nrepresentation possible."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Marketing specialists have conducted extensive studies of what _____ customers to a particular product",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "attractive"
+            },
+            {
+              "letter": "B",
+              "text": "attraction"
+            },
+            {
+              "letter": "C",
+              "text": "attracts"
+            },
+            {
+              "letter": "D",
+              "text": "attracting"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Smart shoppers will _____ similar brands of an item before making a decision",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "compare"
+            },
+            {
+              "letter": "B",
+              "text": "comparison"
+            },
+            {
+              "letter": "C",
+              "text": "comparative"
+            },
+            {
+              "letter": "D",
+              "text": "comparable"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If our work isn't to your _____ , please notify us within 60 days",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "satisfy"
+            },
+            {
+              "letter": "B",
+              "text": "satisfactory"
+            },
+            {
+              "letter": "C",
+              "text": "satisfaction"
+            },
+            {
+              "letter": "D",
+              "text": "satisfied"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Manufacturers like to know what features find useful",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "consumers"
+            },
+            {
+              "letter": "B",
+              "text": "consume"
+            },
+            {
+              "letter": "C",
+              "text": "consumption"
+            },
+            {
+              "letter": "D",
+              "text": "consumable"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Without good _____ good products can go unsold",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "market"
+            },
+            {
+              "letter": "B",
+              "text": "marketable"
+            },
+            {
+              "letter": "C",
+              "text": "marketed"
+            },
+            {
+              "letter": "D",
+              "text": "marketing"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "A careful analysis of the _____ products on the market indicated that our product lacked innovation and optional features",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "compete"
+            },
+            {
+              "letter": "B",
+              "text": "competing"
+            },
+            {
+              "letter": "C",
+              "text": "competed"
+            },
+            {
+              "letter": "D",
+              "text": "competition"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Dear Valued Customer,\nSmart consumers like yourself are concerned about your family's nutrition. Health is a top priority, and so is value. You\nwant high-quality food products at competitive prices. That's why we are introducing Farm Fresh, our new line of 100%\nnatural and organic frozen dinners. We know you'll love the great natural taste of Farm Fresh dinners such as Turkey\nand Wild Rice, Wild Salmon with Spring Greens, and Country Chicken with Vegetables. Farm Fresh dinners are\n—1.6— packaged with 100% recyclable materials. But we don't have to use a lot of fancy words to convince you to\nenjoy Farm Fresh frozen dinners. We will let their great taste _I_Z_ yöu to keep coming back for more. Please use\nthe enclosed coupons to buy up to six Farm Fresh dinners of your choice at 25% off the usual retail price. We know\nyou 18 by the great taste and the great price.\nSincerely,\nRosa Martello\nNational Frozen Foods, Inc.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "attract"
+              },
+              {
+                "letter": "B",
+                "text": "attractive"
+              },
+              {
+                "letter": "C",
+                "text": "attractively"
+              },
+              {
+                "letter": "D",
+                "text": "attraction"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "persuade"
+              },
+              {
+                "letter": "B",
+                "text": "persuades"
+              },
+              {
+                "letter": "C",
+                "text": "to persuade"
+              },
+              {
+                "letter": "D",
+                "text": "will persuade"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "satisfy"
+              },
+              {
+                "letter": "B",
+                "text": "satisfied"
+              },
+              {
+                "letter": "C",
+                "text": "will satisfy"
+              },
+              {
+                "letter": "D",
+                "text": "will be satisfied"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "12 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following report.\nCatherine Cosmetics Company\nSales Department Meeting Report\nMarch 29, PO\nWe reviewed the sales figures for the past quarter. We are currently experiencing a sigüficant drop in sales in our hair care products. This has been going on since the be4nning of\nthe year when we introduced the improved version of our top-selling hair care line,\nCatherine's Curls. Our adveräsing has not been successful in convincing more consumers\nto buy these products. We how there is a market for products such as these manufactured\nwith 100% natural ingredients and no testing on animals. In fact, our competitors are doing\nquite well in this area and have been for a number of years. We Imow from our research\nthat the popularity of all-natural cosmetic products is more than just a passing fad, and this\nis why we decided to branch out into this area. We have carefully compared our products\nto those of our three largest competitors. We have looked at product ingedients, packaging, target consumers, pricing, and sales sb-ateges. Our product is similar, or even better,\nin all ways but one. Our packaging is significantly less eye-catching than that of our competitors, and it does not convey the important aspects of the products to the consumer, that\nis, that these products are entirely made with natural ingredients. Therefore, in order to\nattract more customers, we recommend employing a new designer to create better packaging for the Cathenne's CurLs line of products."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When did the sales department have a meeting?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "At the beginning of the year"
+              },
+              {
+                "letter": "B",
+                "text": "In March"
+              },
+              {
+                "letter": "C",
+                "text": "A quarter of a year ago"
+              },
+              {
+                "letter": "D",
+                "text": "At the end of last year"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Which of the following might be part of the Catherine's Curls line of products?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Shampoo"
+              },
+              {
+                "letter": "B",
+                "text": "Hand lotion"
+              },
+              {
+                "letter": "C",
+                "text": "Nail polish"
+              },
+              {
+                "letter": "D",
+                "text": "Lipstick"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "According to the report, why are fewer people buying Catherine's Curls products?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The prices are too high"
+              },
+              {
+                "letter": "B",
+                "text": "The ingredients aren't natural"
+              },
+              {
+                "letter": "C",
+                "text": "The packages aren't attractive"
+              },
+              {
+                "letter": "D",
+                "text": "The type of product is not popular"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word market in line 5 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "product"
+              },
+              {
+                "letter": "B",
+                "text": "factory"
+              },
+              {
+                "letter": "C",
+                "text": "purchase"
+              },
+              {
+                "letter": "D",
+                "text": "demand"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word fad in line 8 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "need"
+              },
+              {
+                "letter": "B",
+                "text": "fashion"
+              },
+              {
+                "letter": "C",
+                "text": "event"
+              },
+              {
+                "letter": "D",
+                "text": "wish"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

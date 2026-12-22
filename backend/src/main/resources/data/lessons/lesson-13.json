@@ -1,0 +1,635 @@
+{
+  "lessonId": 13,
+  "title": "Hiring and Training",
+  "audioUrl": "/api/exercises/lessons/13/audio",
+  "photoUrl": "/images/lessons/lesson-13.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "conducted",
+      "generate",
+      "hires",
+      "keep up with",
+      "look up to",
+      "mentor",
+      "on track",
+      "rejected",
+      "set up",
+      "successfully",
+      "training",
+      "update"
+    ],
+    "passage": "conducted keep up with on track successfully generate look up to rejected training hires mentor set up update\n\nAfter the ads have been placed, and the interviews have been {{1}} decisions have to be made. Who should the company bring onboard? Job offers are extended and they are either accepted or {{2}}. For those who accept the offer, the job search has been completed {{3}} But for both the employer and the new hire, the job has just begun. Companies want new employees to {{4}} new business and new ideas as soon as possible. Before they can do that, the new {{5}} need some {{6}} All companies have unique expectations and methods of operating. Company trainers conduct workshops and seminars for both experienced and new workers. Al employees must prepare for the future and continuously {{7}} themselves in their field. Nowadays, workers are expected to {{8}} the latest trends and information. Otherwise, they fall behind. Many companies {{9}} a mentoring program for new employees. The {{10}} is usually an experienced manager or employee and should be someone whom the new employee can {{11}} Mentors often review goals and objectives with their mentorees and help them to stay {{12}}",
+    "answers": {
+      "1": "conducted",
+      "2": "rejected",
+      "3": "successfully",
+      "4": "generate",
+      "5": "hires",
+      "6": "training",
+      "7": "update",
+      "8": "keep up with",
+      "9": "set up",
+      "10": "mentor",
+      "11": "look up to",
+      "12": "on track"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/13/audio",
+      "photoUrl": "/images/lessons/lesson-13.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the response to the training program?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Boredom"
+            },
+            {
+              "letter": "B",
+              "text": "Confusion"
+            },
+            {
+              "letter": "C",
+              "text": "Chaos"
+            },
+            {
+              "letter": "D",
+              "text": "Enthusiasm"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How long will the training program last?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "One week"
+            },
+            {
+              "letter": "B",
+              "text": "Two weeks"
+            },
+            {
+              "letter": "C",
+              "text": "Three weeks"
+            },
+            {
+              "letter": "D",
+              "text": "Four weeks"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What will the woman do now?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Join a discussion"
+            },
+            {
+              "letter": "B",
+              "text": "Set up the room"
+            },
+            {
+              "letter": "C",
+              "text": "Look for seating"
+            },
+            {
+              "letter": "D",
+              "text": "Write a letter. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is listening to this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "New workers"
+            },
+            {
+              "letter": "B",
+              "text": "Annual trainers"
+            },
+            {
+              "letter": "C",
+              "text": "Patients"
+            },
+            {
+              "letter": "D",
+              "text": "New mentors"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What will they do first?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Select participants for the program"
+            },
+            {
+              "letter": "B",
+              "text": "Think of traits of good teachers"
+            },
+            {
+              "letter": "C",
+              "text": "Generate a list of rules"
+            },
+            {
+              "letter": "D",
+              "text": "Hear an update on sales figures. the best response"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How long will they spend on the first activity?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two minutes"
+            },
+            {
+              "letter": "B",
+              "text": "Three minutes"
+            },
+            {
+              "letter": "C",
+              "text": "Four minutes"
+            },
+            {
+              "letter": "D",
+              "text": "Five minutes"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The conductor is signaling the train.\n(B) The trainer is conducting a session.\n(C) The applicant is setting up an interview.\n(D) The employees are rejecting the contract.\nPart 2: Question—Response\nNumber 2.\nYou don't think this will generate a lot of extra paperwork,\ndo you?\n(A) No. In fact, I think it will reduce paperwork.\n(B) Yes, the papers have arrived.\n(C) I already tumed on the generator.\nNumber 3.\nDo you think that Lena looks up to Virginia?\n(A) Lena's application was rejected.\n(B) Virginia was her mentor, so it's natural that\nshe would.\n(C) The team will update us on Thursday.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] How has the week of training gone so far? I've\nbeen concemed that the group is too big.\n[W] We do have a large group of trainees, but weve\nbeen able to stay on track and get a lot accomplished.\n[M] Everyone is commenting on the amount of\nexcitement that your program has generated.\n[WI Yes, we're quite pleased with our success so far.\nWell, I have to get going. I need to set up the meeting\nroom for this aftemoon's session. See you later.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWelcome to our first annual mentors training program.\nYou have been selected by your coworkers for this\nprogram because they look up to you. And that's an\nhonor. So congratulations to all of you for being here.\nToday we're going to start by generating a list of\ncharacteristics that make a successful mentor. I'd like\nyou all to take a few minutes to think back to a mentor\nyou Ve known or worked with. What made that person a\ngood mentor? In order to stay on track with our\nschedule, we'll take no more than five minutes for this\nfirst activity. So, please begin listing your ideas now, and\nwhen I say stop it will be time to share with the group."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The presentation was _____ seamlessly, giving an impressive image of the team",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "conduct"
+            },
+            {
+              "letter": "B",
+              "text": "conducted"
+            },
+            {
+              "letter": "C",
+              "text": "conducting"
+            },
+            {
+              "letter": "D",
+              "text": "conductor"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "You need to consider how many new sales you in comparison to how many standing clients put in orders",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "generator"
+            },
+            {
+              "letter": "B",
+              "text": "generated"
+            },
+            {
+              "letter": "C",
+              "text": "generating"
+            },
+            {
+              "letter": "D",
+              "text": "generation"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After he was _____ he continued to take classes to upgrade his skills",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "hiring"
+            },
+            {
+              "letter": "B",
+              "text": "hires"
+            },
+            {
+              "letter": "C",
+              "text": "hired"
+            },
+            {
+              "letter": "D",
+              "text": "hire"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Unfortunately, not all candidates can be offered a job; some have to be",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "rejected"
+            },
+            {
+              "letter": "B",
+              "text": "rejecting"
+            },
+            {
+              "letter": "C",
+              "text": "rejection"
+            },
+            {
+              "letter": "D",
+              "text": "reject"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ of the program depends on the active participation of everyone",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "successfully"
+            },
+            {
+              "letter": "B",
+              "text": "succeed"
+            },
+            {
+              "letter": "C",
+              "text": "successful"
+            },
+            {
+              "letter": "D",
+              "text": "success"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "In all my years of _____ , I have never seen such a motivated group of new hires",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "trainee"
+            },
+            {
+              "letter": "B",
+              "text": "training"
+            },
+            {
+              "letter": "C",
+              "text": "trains"
+            },
+            {
+              "letter": "D",
+              "text": "trainer"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Mentoring\nIn order to ensure the ______(16)______ of new hires, many companies have implemented a mentor program. This is a formal\nway to provide new hires with the guidance they need to ______(17)______ the responsibilities of their new position. With a\nmentor in place, the new hire knows exactly who to go to when confused about policies and procedures. In addition,\nmany mentors conduct regular meetings with the people they are responsible for, This way they can make sure that\nno serious problems arise. A mentor does not necessarily replace formal __l_a_ programs. In fact, they often go hand\nin hand. New hires may need a lot of support initially. Mentors are a good way to provide this.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "success"
+              },
+              {
+                "letter": "B",
+                "text": "succeed"
+              },
+              {
+                "letter": "C",
+                "text": "successful"
+              },
+              {
+                "letter": "D",
+                "text": "successfully"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "set up"
+              },
+              {
+                "letter": "B",
+                "text": "look up to"
+              },
+              {
+                "letter": "C",
+                "text": "keep up with"
+              },
+              {
+                "letter": "D",
+                "text": "stay on track with"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "train"
+              },
+              {
+                "letter": "B",
+                "text": "trainer"
+              },
+              {
+                "letter": "C",
+                "text": "trained"
+              },
+              {
+                "letter": "D",
+                "text": "training"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "82 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following memo and e-mail message.\nMemo Edwin Mallory\nFrom: Amelia Foote\nAll new hires Subject: Training session\nFrom: Edwin Mallory, Human Resources Director\nTraining session Dear Mr. Mallory',\nAll new hires are required to attend a training session I just learned from your memo that I will be required\nwhich will take place on Friday, October 12 from 9:30 to attend the training session on October 12.\nA.M. until 3:30 P.M. The session will be conducted in Unfortunately, I had already planned to be out of the\nMeeting Room 3, and lunch will be provided. During office that week attending my niece's wedding. My\nthe session you will get an overview of company polisupervisor has given me permission to take that time\nCies and procedures. You will also be updated on off, and I have already purchased my plane äckets. I\nchanges in the benefits package and learn about prodidn't Imow about the date of the training session\nfessional development opportunities you will be when I set up these plans, and it will be very diffcult\nrequired to participate in so that you can keep up with to change them now. My mentor suggested that I ask\nchanges in your field. Attendance at this training is you for permission to miss this training session. I am\nmandatory for everyone hired since June of this year. willing to attend the next session instead. I hope you\nThere will be no excuses. don't reject this offer. It is very important to me to be\nable to attend this family event. Thank you.\nAmelia Foote"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How long will the training session last?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Three hours"
+              },
+              {
+                "letter": "B",
+                "text": "Six hours"
+              },
+              {
+                "letter": "C",
+                "text": "Nine hours"
+              },
+              {
+                "letter": "D",
+                "text": "Twelve hours"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who must attend the training session?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "All company employees"
+              },
+              {
+                "letter": "B",
+                "text": "Only members of the Human Resources Department"
+              },
+              {
+                "letter": "C",
+                "text": "Mentors and supervisors"
+              },
+              {
+                "letter": "D",
+                "text": "All new hires"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why doesn't Amelia Foote want to attend the training session?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "She has an important family event"
+              },
+              {
+                "letter": "B",
+                "text": "She thinks it won't be useful"
+              },
+              {
+                "letter": "C",
+                "text": "She believes the next session will be better"
+              },
+              {
+                "letter": "D",
+                "text": "She doesn't have permission from her supervisor"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word conducted in line 3 of the memo is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "announced"
+              },
+              {
+                "letter": "B",
+                "text": "informed"
+              },
+              {
+                "letter": "C",
+                "text": "learned"
+              },
+              {
+                "letter": "D",
+                "text": "held"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word reject in line 12 of the e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "consider"
+              },
+              {
+                "letter": "B",
+                "text": "accept"
+              },
+              {
+                "letter": "C",
+                "text": "say no"
+              },
+              {
+                "letter": "D",
+                "text": "agree to"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

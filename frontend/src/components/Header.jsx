@@ -1,11 +1,16 @@
 import { useEffect, useState } from 'react'
-import { BookOpenText, GraduationCap, List, X } from '@phosphor-icons/react'
+import {
+  BookOpenText,
+  Globe,
+  GraduationCap,
+  List,
+  Moon,
+  SignIn,
+  SignOut,
+  Sun,
+  X,
+} from '@phosphor-icons/react'
 import './Header.css'
-
-const NAV_ITEMS = [
-  { id: 'vocabulary', label: 'Vocabulary', href: '#vocabulary', Icon: BookOpenText },
-  { id: 'lesson', label: 'Lesson', href: '#lesson', Icon: GraduationCap },
-]
 
 function LogoMark() {
   return (
@@ -52,8 +57,51 @@ function LogoMark() {
   )
 }
 
-export default function Header({ activeTab, onSelectTab }) {
+function UserAvatar({ user }) {
+  const [imgFailed, setImgFailed] = useState(false)
+  const label = (user?.displayName || user?.username || 'U').trim()
+  const initial = label.charAt(0).toUpperCase()
+
+  useEffect(() => {
+    setImgFailed(false)
+  }, [user?.avatarUrl])
+
+  if (user?.avatarUrl && !imgFailed) {
+    return (
+      <img
+        src={user.avatarUrl}
+        alt={label}
+        className="user-avatar-img"
+        referrerPolicy="no-referrer"
+        onError={() => setImgFailed(true)}
+      />
+    )
+  }
+  return (
+    <span className="user-avatar-fallback" aria-hidden="true">
+      {initial}
+    </span>
+  )
+}
+
+export default function Header({
+  activeTab,
+  onSelectTab,
+  theme,
+  onToggleTheme,
+  lang,
+  onToggleLang,
+  user,
+  onOpenAuth,
+  onLogout,
+  t,
+}) {
   const [menuOpen, setMenuOpen] = useState(false)
+
+  const navItems = [
+    { id: 'vocabulary', label: t.nav.vocabulary, href: '#vocabulary', Icon: BookOpenText },
+    { id: 'lesson', label: t.nav.lesson, href: '#lesson', Icon: GraduationCap },
+  ]
 
   useEffect(() => {
     if (!menuOpen) return undefined
@@ -73,7 +121,7 @@ export default function Header({ activeTab, onSelectTab }) {
   }
 
   function renderNavItems() {
-    return NAV_ITEMS.map(({ id, label, href, Icon }) => {
+    return navItems.map(({ id, label, href, Icon }) => {
       const isActive = activeTab === id
       return (
         <a
@@ -90,6 +138,8 @@ export default function Header({ activeTab, onSelectTab }) {
     })
   }
 
+  const displayName = user?.displayName || user?.username || ''
+
   return (
     <header className="site-header">
       <div className="header-inner">
@@ -103,29 +153,114 @@ export default function Header({ activeTab, onSelectTab }) {
           <span className="brand-name">HIENG</span>
         </a>
 
-        <nav className="desktop-nav" aria-label="Primary navigation">
+        <nav className="desktop-nav" aria-label={t.nav.primaryNav}>
           {renderNavItems()}
         </nav>
 
-        <button
-          type="button"
-          className="menu-toggle"
-          aria-label={menuOpen ? 'Đóng menu' : 'Mở menu'}
-          aria-expanded={menuOpen}
-          aria-controls="mobile-nav"
-          onClick={() => setMenuOpen((prev) => !prev)}
-        >
-          {menuOpen ? (
-            <X size={26} weight="bold" aria-hidden="true" />
+        <div className="header-controls">
+          <button
+            type="button"
+            className="control-btn lang-toggle"
+            aria-label={t.nav.switchLanguage}
+            onClick={onToggleLang}
+          >
+            <Globe size={22} weight="duotone" aria-hidden="true" />
+            <span>{lang.toUpperCase()}</span>
+          </button>
+
+          <button
+            type="button"
+            className="control-btn theme-toggle"
+            aria-label={theme === 'dark' ? t.nav.switchToLight : t.nav.switchToDark}
+            onClick={onToggleTheme}
+          >
+            {theme === 'dark' ? (
+              <Sun size={24} weight="duotone" aria-hidden="true" />
+            ) : (
+              <Moon size={24} weight="duotone" aria-hidden="true" />
+            )}
+          </button>
+
+          {user ? (
+            <div className="header-user-pill">
+              <UserAvatar user={user} />
+              <span className="header-user-name" title={user.email || user.username}>
+                {displayName}
+              </span>
+              <button
+                type="button"
+                className="header-logout-btn"
+                aria-label={t.auth.logout}
+                title={t.auth.logout}
+                onClick={onLogout}
+              >
+                <SignOut size={20} weight="bold" aria-hidden="true" />
+              </button>
+            </div>
           ) : (
-            <List size={26} weight="bold" aria-hidden="true" />
+            <button
+              type="button"
+              className="control-btn auth-header-btn"
+              onClick={() => onOpenAuth('login')}
+            >
+              <SignIn size={22} weight="bold" aria-hidden="true" />
+              <span className="auth-header-label">{t.auth.openLogin}</span>
+            </button>
           )}
-        </button>
+
+          <button
+            type="button"
+            className="menu-toggle"
+            aria-label={menuOpen ? t.nav.closeMenu : t.nav.openMenu}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-nav"
+            onClick={() => setMenuOpen((prev) => !prev)}
+          >
+            {menuOpen ? (
+              <X size={26} weight="bold" aria-hidden="true" />
+            ) : (
+              <List size={26} weight="bold" aria-hidden="true" />
+            )}
+          </button>
+        </div>
       </div>
 
       {menuOpen && (
-        <nav id="mobile-nav" className="mobile-nav" aria-label="Mobile navigation">
+        <nav id="mobile-nav" className="mobile-nav" aria-label={t.nav.mobileNav}>
           {renderNavItems()}
+          <div className="mobile-auth-row">
+            {user ? (
+              <>
+                <div className="mobile-user-info">
+                  <UserAvatar user={user} />
+                  <span>{displayName}</span>
+                </div>
+                <button
+                  type="button"
+                  className="control-btn"
+                  onClick={() => {
+                    setMenuOpen(false)
+                    onLogout()
+                  }}
+                >
+                  <SignOut size={20} weight="bold" aria-hidden="true" />
+                  <span>{t.auth.logout}</span>
+                </button>
+              </>
+            ) : (
+              <button
+                type="button"
+                className="control-btn auth-header-btn mobile-auth-full"
+                onClick={() => {
+                  setMenuOpen(false)
+                  onOpenAuth('login')
+                }}
+              >
+                <SignIn size={22} weight="bold" aria-hidden="true" />
+                <span>{t.auth.openLogin}</span>
+              </button>
+            )}
+          </div>
         </nav>
       )}
     </header>

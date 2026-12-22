@@ -1,0 +1,635 @@
+{
+  "lessonId": 17,
+  "title": "Ordering Supplies",
+  "audioUrl": "/api/exercises/lessons/17/audio",
+  "photoUrl": "/images/lessons/lesson-17.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "diverse",
+      "enterprise",
+      "essential",
+      "everyday",
+      "functioning",
+      "maintaining",
+      "obtained",
+      "prerequisite",
+      "quality",
+      "smooth",
+      "source",
+      "stationery"
+    ],
+    "passage": "All businesses, large and small, must maintain an inventory of supplies. In most business offices, there are several essential {{1}} BLANK _____ items, including {{2}} pens, staples, and folders. These are easily {{3}} from office supply stores that provide the most commonly used items under one roof. Some of these stores will even take orders by telephone with free delivery. However, some businesses require a more {{4}} range of supplies. For example, businesses that ship their products usually need cartons, Styrofoam peanuts, mailing tape, and shipping labels on hand at all times. Though these items may be available from general office supply stores, there are other specialty stores that only sell packing and shipping supplies. No matter what the type of business, the office administrator is in charge of ordering supplies and {{5}} an inventory. Having the {{6}} supplies on hand at all times is a {{7}} for the {{8}} and efficient {{9}} of the {{10}} The administrator should try to locate the cheapest {{11}} of the supplies required, but also pay attention to the {{12}} of the goods.",
+    "answers": {
+      "1": "everyday",
+      "2": "stationery",
+      "3": "obtained",
+      "4": "diverse",
+      "5": "maintaining",
+      "6": "essential",
+      "7": "prerequisite",
+      "8": "smooth",
+      "9": "functioning",
+      "10": "enterprise",
+      "11": "source",
+      "12": "quality"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/17/audio",
+      "photoUrl": "/images/lessons/lesson-17.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the man looking for?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A diverse range of applicants"
+            },
+            {
+              "letter": "B",
+              "text": "A glassware merchant"
+            },
+            {
+              "letter": "C",
+              "text": "A pair of eyeglasses"
+            },
+            {
+              "letter": "D",
+              "text": "A warehouse"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How will he obtain more information about what he needs?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "He'll write a letter"
+            },
+            {
+              "letter": "B",
+              "text": "He'll make a phone call"
+            },
+            {
+              "letter": "C",
+              "text": "The woman will tell him"
+            },
+            {
+              "letter": "D",
+              "text": "He'll visit a web site"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When does the woman want to speak to the man again?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Today"
+            },
+            {
+              "letter": "B",
+              "text": "Tuesday"
+            },
+            {
+              "letter": "C",
+              "text": "Next week"
+            },
+            {
+              "letter": "D",
+              "text": "On the weekend. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is listening to this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Upper management at a stationery supplier"
+            },
+            {
+              "letter": "B",
+              "text": "Employees at a stationery supplier"
+            },
+            {
+              "letter": "C",
+              "text": "Upper management at Margatel"
+            },
+            {
+              "letter": "D",
+              "text": "Employees at Margate)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the problem?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "There was an order with a mistake"
+            },
+            {
+              "letter": "B",
+              "text": "The company lost a $50,000 client"
+            },
+            {
+              "letter": "C",
+              "text": "Employees got locked out of the office"
+            },
+            {
+              "letter": "D",
+              "text": "A worker slipped and fell. the best response"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When did Carla take the order?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "January 14"
+            },
+            {
+              "letter": "B",
+              "text": "January 19"
+            },
+            {
+              "letter": "C",
+              "text": "January 21"
+            },
+            {
+              "letter": "D",
+              "text": "January 30"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) She's obtaining supplies from the cabinet.\n(B) She's polishing her desk smoothly.\n(C) She's using office stationery for her\ncorrespondence.\n(D) She's buying quality toys.\nPart 2: Question—Response\nNumber 2.\nIs an order form essential?\n(A) The essence is in there.\n(B) You can order twenty-four hours a day.\n(C) It's a prerequisite for all orders.\nNumber 3.\nWhat is the function of this stamp?\n(A) You need to obtain a signature.\n(B) We need a one-dollar stamp.\n(C) It shows that the order has been received.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI Do you know of a wholesale source for glassware?\nIWI As a matter of fact, I know of a supplier who sells\nbetter-quality wine glasses. It's a new enterprise called\nCrystal Company.\n[MI I'm actually looking for a diverse range of\nglassware, but I can check their web site to find out\nabout their product line.\n[WI That's a good idea. Phone me to let me know what\nyou find out. I'll be out the rest of today, but we can talk\nover the weekend.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nAs you all know, we had a little slip up in our order with\nMargatel last week. Now, Margatel is one of our biggest\nclients. They order more than fifty thousand dollars\nworth of stationery alone each year. It is essential that\nwe maintain a smooth relationship with Margatel, or\nsome of us may end up out on the street. So let's see if\nwe can find the source of this mix-up, and then we'll go\nabout setting it straight. First, according to our records,\nCarla, you took the order on January nineteenth for forty\nboxes of business envelopes and thirty boxes of manila\nenvelopes. Is this correct? And the order was supposed\nto be shipped out on the twenty-first."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Many customers find that product _____ is confusing and deceptive",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "diversify"
+            },
+            {
+              "letter": "B",
+              "text": "diverse"
+            },
+            {
+              "letter": "C",
+              "text": "diversity"
+            },
+            {
+              "letter": "D",
+              "text": "diversified"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "For the _____ designer, this job is fuli of rewards and opportunities",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "enterprise"
+            },
+            {
+              "letter": "B",
+              "text": "enterpriser"
+            },
+            {
+              "letter": "C",
+              "text": "enterprising"
+            },
+            {
+              "letter": "D",
+              "text": "enterpriseless"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Your full participation is _____ to our timely completion of this project",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "essence"
+            },
+            {
+              "letter": "B",
+              "text": "essences"
+            },
+            {
+              "letter": "C",
+              "text": "essential"
+            },
+            {
+              "letter": "D",
+              "text": "essentialty"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We need to have a spare copier since the only one that is _____ is on its last leg",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "functioned"
+            },
+            {
+              "letter": "B",
+              "text": "functions"
+            },
+            {
+              "letter": "C",
+              "text": "functional"
+            },
+            {
+              "letter": "D",
+              "text": "function"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "In order to _____ our lead in the market, we'll have to find a cheaper source of industrial supplies",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "maintainable"
+            },
+            {
+              "letter": "B",
+              "text": "maintain"
+            },
+            {
+              "letter": "C",
+              "text": "maintaining"
+            },
+            {
+              "letter": "D",
+              "text": "maintainability"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "She _____ changed the topic of conversation, thus preventing a disagreement between her colleagues from turning into an argument",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "smoothly"
+            },
+            {
+              "letter": "B",
+              "text": "smooth out"
+            },
+            {
+              "letter": "C",
+              "text": "smooth"
+            },
+            {
+              "letter": "D",
+              "text": "smoothed"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: Ail office staff\nFrom: Luis Mendez, Office Manager\nRe: Ordering office supplies\nThere has been a lot of confusion recently regarding the ordering of office supplies. In order to maintain a consistent\nstock Of —IL supplies, from now on all supply orders must go through me. There are forms in my office that you\nmay use to order the supplies that you need. I can _I_Z_ supplies for you within three days of receiving your order\nform if it is filled out properly. By following this procedure, the office will function more _l.a_, and we can be sure\nthat we will always have quality supplies on hand when we need them. We will also avoid the problem of ordering\nsupplies that we already have. Thank you for your cooperation.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "essence"
+              },
+              {
+                "letter": "B",
+                "text": "essential"
+              },
+              {
+                "letter": "C",
+                "text": "essentials"
+              },
+              {
+                "letter": "D",
+                "text": "essentially"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "obtaining"
+              },
+              {
+                "letter": "B",
+                "text": "to obtain"
+              },
+              {
+                "letter": "C",
+                "text": "obtains"
+              },
+              {
+                "letter": "D",
+                "text": "obtain"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "smooth"
+              },
+              {
+                "letter": "B",
+                "text": "smoothly"
+              },
+              {
+                "letter": "C",
+                "text": "smoother"
+              },
+              {
+                "letter": "D",
+                "text": "smoothness"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "108 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following letter and memo.\nMemo\nApril 12\nGisela Freeman\nDear Business Owner,\nFrom: James Riley\nNew supply store\nThe Supply Closet, Inc., is a new omc•e supply\nstore in your neighborhood. We opened last month\nPlease see the attached letter from the Supply Closet,\nright across the street from the post omce. We are\nInc. I think we should ty diem out. I know we\nyour local source for quality office supplies, includmaintain an account with the Riverdale Supply\ning all office stationey, packing materials, folders,\nCompany, but I am not completely satisfied with them\npens, note pads, and more. We provide you with\nas a source for supplies. I would like to find a supplier\nthe everyday items you need to keep your business\nwith more diverse merchandise. I'd like you to visit the\nfuncåoning smoothly. In order to introduce our-\nSupply Closet sometime this week and purchase some\nselves to you, we are enclosing a coupon for 20 perstationery. We need to do a big mailing at the begincent off your entire purchase during your first visit\nning of May, so we'll need some manila envelopes and\nto the Supply Closet. Please visit us soon.\nletter paper. You can use the coupon that came with\nthe letter. Look at the items they have for sale 'did see\nSincerely yours, how it compares with the Riverdale Supply Company.\nIf it looks like they re a better source for supplies, we\nMartha and Bill Heywood\ncan start ordering from them regularly. Thank you.\nOwners\nCoupon expires June 30."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When did the Supply Closet open?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "March"
+              },
+              {
+                "letter": "B",
+                "text": "April"
+              },
+              {
+                "letter": "C",
+                "text": "May"
+              },
+              {
+                "letter": "D",
+                "text": "June"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What can a customer get during his first visit to the store?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A free pen"
+              },
+              {
+                "letter": "B",
+                "text": "An introduction"
+              },
+              {
+                "letter": "C",
+                "text": "A discount"
+              },
+              {
+                "letter": "D",
+                "text": "A stamp"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why doesn't James Riley like the Riverdale Supply Company?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It's too near the post office"
+              },
+              {
+                "letter": "B",
+                "text": "It doesn't function smoothly"
+              },
+              {
+                "letter": "C",
+                "text": "It's far from the neighborhood"
+              },
+              {
+                "letter": "D",
+                "text": "It doesn't have a variety of merchandise"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word smoothly in line 8 of the letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "easily"
+              },
+              {
+                "letter": "B",
+                "text": "quickly"
+              },
+              {
+                "letter": "C",
+                "text": "profitably"
+              },
+              {
+                "letter": "D",
+                "text": "carefully"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word maintain in tine 3 of the memo is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "open"
+              },
+              {
+                "letter": "B",
+                "text": "pay"
+              },
+              {
+                "letter": "C",
+                "text": "apply"
+              },
+              {
+                "letter": "D",
+                "text": "keep"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

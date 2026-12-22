@@ -1,0 +1,635 @@
+{
+  "lessonId": 14,
+  "title": "Salaries and Benefits",
+  "audioUrl": "/api/exercises/lessons/14/audio",
+  "photoUrl": "/images/lessons/lesson-14.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "basis",
+      "be aware of",
+      "benefits",
+      "compensated",
+      "delicate",
+      "eligible",
+      "flexibility",
+      "negotiated",
+      "raise",
+      "retirement",
+      "vested",
+      "wage"
+    ],
+    "passage": "An important part of the job search often comes after an offer has been made. Papers should not be signed until you have successfully {{1}} your salary and {{2}} You want to make sure you will be adequately {{3}} for your skills, work, and time. This is a {{4}} and difficult area. You should {{5}} what the salary ranges are at the company and in the field. Some workers are not on a salary; rather they work for an hourly {{6}} In some cases, workers who earn an hourly wage have more {{7}} with the hours they work. The trade-off is that the worker may not receive any benefits. For those workers on a salary, the base salary that is negotiated is critical, because most subsequent pay raises come in small incremental amounts. Most companies have a review process either on an annual or semiannual {{8}}. As a result of the review, an employee may receive a {{9}} Each employee has a unique situation. Health insurance coverage and {{10}} plans may be essential to some employees, whereas they are not important to others. Many companies will offer benefits in such a way that it is to the employee's advantage to stay with the company for a longer period of time. Employees may not be {{11}} to sign up for a retirement plan until they have been with the company for one year and employees are not fully {{12}} in these plans until they have five years of service under their belts. Some bonus plans are paid out over a period of years. Vacation time increases after more years of service.",
+    "answers": {
+      "1": "negotiated",
+      "2": "benefits",
+      "3": "compensated",
+      "4": "delicate",
+      "5": "be aware of",
+      "6": "wage",
+      "7": "flexibility",
+      "8": "basis",
+      "9": "raise",
+      "10": "retirement",
+      "11": "eligible",
+      "12": "vested"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/14/audio",
+      "photoUrl": "/images/lessons/lesson-14.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why is the man disappointed?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "His health coverage is poor"
+            },
+            {
+              "letter": "B",
+              "text": "He asked for too much compensation"
+            },
+            {
+              "letter": "C",
+              "text": "He doesn't know how to negotiate"
+            },
+            {
+              "letter": "D",
+              "text": "He doesn't earn enough money"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How long has he been working at the company?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two months"
+            },
+            {
+              "letter": "B",
+              "text": "Four months"
+            },
+            {
+              "letter": "C",
+              "text": "Six months"
+            },
+            {
+              "letter": "D",
+              "text": "Nine months"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What benefit does he get?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Life insurance"
+            },
+            {
+              "letter": "B",
+              "text": "Health insurance"
+            },
+            {
+              "letter": "C",
+              "text": "Paid vacation"
+            },
+            {
+              "letter": "D",
+              "text": "Regular raises. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How often are raises given?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Once a year"
+            },
+            {
+              "letter": "B",
+              "text": "Twice a year"
+            },
+            {
+              "letter": "C",
+              "text": "At an employee's request"
+            },
+            {
+              "letter": "D",
+              "text": "Whenever an employee is eligible for a raise"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where should employees go to learn more about wage increases?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The Employee Handbook"
+            },
+            {
+              "letter": "B",
+              "text": "Their paycheck stubs"
+            },
+            {
+              "letter": "C",
+              "text": "Their contract"
+            },
+            {
+              "letter": "D",
+              "text": "Their supervisor. the best response"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How many days of paid vacation does each employee get?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Five"
+            },
+            {
+              "letter": "B",
+              "text": "Ten"
+            },
+            {
+              "letter": "C",
+              "text": "Fourteen"
+            },
+            {
+              "letter": "D",
+              "text": "Forty-two"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The woman is raising her salary.\n(B) The workers are negotiating their pay.\n(C) The retiree is being honored.\n(D) The lunch hour is flexible.\nPart 2: Question—Response\nNumber 2.\nWho is eligible to participate in the retirement plan?\n(A) She has already retired.\n(B) Employees who've been with us for at least\nthree months.\n(C) You need to be aware of these benefits.\nNumber 3.\nWhen will I get a raise?\n(A) Your first salary review will be in six months.\n(B) Lift it a little bit higher, please.\n(C) Usually four to six percent of your current\nsalary.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] We can't seem to make ends meet with my hourly\nwage.\n[W] I think it's time for you to ask for a raise.\n[MI I don't want to ask for too much compensation. I'm\ngetting health insurance, afier all, and I've only been\nworking there for six months.\n[W] But, you've been working hard. You should get\nregular wage increases. You deserve it. You deserve\npaid vacation and life insurance, too.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nPlease open your Employee Handbook to page seven.\nThis section deals with your salary and salary increases.\nYou will have an annual salary review. The average\nraise is 4.2 percent a year, just above the cost of living.\nAlso, be aware that not all employees get a raise.\nCompensation is based solely on performance and your\ncontribution to the company, and, sure enough, each\nyear we find that some employees are not eligible for a\nraise. We have a clearly outlined review process in\nplace, which your supervisor wilt go over with you. Let's\ntake a look at benefits. Each employee gets ten days of\npaid vacation a year in addition to major national\nholidays. You also get five days of sick leave annually."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "All temporary workers are paid on an hourly and receive no benefits",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "base"
+            },
+            {
+              "letter": "B",
+              "text": "based"
+            },
+            {
+              "letter": "C",
+              "text": "basis"
+            },
+            {
+              "letter": "D",
+              "text": "basic"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "What is the company's policy on _____ for part-time workers?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "benefited"
+            },
+            {
+              "letter": "B",
+              "text": "beneficial"
+            },
+            {
+              "letter": "C",
+              "text": "benefits"
+            },
+            {
+              "letter": "D",
+              "text": "benefit"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The tired employee hoped that she would be for all the long hours she kept and weekends she worked",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "compensation"
+            },
+            {
+              "letter": "B",
+              "text": "compensates"
+            },
+            {
+              "letter": "C",
+              "text": "compensated"
+            },
+            {
+              "letter": "D",
+              "text": "compensate"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Sometimes the manager is too _____ and his workers take advantage of him",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "flex"
+            },
+            {
+              "letter": "B",
+              "text": "flexible"
+            },
+            {
+              "letter": "C",
+              "text": "flexibly"
+            },
+            {
+              "letter": "D",
+              "text": "flexibility"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If the _____ continue into the evening, we will break for dinner at six",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "negotiator"
+            },
+            {
+              "letter": "B",
+              "text": "negotiations"
+            },
+            {
+              "letter": "C",
+              "text": "negotiate"
+            },
+            {
+              "letter": "D",
+              "text": "negotiated"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "No one is sure what will happen to the company when the president finally",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "retires"
+            },
+            {
+              "letter": "B",
+              "text": "retirement"
+            },
+            {
+              "letter": "C",
+              "text": "retired"
+            },
+            {
+              "letter": "D",
+              "text": "retiree"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "To all union members:\nYour union has been working for you. You may __1ß_ aware that we have been negotiating with management for\nimprovements in the benefits package. Yesterday an agreement was reached on the following points:\n1) All employees of the company will be —I-Z— for an increase in wages every six months, following a\nperformance review. Reasons for refusal to give a raise must be carefully documented according to union\nguidelines.\n2) Employees _g_ at one and a half times their usual hourly wages for overtime hours. Any time worked\nbeyond 40 hours a week counts as overtime.\n3) Part-time employees can now receive full health benefits. It is each employee's responsibility to complete and\nsubmit the application forms. Part-time employees are also guaranteed five days of paid vacation per year.\nThese two benefits apply to employees who work a minimum of 20 hours per week on a permanent basis.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "be"
+              },
+              {
+                "letter": "B",
+                "text": "is"
+              },
+              {
+                "letter": "C",
+                "text": "are"
+              },
+              {
+                "letter": "D",
+                "text": "were"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "flexible"
+              },
+              {
+                "letter": "B",
+                "text": "beneficial"
+              },
+              {
+                "letter": "C",
+                "text": "eligible"
+              },
+              {
+                "letter": "D",
+                "text": "negotiable"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "will compensate"
+              },
+              {
+                "letter": "B",
+                "text": "are going to compensate"
+              },
+              {
+                "letter": "C",
+                "text": "will be compensated"
+              },
+              {
+                "letter": "D",
+                "text": "have to compensate"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "88 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following e-mail message.\nJames Porter\nFrom: Helene Bourassa\nSubject: Re: Benefits questions\nDear James,\nI will try to clari.fr for you your questions about retirement benefits.\n'lime of retirement: The time at which an employee can retire is calculated on the basis of age and number of years of service to the company. An employee of the company can refire with full benefits at age 55 if he or she has worked a minimum of 30 years for the company. Employees can refire at age 60 or above with 25 years of seMce to the company. Since\nyou are younger than 60 years old and have worked for the company for 22 years, you won't be eligible to retire for another few years.\nBenefits for your spouse: I how this is a delicate matter, but it is important to Imow about. If you die before your spouse,\nshe will conånue to receive hill retirement benefits for the rest of her life.\nHealth insurance: Retirees are eligible to receive health insurance. There are several packages to choose from, and I will\nsend you brochures about them. Your spouse will also be eligible for health coverage when you retire. If you happen to\nhave any dependent children under the age of 21 and l.iG.ng at home, they, too, will be eliéble for health coverage,\nI hope this your quesåons. Please don't hesitate to contact me if you need any further information.\nHelene"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How old is James Porter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Between 22 and 25"
+              },
+              {
+                "letter": "B",
+                "text": "25"
+              },
+              {
+                "letter": "C",
+                "text": "Younger than 60"
+              },
+              {
+                "letter": "D",
+                "text": "Exactly 60"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who can receive retirement benefits after James dies?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "His children"
+              },
+              {
+                "letter": "B",
+                "text": "His wife"
+              },
+              {
+                "letter": "C",
+                "text": "All of his dependents"
+              },
+              {
+                "letter": "D",
+                "text": "Nobody"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who can get health coverage when James retires?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "His 19-year-old son who lives at home"
+              },
+              {
+                "letter": "B",
+                "text": "His 20-year-old daughter who lives with her spouse"
+              },
+              {
+                "letter": "C",
+                "text": "Any of his children who want it"
+              },
+              {
+                "letter": "D",
+                "text": "only his wife"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word basis in line 2 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "solution"
+              },
+              {
+                "letter": "B",
+                "text": "formula"
+              },
+              {
+                "letter": "C",
+                "text": "amount"
+              },
+              {
+                "letter": "D",
+                "text": "foundation"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word delicate in line 7 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "sensitive"
+              },
+              {
+                "letter": "B",
+                "text": "complicated"
+              },
+              {
+                "letter": "C",
+                "text": "necessary"
+              },
+              {
+                "letter": "D",
+                "text": "interesting"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

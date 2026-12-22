@@ -1,0 +1,635 @@
+{
+  "lessonId": 33,
+  "title": "Ordering Lunch",
+  "audioUrl": "/api/exercises/lessons/33/audio",
+  "photoUrl": "/images/lessons/lesson-33.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "burdensome",
+      "common",
+      "delivered",
+      "elegant",
+      "falls to",
+      "impress",
+      "individual",
+      "list",
+      "multiple",
+      "narrow",
+      "pick up",
+      "settled"
+    ],
+    "passage": "As the office manager, it usually {{1}} Lucia to order the food for a working lunch or an office party. Lucia finds ordering food for a working lunch to be especially {{2}} First, in order to avoid placing {{3}} small orders from different food establishments, she must {{4}} down the choice to one kind of food. The most {{5}} choices are sandwiches and {{6}} pizzas. Once she has {{7}} on a good choice, she calls a restaurant or other food service on her approved {{8}} Usually she needs the food {{9}} so she does not have to leave the office and {{10}} the order herself. In case of a more formal lunch, where her boss is trying to {{11}} new clients, for example, Lucia will call a catering service that can provide a more {{12}} meal.",
+    "answers": {
+      "1": "falls to",
+      "2": "burdensome",
+      "3": "multiple",
+      "4": "narrow",
+      "5": "common",
+      "6": "individual",
+      "7": "settled",
+      "8": "list",
+      "9": "delivered",
+      "10": "pick up",
+      "11": "impress",
+      "12": "elegant"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/33/audio",
+      "photoUrl": "/images/lessons/lesson-33.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why does the man want to have lunch at the office?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It is burdensome to leave the office"
+            },
+            {
+              "letter": "B",
+              "text": "He has a bad impression of the restaurant"
+            },
+            {
+              "letter": "C",
+              "text": "The office is more elegant than the restaurant"
+            },
+            {
+              "letter": "D",
+              "text": "He wants to show slides during lunch"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who will the man have lunch with?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The woman"
+            },
+            {
+              "letter": "B",
+              "text": "The sales staff"
+            },
+            {
+              "letter": "C",
+              "text": "The regional manager"
+            },
+            {
+              "letter": "D",
+              "text": "The conference attendees"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What time will lunch be delivered?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Noon"
+            },
+            {
+              "letter": "B",
+              "text": "1:00"
+            },
+            {
+              "letter": "C",
+              "text": "1:30"
+            },
+            {
+              "letter": "D",
+              "text": "2:00. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What takes 10 minutes?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Delivering the order"
+            },
+            {
+              "letter": "B",
+              "text": "Selecting a meal from the list"
+            },
+            {
+              "letter": "C",
+              "text": "Getting the food ready to be picked up"
+            },
+            {
+              "letter": "D",
+              "text": "Making a group order"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How much does a delivery cost?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "15 percent"
+            },
+            {
+              "letter": "B",
+              "text": "50 cents"
+            },
+            {
+              "letter": "C",
+              "text": "It's free"
+            },
+            {
+              "letter": "D",
+              "text": "50 percent"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What kind of food can be ordered from the Parkside Café?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Rice"
+            },
+            {
+              "letter": "B",
+              "text": "Meat"
+            },
+            {
+              "letter": "C",
+              "text": "Sandwiches"
+            },
+            {
+              "letter": "D",
+              "text": "Ice cream"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked number 1.\nThe customer is settling the bill.\n(B) The waiter is picking up the glass.\n(C) The individual is ordering his lunch.\n(D) The patron is making a list.\nPart 2: Question—Response\nNumber 2.\nDoes your restaurant have free delivery?\n(A) Yes, deliveries are free on orders of ten\ndollars or more.\n(B) Yes, we charge a fee for that service.\nYes, we make deliveries after three.\nNumber 3.\nWould you like that order delivered, or will you pick it\n(A) Yes, please pick it up.\n(B) I'll pick it up in half an hour.\n(C) Pick up after yourself.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI Will you please arrange for an elegant lunch to be\ndelivered to the office during the regional manager's\nvisit?\n[WI That's such an annoying burden. It always falls to\nme to arrange these things. Why don't you just go to a\nrestaurant?\n[MI I need to show our impressive sales data during\nlunch and can't show slides at a restaurant.\n[WI All right, then. I'll call the restaurant soon, and i'll\nask for the lunch to be delivered by one o'clock. I\nsuppose you'll want it served in the conference room.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nDon't settle for uninteresting food and slow service.\nOrder your next lunch from the Parkside Café, where\nspeedy service is guaranteed. We're here to meet the\nneeds of busy business people like you, and ordering\nfrom us is so easy. Simply make your selection from our\nlist of made-to-order sandwiches and salads, then call in\nyour order, and it will be ready to be picked up in ten\nminutes, guaranteed. Or have your meal delivered\ndirectly to your office. Our delivery fee is just fifteen\npercent of the price of your order. We handle both\nindividual and group orders."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "George no longer wants to be in charge of lunch orders because he finds that job too",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "burdens"
+            },
+            {
+              "letter": "B",
+              "text": "burdened"
+            },
+            {
+              "letter": "C",
+              "text": "burden"
+            },
+            {
+              "letter": "D",
+              "text": "burdensome"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We _____ meet the delivery person in the lobby to pick up our orders",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "common"
+            },
+            {
+              "letter": "B",
+              "text": "in common"
+            },
+            {
+              "letter": "C",
+              "text": "commonly"
+            },
+            {
+              "letter": "D",
+              "text": "commonness"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ from that restaurant always arrive late",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "delivers"
+            },
+            {
+              "letter": "B",
+              "text": "deliveries"
+            },
+            {
+              "letter": "C",
+              "text": "delivered"
+            },
+            {
+              "letter": "D",
+              "text": "delivering"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Despite being served in disposable containers, the meal had an _____ touch",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "elegant"
+            },
+            {
+              "letter": "B",
+              "text": "elegance"
+            },
+            {
+              "letter": "C",
+              "text": "elegantly"
+            },
+            {
+              "letter": "D",
+              "text": "elegancy"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Our office manager was so _____ by the speed of the delivery, she decided to order from them again",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "impressive"
+            },
+            {
+              "letter": "B",
+              "text": "impressed"
+            },
+            {
+              "letter": "C",
+              "text": "impression"
+            },
+            {
+              "letter": "D",
+              "text": "impressionable"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Let's order _____ so we can all get what we want for lunch",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "individualize"
+            },
+            {
+              "letter": "B",
+              "text": "individualist"
+            },
+            {
+              "letter": "C",
+              "text": "individually"
+            },
+            {
+              "letter": "D",
+              "text": "individual"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: All department staff\nFrom: J. Holtzman, Manager\nRe: Ordering Lunch\n[t has long been the practice in this department to order lunch to be served during department meetings. While this is\na custom we all enjoy, it has become a _1_6_ on our budget. Therefore, I have developed the following guidelines\nfor ordering meeting lunches.\n— We cannot afford to constantly order elegant lunches. Please limit your orders to common, everyday lunch choices\nsuch as sandwiches and salads.\n— There are many restaurants in the area that offer take-out lunches. I will _I_Z_ the choices down to three or four\nplaces that have reasonable prices, then let you know which they are. Please order only from the restaurants on\nthe approved list.\n— We will no longer pay for delivery. All lunch orders must be ______(18)______ up in person.\nThank you in advance for your cooperation.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "burden"
+              },
+              {
+                "letter": "B",
+                "text": "burglar"
+              },
+              {
+                "letter": "C",
+                "text": "burnish"
+              },
+              {
+                "letter": "D",
+                "text": "burnoose"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "select"
+              },
+              {
+                "letter": "B",
+                "text": "allow"
+              },
+              {
+                "letter": "C",
+                "text": "enlarge"
+              },
+              {
+                "letter": "D",
+                "text": "narrow"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "stood"
+              },
+              {
+                "letter": "B",
+                "text": "taken"
+              },
+              {
+                "letter": "C",
+                "text": "looked"
+              },
+              {
+                "letter": "D",
+                "text": "picked"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "210 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following advertisement and e-mail message.\nNow Open Molly Anderson\nFrorn: Jerry' Pinskv\nThe Broad Street Eaten.' Subject: New restaurant\nBroad Street\nphone: 298-094.3 Ili Molly.\nServing breakfhst and lunch Have vou heard about the Broa(l Street Eatery?\nMonday—Saturday 6:3() A.M. — 2:30 P.M. that new place that opened up last rnonth just around\nthe corner. I think we should order the lunch for this\nI)on't settle for the cormnon lunch Friday's tneeting front there. Sorne of the Inenu choicchoices vou can find anvwhere. es look quite elegant and sure will inpress our\nclients. Best of all, the prices are quite reasonable. I'll\nAt the Broad Street Eatery, sen(l you a list later of what I want you to order. Since\nwe offer a ternpting range of soups, thc order will be latge, I think you should call it in the\nsan(lwiches, ancl salads för the discerning eater. (lav before the Illeetinu. I 'ln sure we'll qualify för the\nfree deliverv, so you WOIÉt have to worry about picking\nWe specialize in take-out orders. Call ahead for pick up. it up. That will lighten your burden a bit. Thanks ror\nyour help with this.\nWe also oflér free delivery on all orders over $3().\nCl'here is a percent delivery charge on srnaller or(lers.) Jerry"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When should Molly place the lunch order?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Monday"
+              },
+              {
+                "letter": "B",
+                "text": "Thursday"
+              },
+              {
+                "letter": "C",
+                "text": "Friday"
+              },
+              {
+                "letter": "D",
+                "text": "Saturday"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "If the order costs $45, how much will the delivery charge be?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "$0"
+              },
+              {
+                "letter": "B",
+                "text": "$3"
+              },
+              {
+                "letter": "C",
+                "text": "$4.50"
+              },
+              {
+                "letter": "D",
+                "text": "$30"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is Jerry's opinion of the restaurant?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It's too far away"
+              },
+              {
+                "letter": "B",
+                "text": "The prices are very high"
+              },
+              {
+                "letter": "C",
+                "text": "It should be open later"
+              },
+              {
+                "letter": "D",
+                "text": "The food looks good"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word common in line 7 of the advertisement is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "usual"
+              },
+              {
+                "letter": "B",
+                "text": "boring"
+              },
+              {
+                "letter": "C",
+                "text": "tasty"
+              },
+              {
+                "letter": "D",
+                "text": "different"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word elegant in line 5 of the e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "ordinary"
+              },
+              {
+                "letter": "B",
+                "text": "expensive"
+              },
+              {
+                "letter": "C",
+                "text": "pleasing"
+              },
+              {
+                "letter": "D",
+                "text": "large"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

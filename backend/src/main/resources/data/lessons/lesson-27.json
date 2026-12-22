@@ -1,0 +1,635 @@
+{
+  "lessonId": 27,
+  "title": "Board Meetings and Committees",
+  "audioUrl": "/api/exercises/lessons/27/audio",
+  "photoUrl": "/images/lessons/lesson-27.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "adhered to",
+      "agenda",
+      "brought up",
+      "concluded",
+      "go ahead",
+      "goals",
+      "lengthy",
+      "matters",
+      "periodicalfy",
+      "priority",
+      "progress",
+      "waste"
+    ],
+    "passage": "Committee meetings are a frequent and necessary event at almost every company. In order for meetings to be productive and not viewed as a {{1}} of time, they should be run efficiently. Critical to the success of any meeting is the {{2}} Everyone who attends the meeting should be aware of the agenda and be prepared to discuss the {{3}} at hand and the {{4}} to be accomplished. To avoid {{5}} discussions, time frames should be set and {{6}} The meeting is called to order by the chairperson. Attendance is taken and agenda items are {{7}} one by one. In general, {{8}} topics should be at the beginning of fre agenda, to make sure that the attendees are able to discuss them fully and make timely decisions. Once the {{9}} is given for a plan or project, a plan of action is developed. The committee must then {{10}} check up on the {{11}} of that plan. The meeting is {{12}} without any outstanding issues and a date for the next meeting is set.",
+    "answers": {
+      "1": "waste",
+      "2": "agenda",
+      "3": "matters",
+      "4": "goals",
+      "5": "lengthy",
+      "6": "adhered to",
+      "7": "brought up",
+      "8": "priority",
+      "9": "go ahead",
+      "10": "periodicalfy",
+      "11": "progress",
+      "12": "concluded"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/27/audio",
+      "photoUrl": "/images/lessons/lesson-27.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What do the speakers say about the meeting?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "They had a good time"
+            },
+            {
+              "letter": "B",
+              "text": "A lot was accomplished"
+            },
+            {
+              "letter": "C",
+              "text": "Important matters were discussed"
+            },
+            {
+              "letter": "D",
+              "text": "It was too long"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How long did the meeting last?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two hours"
+            },
+            {
+              "letter": "B",
+              "text": "Three hours"
+            },
+            {
+              "letter": "C",
+              "text": "Four hours"
+            },
+            {
+              "letter": "D",
+              "text": "Nine hours"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What will the speakers do the next time there is a meeting?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Look at the agenda"
+            },
+            {
+              "letter": "B",
+              "text": "Accomplish more things"
+            },
+            {
+              "letter": "C",
+              "text": "Avoid attending it"
+            },
+            {
+              "letter": "D",
+              "text": "Plan it better. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is this talk about?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "How to have a better staff meeting"
+            },
+            {
+              "letter": "B",
+              "text": "How to make speeches"
+            },
+            {
+              "letter": "C",
+              "text": "How to write an agenda"
+            },
+            {
+              "letter": "D",
+              "text": "How to develop guidelines"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What are the listeners asked to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Make long speeches"
+            },
+            {
+              "letter": "B",
+              "text": "Discuss personal matters"
+            },
+            {
+              "letter": "C",
+              "text": "Bring something to the meeting"
+            },
+            {
+              "letter": "D",
+              "text": "Follow the agenda"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What will happen at 4:30?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The meeting will end"
+            },
+            {
+              "letter": "B",
+              "text": "Goals will be discussed"
+            },
+            {
+              "letter": "C",
+              "text": "Guidelines will be presented"
+            },
+            {
+              "letter": "D",
+              "text": "A new item will be introduced"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The periodicals are on the stand.\n(B) The cars are going ahead.\n(C) The waste basket is under the table.\n(D) The meeting is adhering to an agenda.\nPart 2: Question—Response\nNumber 2.\nDo your staff members meet periodically?\n(A) They read several newspapers and\nmagazines.\n(B) I haven't seen him for quite a long period.\n(C) We have a meeting every Friday.\nNumber 3.\nHow did the meeting go?\n(A) It was right after lunch.\n(B) It was in the boardroom.\n(C) It was a real waste of time.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] That meeting was such a waste of time.\n[WI You're right. It was too lengthy, and we didn't\naccomplish anything.\n[MI We were in there for three hours, and no one even\nbrought up the most important matters on the agenda.\nNext time there's one of these meetings, remind me not\nto attend it.\n[W] I'm with you. I don't plan to go to another one of\nthese meetings, either.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nIn order to keep everyone from feeling that this meeting\nis a waste of time, I've developed the following\nguidelines. Please adhere to them. One: Please discuss\nonly the items on the agenda. This is not the time to\nbring up irrelevant or personal matters. Two: Please do\nnot make unnecessarily lengthy speeches. Make your\npoint as quickly and clearly as possible. Three: My goal\nis to conclude this meeting by four thirty. We will be able\nto do this if we all follow the guidelines. Thank you for\nyour cooperation."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "When using these facilities, please _____ to the rules posted by the door",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "adhere"
+            },
+            {
+              "letter": "B",
+              "text": "adhering"
+            },
+            {
+              "letter": "C",
+              "text": "adherence"
+            },
+            {
+              "letter": "D",
+              "text": "adhered"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "As the chairman stood to give his everyone in the room was listening",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "conclusion"
+            },
+            {
+              "letter": "B",
+              "text": "conclude"
+            },
+            {
+              "letter": "C",
+              "text": "conclusive"
+            },
+            {
+              "letter": "D",
+              "text": "concluding"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "George decided to _____ his business trip by a few days so he could do some sightseeing",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "length"
+            },
+            {
+              "letter": "B",
+              "text": "lengthen"
+            },
+            {
+              "letter": "C",
+              "text": "lengthy"
+            },
+            {
+              "letter": "D",
+              "text": "lengthened"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The original members of the committee met for lunch or dinner",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "period"
+            },
+            {
+              "letter": "B",
+              "text": "periods"
+            },
+            {
+              "letter": "C",
+              "text": "periodically"
+            },
+            {
+              "letter": "D",
+              "text": "periodic"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "As her first _____ , the committee chairwoman wanted to attract new, energetic members to the group",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "prior"
+            },
+            {
+              "letter": "B",
+              "text": "priority"
+            },
+            {
+              "letter": "C",
+              "text": "prioritize"
+            },
+            {
+              "letter": "D",
+              "text": "prioritized"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Even as they _____ through the hundreds of pages of supporting material, the committee was still not convinced that the project was justified",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "progression"
+            },
+            {
+              "letter": "B",
+              "text": "progressed"
+            },
+            {
+              "letter": "C",
+              "text": "progresses"
+            },
+            {
+              "letter": "D",
+              "text": "progressive"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: Department Staff\nFrom: Alison Roth, Department Manager\nRe: Meeting\nAll members of the department staff are requested to attend a department meeting next Friday morning. As you know,\nwe meet 16 to review our work of the past months and finalize plans for the coming months. The goal of this\nFriday's meeting is to set our priorities for the next six months. The meeting agenda is attached for your review. Let's\nagree to follow the agenda and not __I_Z_ other matters at this time so that we can finish the meeting in a timely\nmanner. The most important item on the agenda is the budget. We need to take a careful look at our spending\npractices. We _l_a_ too much money over the past six months. Please come with ideas about how we can use our\nfunds more efficiently in the future. Please arrive at the meeting on time so that we can conclude before 12:00.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "period"
+              },
+              {
+                "letter": "B",
+                "text": "periodic"
+              },
+              {
+                "letter": "C",
+                "text": "periodical"
+              },
+              {
+                "letter": "D",
+                "text": "periodically"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "set back"
+              },
+              {
+                "letter": "B",
+                "text": "go ahead"
+              },
+              {
+                "letter": "C",
+                "text": "bring up"
+              },
+              {
+                "letter": "D",
+                "text": "adhere to"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "waste"
+              },
+              {
+                "letter": "B",
+                "text": "have wasted"
+              },
+              {
+                "letter": "C",
+                "text": "will waste"
+              },
+              {
+                "letter": "D",
+                "text": "are wasting"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "172 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following agenda and e-mail message.\nPerruche, Inc. To: Cynthia Weinstein\nFrom: Samuel Lyon\nAnnual Meeting Subject: Yesterdays meetmg\nMay 17,\n1:00 P.M. Hello Cynthia,\nAgenda We all missed you at yesterday's meeting,\nWe were concerned that a medical emer-\n1. Progress report on overseas expansion Robert Fleurat gency prevented your attendance but are\n2. Reducing waste in our plants Madeline Costello glad to know that you are an right now. The\n3. Reassessing our financial goals Jean Duprey meeHng went well, and we were able to\n4. Hiring and firing policies Cynthia Weinstein adhere to the agenda for die most part.\n5. Looking ahead: priorities for the next decade Samuel Lyon There was only one small change. Jean gave\nhis presentation on finance right after\nRobert since he had to leave early, Your secretary faxed a copy of your report to me, and\nI read it in your place. There were a few\nquestions which will be submitted to you by\ne-mail. The meeting was not lengthy at all.\nIn fact, even though we had scheduled three\nhours for the entire meeting, we actually\nconcluded half an hour earlier than that. You\nsee how emcient we have become, A copy of\nthe meeting minutes will be faxed to you\nbefore 5:00 today. I hope to speak with you\nsoon.\nSamuel"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What was the second item presented at the meeting?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Progress report on overseas expansion"
+              },
+              {
+                "letter": "B",
+                "text": "Reducing waste in our plants"
+              },
+              {
+                "letter": "C",
+                "text": "Reassessing our financial goals"
+              },
+              {
+                "letter": "D",
+                "text": "Hiring and firing policies"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who read the report on hiring and firing policies?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Madeline Costello"
+              },
+              {
+                "letter": "B",
+                "text": "Jean Duprey"
+              },
+              {
+                "letter": "C",
+                "text": "Cynthia Weinstein"
+              },
+              {
+                "letter": "D",
+                "text": "Samuel Lyon"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What time did the meeting end?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "1:00"
+              },
+              {
+                "letter": "B",
+                "text": "3:30"
+              },
+              {
+                "letter": "C",
+                "text": "4:00"
+              },
+              {
+                "letter": "D",
+                "text": "4:30"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word goals in line 3 of the agenda is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "objectives"
+              },
+              {
+                "letter": "B",
+                "text": "problems"
+              },
+              {
+                "letter": "C",
+                "text": "needs"
+              },
+              {
+                "letter": "D",
+                "text": "decisions"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The words adhere to in line 6 of the e-mail are closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "study"
+              },
+              {
+                "letter": "B",
+                "text": "design"
+              },
+              {
+                "letter": "C",
+                "text": "follow"
+              },
+              {
+                "letter": "D",
+                "text": "understand"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "lessonId": 23,
+  "title": "Investments",
+  "audioUrl": "/api/exercises/lessons/23/audio",
+  "photoUrl": "/images/lessons/lesson-23.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "aggressive (or conservative)",
+      "attitude",
+      "committed",
+      "conservative (or aggressive)",
+      "fund",
+      "invest",
+      "long-term",
+      "portfolio",
+      "pull out",
+      "resources",
+      "return",
+      "wise"
+    ],
+    "passage": "Investment is a common, everyday occurrence. Companies {{1}} BLANK _____ time and money in finding and training their employees. Employees invest in their own training and education. Financial investment takes place at a corporate level and at an individual level. Whether an individual or a company, a decision must be made on the percentage of {{2}} to have invested and the percentage to have in cash. To avoid making stupid decisions, many people use financial advisors. Financial advisors help individuals and corporations make {{3}} investment decisions. What kind of portfolio should be maintained? What should be in this {{4}} At what point should an investor pull back or {{5}} of the market? What kind of {{6}} should the investor realistically expect? How much risk can an investor take (both emotionally and financially)? Investors who are {{7}} for the {{8}} can more easily weather the ups and downs of a market. As one analyst commented, \"If you're staying awake at night thinking about the stock market, you probably have too much invested.\" Many employees have retirement plans at work. They decide what level of contribution to make to a certain {{9}} These decisions and large company decisions depend to a large degree on {{10}} Is the decision maker {{11}} or {{12}}? That attitude often depends on the age of the investor or on the stage and the needs of the business.",
+    "answers": {
+      "1": "invest",
+      "2": "resources",
+      "3": "wise",
+      "4": "portfolio",
+      "5": "pull out",
+      "6": "return",
+      "7": "committed",
+      "8": "long-term",
+      "9": "fund",
+      "10": "attitude",
+      "11": "conservative (or aggressive)",
+      "12": "aggressive (or conservative)"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/23/audio",
+      "photoUrl": "/images/lessons/lesson-23.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man recommend?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Investing mainly in natural resources"
+            },
+            {
+              "letter": "B",
+              "text": "Investing in various industries"
+            },
+            {
+              "letter": "C",
+              "text": "Investing aggressively"
+            },
+            {
+              "letter": "D",
+              "text": "Investing in the basket industry"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How much money has the man made through his investments?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "One million dollars"
+            },
+            {
+              "letter": "B",
+              "text": "Two million dollars"
+            },
+            {
+              "letter": "C",
+              "text": "Five million dollars"
+            },
+            {
+              "letter": "D",
+              "text": "Ten million dollars"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What will the woman do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Take her money out of the stock market"
+            },
+            {
+              "letter": "B",
+              "text": "Hire an investment advisor"
+            },
+            {
+              "letter": "C",
+              "text": "Start a marketing business"
+            },
+            {
+              "letter": "D",
+              "text": "Follow the man's investment strategy. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is this talk about?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "How to invest in the stock market"
+            },
+            {
+              "letter": "B",
+              "text": "How to choose a good college"
+            },
+            {
+              "letter": "C",
+              "text": "How to choose investments"
+            },
+            {
+              "letter": "D",
+              "text": "How to save money for college"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When should parents start saving money for college?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two or three years from now"
+            },
+            {
+              "letter": "B",
+              "text": "When their children are small"
+            },
+            {
+              "letter": "C",
+              "text": "After they have had two or three children"
+            },
+            {
+              "letter": "D",
+              "text": "When their children are in high school"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How often should parents put money in the stock market?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Every month"
+            },
+            {
+              "letter": "B",
+              "text": "Every two or three months"
+            },
+            {
+              "letter": "C",
+              "text": "Every year"
+            },
+            {
+              "letter": "D",
+              "text": "Every two or three years"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The brokers are bidding aggressively.\n(B) He's returning the products to the storeroom.\nThe supplies are out of stock.\n(D) He's making a phone call.\nPart 2: Question—Response\nNumber 2.\nWho can give me advice about my portfolio?\n(A) My stockbroker can help you with your\ninvestments.\n(B) It's a very nice portfolio.\n(C) I think you made a wise choice.\nNumber 3.\nWill'l get a good return on this investment?\nPlease return it to me when you've finished.\n(B) I'm sorry, we don't accept returns.\n(C) You should earn at feast a fifteen percent\nreturn.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] In order to minimize risk, investors should maintain\na diverse portfolio by putting their money in various\nindustry investments.\n[WI You mean we should invest in natural resources as\nwell as in manufacturing industries?\n[MI Perhaps. Unless you are very aggressive, you don't\nwant to put all your eggs in one basket. In fact, I have\nmade close to a million dollars in the past ten years by\nfollowing the strategy of maintaining a diverse portfolio.\n[WI That's quite impressive. You know, I was thinking of\npulling all my money out of the stock market, but now I\nthink I'll stay in and follow your advice.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nHave you thought about how you will fund your\nchildren's college education? Don't wait until they are in\nhigh school. The time to begin saving is when your\nchildren are still small. A good way to start is by\ninvesting some of your income in the stock market. You\nwill get a good return on your money there. The best\nstrategy is to commit a certain amount of your monthly\nincome to your stock investments. Even after just two or\nthree years, you should start to see your investment\ngrow. By the time your children are ready for college,\nyou'll be ready to pay for it."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The stockbroker recommended investing some money more",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "aggressive"
+            },
+            {
+              "letter": "B",
+              "text": "aggression"
+            },
+            {
+              "letter": "C",
+              "text": "aggressively"
+            },
+            {
+              "letter": "D",
+              "text": "aggressor"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "All employees are encouraged to a percentage of their earnings to the retirement fund",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "committed"
+            },
+            {
+              "letter": "B",
+              "text": "commit"
+            },
+            {
+              "letter": "C",
+              "text": "commitment"
+            },
+            {
+              "letter": "D",
+              "text": "committing"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Because he had made such _____ investments, he lost very little money when the stock market went down",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "conservative"
+            },
+            {
+              "letter": "B",
+              "text": "conserved"
+            },
+            {
+              "letter": "C",
+              "text": "conservatively"
+            },
+            {
+              "letter": "D",
+              "text": "conserve"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After months of study and research, the decided to put his money into new facilities and materials",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "investor"
+            },
+            {
+              "letter": "B",
+              "text": "investment"
+            },
+            {
+              "letter": "C",
+              "text": "investing"
+            },
+            {
+              "letter": "D",
+              "text": "invested"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "A good financial analyst will advise investors on strategies that will generate higher",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "returned"
+            },
+            {
+              "letter": "B",
+              "text": "returning"
+            },
+            {
+              "letter": "C",
+              "text": "returns"
+            },
+            {
+              "letter": "D",
+              "text": "returnable"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Is it _____ to consider funding a new project when we haven't even seen the returns from the last one?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "wisdom"
+            },
+            {
+              "letter": "B",
+              "text": "wisest"
+            },
+            {
+              "letter": "C",
+              "text": "wisely"
+            },
+            {
+              "letter": "D",
+              "text": "wise"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Many people try to save money by acting as their own investment advisors. This is not usually considered to be a\nwise choice, In the long term, it can actually end up costing the investor more money because of poor investment\ndecisions. A professional investment advisor understands investment options more thoroughly than the layperson\never could. A good investment advisor becomes familiar with her clients' _lß_ toward investing and gives advice\naccordingly. The advisor makes certain recommendations to clients who are conservative investors and makes\ndifferent recommendations to clients who prefer to invest more 17 . The best way to create a strong investment\n18 that matches your needs and preferred investing strategy is to work with a professional investment advisor.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "funds"
+              },
+              {
+                "letter": "B",
+                "text": "returns"
+              },
+              {
+                "letter": "C",
+                "text": "attitudes"
+              },
+              {
+                "letter": "D",
+                "text": "resources"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "aggressor"
+              },
+              {
+                "letter": "B",
+                "text": "aggression"
+              },
+              {
+                "letter": "C",
+                "text": "aggressive"
+              },
+              {
+                "letter": "D",
+                "text": "aggressively"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "portage"
+              },
+              {
+                "letter": "B",
+                "text": "portrait"
+              },
+              {
+                "letter": "C",
+                "text": "portfolio"
+              },
+              {
+                "letter": "D",
+                "text": "portmanteau"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "146 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two e-mail messages.\nTo: Amelia Waddell Peter Simpkins\nFrom: Peter Simpkins From: Amelia Waddell\nSubject: Investment Subject: Re: Investment\nHi Amelia, Hi Peter,\nI wondered if you would give me the name of your I would be happy to help you out. As a matter of fact,\ninvestment advisor. My business is doing very well this I just talked with my investment advisor this morning,\nyear. In fact, I am now making a lot more money than and she mentioned that she is looking for more\nI did when I had a job with a salary. I would prefer to clients. Her name is Susannah Oliveros. I have been\ninvest my profits in the stock market as I'm sure I working with her for several years and have always\nwould earn more money that way than just letting it been satisfied. I have gotten good returns on the\nearn interest in a bank account. Of course, I want to investrnents I have made with her. I will call you this\ninvest wisely, so I am looking for professional advice. afternoon, and we can discuss all the details then. I\nYou know I tend to have a conservative atytude will also give you her phone number so you can call\ntoward money, and I hope your advisor can help me her tomorrow. I how you will like her.\nmake some safe investments. Please get back to me\nsoon as I'd like to get started on this before the end of Amelia\nthe month. Thank.\nPeter"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did Peter write the e-mail message?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "He is looking for a job"
+              },
+              {
+                "letter": "B",
+                "text": "He needs some investment advice"
+              },
+              {
+                "letter": "C",
+                "text": "He lent some money to Amelia"
+              },
+              {
+                "letter": "D",
+                "text": "He is looking for new clients"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why does Peter have extra money to invest?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "He earned a lot of interest in his bank account"
+              },
+              {
+                "letter": "B",
+                "text": "He has a high salary"
+              },
+              {
+                "letter": "C",
+                "text": "His business is very profitable"
+              },
+              {
+                "letter": "D",
+                "text": "He made money in the stock market last year"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When will Amelia call Peter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "This morning"
+              },
+              {
+                "letter": "B",
+                "text": "This afternoon"
+              },
+              {
+                "letter": "C",
+                "text": "Tomorrow"
+              },
+              {
+                "letter": "D",
+                "text": "Before the end of the month"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word wisely in line 8 of the first e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "smartly"
+              },
+              {
+                "letter": "B",
+                "text": "carefully"
+              },
+              {
+                "letter": "C",
+                "text": "quickly"
+              },
+              {
+                "letter": "D",
+                "text": "easily"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word returns in line 6 of the second e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "goes back"
+              },
+              {
+                "letter": "B",
+                "text": "gives back"
+              },
+              {
+                "letter": "C",
+                "text": "suggestions"
+              },
+              {
+                "letter": "D",
+                "text": "profits"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

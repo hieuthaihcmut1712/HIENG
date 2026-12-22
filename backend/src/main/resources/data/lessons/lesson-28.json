@@ -1,0 +1,635 @@
+{
+  "lessonId": 28,
+  "title": "Quality Control",
+  "audioUrl": "/api/exercises/lessons/28/audio",
+  "photoUrl": "/images/lessons/lesson-28.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "brand",
+      "conform",
+      "defects",
+      "enhance",
+      "garment",
+      "inspect",
+      "perceive",
+      "repel",
+      "take back",
+      "throws out",
+      "uniform",
+      "wrinkle"
+    ],
+    "passage": "Alex is excited about his new job with Parapluie Rain Wear. As quality control manager, his job is to make sure that his company's goods {{1}} to standardized quality criteria and are free from {{2}} Before any {{3}} leaves the factory, Alex must {{4}} it. He knows that if he {{5}} a damaged garment before a customer sees it, he will {{6}} his company's reputation and increase the demand for their products. Alex must ensure that all products meet certain criteria: A customer who buys a raincoat that does not {{7}} rain will probably {{8}} the raincoat to the store and buy another {{9}} The same is true if the seams are not sewn tightly or the color is not {{10}}. Alex knows that, in addition to keeping out rain, the product must be attractive to look at and to touch. It should not {{11}} easily, and it should last a long time. Alex knows that it is important for customers to {{12}} his company's goods as quality products so that his company will profit— and he can get a raise.",
+    "answers": {
+      "1": "conform",
+      "2": "defects",
+      "3": "garment",
+      "4": "inspect",
+      "5": "throws out",
+      "6": "enhance",
+      "7": "repel",
+      "8": "take back",
+      "9": "brand",
+      "10": "uniform",
+      "11": "wrinkle",
+      "12": "perceive"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/28/audio",
+      "photoUrl": "/images/lessons/lesson-28.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the company do with garments that have defects?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It exchanges them for better products"
+            },
+            {
+              "letter": "B",
+              "text": "It throws them out"
+            },
+            {
+              "letter": "C",
+              "text": "It stores them at the factory"
+            },
+            {
+              "letter": "D",
+              "text": "It sells them at a discount"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How many of the garments end up with defects?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "15 percent"
+            },
+            {
+              "letter": "B",
+              "text": "16 percent"
+            },
+            {
+              "letter": "C",
+              "text": "50 percent"
+            },
+            {
+              "letter": "D",
+              "text": "60 percent"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What type of garment does the company manufacture?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Shirts"
+            },
+            {
+              "letter": "B",
+              "text": "Skirts"
+            },
+            {
+              "letter": "C",
+              "text": "Sweaters"
+            },
+            {
+              "letter": "D",
+              "text": "Uniforms. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is this talk directed at?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Store employees"
+            },
+            {
+              "letter": "B",
+              "text": "Factory workers"
+            },
+            {
+              "letter": "C",
+              "text": "Product inspectors"
+            },
+            {
+              "letter": "D",
+              "text": "Customers"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When is a product inspected?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "When it reaches the store"
+            },
+            {
+              "letter": "B",
+              "text": "Before it leaves the factory"
+            },
+            {
+              "letter": "C",
+              "text": "Before the customer takes it home"
+            },
+            {
+              "letter": "D",
+              "text": "When the customer returns it"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What can a customer do with a defective product?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Ask for a new product in exchange"
+            },
+            {
+              "letter": "B",
+              "text": "Send it back to the factory"
+            },
+            {
+              "letter": "C",
+              "text": "Show it to an inspector"
+            },
+            {
+              "letter": "D",
+              "text": "Return it to the store"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked number 1.\n(A) She's trying on a new garment.\n(B) She's taking back damaged goods to the\nstore.\n(C) She's inspecting the products for defects.\n(D) She's throwing out her uniform.\nPart 2: Question—Response\nNumber 2.\nWhich brand is better?\n(A) I love the music that band plays.\n(B) Most of our cüstomers prefer this one.\n(C) No, I dont understand this letter.\nNumber 3.\nIs this coat water repellent?\n(A) Yes, this water tastes excellent.\n(B) Yes, it will keep you very dry.\n(C) Yes, you can wash it with soap and water.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] What does the company do with garments that\nhave defects in them?\n[W] If the defects arent too bad, we change the brand\nname and sell them in discount stores. You can find our\nskirts all over the country under different names.\n[M] That's certainly more profitable than throwing them\naway. Do many of your garments end up that way?\n[WI We find that about fifteen percent of them end up\nwith defects. We sell our skirts at all the better women's\nclothing stores, so they have to conform to high\nstandards.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWe assure you that all our products go through strict\nquality control. All defective products are thrown out\nbefore they leave the factory. You can be sure that all\nour products that reach the store have been thoroughly\ninspected to make sure they conform to our high quality\nstandards. If for any reason, however, you perceive a\ndefect in one of our products or are not completely\nsatisfied with it for any reason at all, you can take it\nback to the store for a one hundred percent refund, no\nquestions asked."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "_____ equipment on a new car is not only costly, but also dangerous",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Defect"
+            },
+            {
+              "letter": "B",
+              "text": "Defector"
+            },
+            {
+              "letter": "C",
+              "text": "Defective"
+            },
+            {
+              "letter": "D",
+              "text": "Defection"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Rebecca is known as _____ #321 among her quality control coworkers",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "inspect"
+            },
+            {
+              "letter": "B",
+              "text": "inspection"
+            },
+            {
+              "letter": "C",
+              "text": "inspector"
+            },
+            {
+              "letter": "D",
+              "text": "inspecting"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "An employee who _____ his job as important performs better than one who wants only a paycheck",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "perceives"
+            },
+            {
+              "letter": "B",
+              "text": "perceived"
+            },
+            {
+              "letter": "C",
+              "text": "perceptive"
+            },
+            {
+              "letter": "D",
+              "text": "perception"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Agnes was _____ by the odor of the waterproofing",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "repel"
+            },
+            {
+              "letter": "B",
+              "text": "repellent"
+            },
+            {
+              "letter": "C",
+              "text": "repelled"
+            },
+            {
+              "letter": "D",
+              "text": "repelling"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Standardized products are _____ in appearance",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "uniforms"
+            },
+            {
+              "letter": "B",
+              "text": "uniformly"
+            },
+            {
+              "letter": "C",
+              "text": "uniform"
+            },
+            {
+              "letter": "D",
+              "text": "unformed"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Sarah wants to return her dress to the store because it _____ too easily",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "wrinkles"
+            },
+            {
+              "letter": "B",
+              "text": "wrinkly"
+            },
+            {
+              "letter": "C",
+              "text": "wrinkle"
+            },
+            {
+              "letter": "D",
+              "text": "wrinkling"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Thank you for buying a Flexco product. Flexco is a top name in women's clothing, and the Flexco brand carries a\nreputation for excellence. Customer satisfaction is our top priority, and all Flexco garments carry the Flexco guarantee.\nAll our products must _IE_ to high standards. They ______(17)______ by trained professionals before they leave the factory.\nIf your purchase is defective in any way, you may take it ______(18)______ to the store for a complete refund.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "conform"
+              },
+              {
+                "letter": "B",
+                "text": "conforms"
+              },
+              {
+                "letter": "C",
+                "text": "conforming"
+              },
+              {
+                "letter": "D",
+                "text": "to conform"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "inspect"
+              },
+              {
+                "letter": "B",
+                "text": "inspected"
+              },
+              {
+                "letter": "C",
+                "text": "are inspected"
+              },
+              {
+                "letter": "D",
+                "text": "have inspected"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "up"
+              },
+              {
+                "letter": "B",
+                "text": "out"
+              },
+              {
+                "letter": "C",
+                "text": "off"
+              },
+              {
+                "letter": "D",
+                "text": "back"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "178 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following letter.\nOctober IO, 20—\nCustomer Service Department\nFlexco Women's Clothing\n234502 Anthony Place\nWoodston, NY 12229\nDear Customer Service,\nI am writing to express my extreme dissatisfaction with a recent purchase of a Flexco garment. Last week I went to our\nlocal department store to buy a gift for my wife. I chose a very handsome Flexco raincoat and gave it to my wife on her\nbirthday last Saturday. She was pleased with the gft and wore it yesterday because we had a big rainstorm. We were both\nsurprised to find out that the raincoat is not water repellant at all. My wife returned from her walk very, very wet. In addi-\nHon, the fabric of the coat became wrinkled in the rain. I bought the Flexco raincoat for my wife because Flexco is one of\nher favorite brands. She already owrns several Flexco dresses, skirts, and blouses. We never expected to be disappointed by\na Flexco product.\nI took the raincoat back to the store this morning. The manager there said åat he did not see any defects in the coat, but\nhe offered me a different coat in exchange. Since I understmd that Flexco guarantees a complete refund on all its products, I did not accept the managers offer. I hope that Flexco will stand by its guarantee. I am returning the raincoat with\nthis letter, together with the receipt from the department store, and hope to receive a complete refund before the end of\nthe month. Thank you for your attention to this matter.\nSincerely,\nThomas Jamison"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did Mr. Jamison write this letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "He wants to order more garments from Flexco"
+              },
+              {
+                "letter": "B",
+                "text": "He is unhappy with his purchase"
+              },
+              {
+                "letter": "C",
+                "text": "He is looking for a present for his wife"
+              },
+              {
+                "letter": "D",
+                "text": "He wants to express his appreciation of Flexco products"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What Flexco product did Mr. Jamison buy?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A dress"
+              },
+              {
+                "letter": "B",
+                "text": "A skirt"
+              },
+              {
+                "letter": "C",
+                "text": "A blouse"
+              },
+              {
+                "letter": "D",
+                "text": "A raincoat"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What happened when Mr. Jamison retumed to the store?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "He bought more garments"
+              },
+              {
+                "letter": "B",
+                "text": "He was offered a refund"
+              },
+              {
+                "letter": "C",
+                "text": "He was offered a new coat"
+              },
+              {
+                "letter": "D",
+                "text": "He noticed some defective clothes"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word wrinkled in line 5 of the first paragraph is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "creased"
+              },
+              {
+                "letter": "B",
+                "text": "wet"
+              },
+              {
+                "letter": "C",
+                "text": "destroyed"
+              },
+              {
+                "letter": "D",
+                "text": "dirty"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word brands in line 6 of the first paragraph is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "gifts"
+              },
+              {
+                "letter": "B",
+                "text": "names"
+              },
+              {
+                "letter": "C",
+                "text": "stores"
+              },
+              {
+                "letter": "D",
+                "text": "styles"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

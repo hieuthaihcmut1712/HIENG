@@ -1,0 +1,635 @@
+{
+  "lessonId": 29,
+  "title": "Product Development",
+  "audioUrl": "/api/exercises/lessons/29/audio",
+  "photoUrl": "/images/lessons/lesson-29.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "anxious",
+      "ascertain",
+      "assume",
+      "decade",
+      "examining",
+      "experiments",
+      "logical",
+      "researched",
+      "responsible",
+      "solve",
+      "supervisor",
+      "systematic"
+    ],
+    "passage": "Michael was worried about his promotion. He neednt have been {{1}} though. He had worked in the Product Development Division for nine and a half years, almost a {{2}} He knew the department inside out. Now, however, he would be the director. As a member of the department, he had only to do what his {{3}} told him. As the director, he would be the person {{4}} for the success of his department, Fears are not always {{5}}; in fact, they are often illogical. As his first task, he decided to conduct a {{6}} analysis of the steps required to develop new products, and to organize the tasks into a logical order. The first step in developing new products would be to {{7}} what kind of products the market needed and what problems existed with the products currently being used. The second task would be to find out how best to examine these problems and determine what kind of research would be needed to {{8}} the problems. It would be better to say, reexamine these problems, since most of these unsolved problems had been thoroughly {{9}} over the years. The third task would be to look at the quality and characteristics of the competition's products. By {{10}} the competition's products, he would know where he should improve. And the final task would be to decide how to gather the most substantial information from the fewest number of {{11}} Michael smiled and sat back to read over his list. Confident that he had a good team and a good plan, he felt ready to {{12}} his new job.",
+    "answers": {
+      "1": "anxious",
+      "2": "decade",
+      "3": "supervisor",
+      "4": "responsible",
+      "5": "logical",
+      "6": "systematic",
+      "7": "ascertain",
+      "8": "solve",
+      "9": "researched",
+      "10": "examining",
+      "11": "experiments",
+      "12": "assume"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/29/audio",
+      "photoUrl": "/images/lessons/lesson-29.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman want to do with the doll?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Make it less expensive"
+            },
+            {
+              "letter": "B",
+              "text": "Examine it"
+            },
+            {
+              "letter": "C",
+              "text": "Change it's color"
+            },
+            {
+              "letter": "D",
+              "text": "Add a noisemaker"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How much does the woman think that sales will increase?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "13 percent"
+            },
+            {
+              "letter": "B",
+              "text": "15 percent"
+            },
+            {
+              "letter": "C",
+              "text": "30 percent"
+            },
+            {
+              "letter": "D",
+              "text": "40 percent"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man suggest that the woman do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Search for a bigger dot)"
+            },
+            {
+              "letter": "B",
+              "text": "Research prices and sales"
+            },
+            {
+              "letter": "C",
+              "text": "Give the doll a new figure"
+            },
+            {
+              "letter": "D",
+              "text": "Hire more salespeople. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Why is the product popular?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It has a low price"
+            },
+            {
+              "letter": "B",
+              "text": "People are familiar with it"
+            },
+            {
+              "letter": "C",
+              "text": "It is available everywhere"
+            },
+            {
+              "letter": "D",
+              "text": "Nobody is sure of the reason"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How long has the product been on the market?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Exactly two years"
+            },
+            {
+              "letter": "B",
+              "text": "Exactly twenty years"
+            },
+            {
+              "letter": "C",
+              "text": "More than twenty years"
+            },
+            {
+              "letter": "D",
+              "text": "About ten years"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who buys the product?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Children"
+            },
+            {
+              "letter": "B",
+              "text": "Teenagers"
+            },
+            {
+              "letter": "C",
+              "text": "Men and women"
+            },
+            {
+              "letter": "D",
+              "text": "People of all ages"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1\n(A) She's ascertaining the time of the flight.\n(B) She's examining the contents of the test tube.\n(C) She's experimenting with a new way home.\n(D) She's solving a crossword puzzle.\nPart 2: Question—Response\nNumber 2.\nHow long have you worked as a supervisor?\n(A) I like it very much.\n(B) He doesn't have an advisor.\n(C) For almost a decade.\nNumber 3.\nWhat kind of responsibilities does Jim have at his new\njob?\nHe supervises the entire department.\n(B) He's a fairly responsive person.\n(C) He's responding very well.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[W] We need to examine the data for our Binky doll\nsales before we decide how to modify it.\n[MI Several companies have successfully experimented\nwith modifications such as bright colors and\nnoisemakers.\n[W] Consumers today are anxious about inflation so our\nnext modification should be to make the doll cheaper. I\nthink if we lower the price by fifteen percent, we can\nincrease sales by thirty percent or more.\n[M] Maybe so, but you can't just assume those figures.\nYou need to do some systematic price and sales\nresearch first.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThis product has been on the market for over two\ndecades, and it continues to sell well. Researchers\narent sure of the reason for this. They have examined\nhundreds of pages of market data but haven't\nascertained an exact reason for the product's popularity.\nIs it the jow price or the wide availability? Perhaps it is\nthe consumers' familiarity with it. Researchers don't\nknow which factors are responsible, but consumers\ncontinue to buy the product as it enters its twentysecond year on the market. In fact, it is the most popular\nproduct of its kind for teenagers, and far outsells similar\nproducts aimed at men, women, and children."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The product development team were that the competition would produce a similar product and get it on the market before they did",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "anxious"
+            },
+            {
+              "letter": "B",
+              "text": "anxiously"
+            },
+            {
+              "letter": "C",
+              "text": "anxiousness"
+            },
+            {
+              "letter": "D",
+              "text": "anxiety"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The designer made the _____ that people are attracted to boxes in primary colors",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "assumption"
+            },
+            {
+              "letter": "B",
+              "text": "assumed"
+            },
+            {
+              "letter": "C",
+              "text": "assuming"
+            },
+            {
+              "letter": "D",
+              "text": "assume"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ model of the new car drew attention wherever it was shown",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "experiment"
+            },
+            {
+              "letter": "B",
+              "text": "experimentation"
+            },
+            {
+              "letter": "C",
+              "text": "experimental"
+            },
+            {
+              "letter": "D",
+              "text": "experimenting"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Our team came up with the most _____ solution to the problem",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "logic"
+            },
+            {
+              "letter": "B",
+              "text": "logical"
+            },
+            {
+              "letter": "C",
+              "text": "logically"
+            },
+            {
+              "letter": "D",
+              "text": "logician"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The new employee accepted _____ for not discovering a trademarked toy exactly like his own company's",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "responsible"
+            },
+            {
+              "letter": "B",
+              "text": "responsibility"
+            },
+            {
+              "letter": "C",
+              "text": "responsibly"
+            },
+            {
+              "letter": "D",
+              "text": "response"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Mr. Oh did not give the project adequate and the product never made it to market",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "supervisor"
+            },
+            {
+              "letter": "B",
+              "text": "supervision"
+            },
+            {
+              "letter": "C",
+              "text": "supervised"
+            },
+            {
+              "letter": "D",
+              "text": "supervise"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "In order to stay competitive in today's market, companies must continually work to develop new products. Through\n16 research, a company can ascertain what consumers are interested in buying. Then products that match those\ninterests can be developed. Nothing should _I_Z_ about consumer interests. Product developers need _l_a_ all\nthe data carefully before spending money on a new product. This is only logical. Consumers will buy products that\nmeet their needs and desires. The money and effort spent on market research will be repaid many times over by a\nproduct that sells well.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "system"
+              },
+              {
+                "letter": "B",
+                "text": "systemize"
+              },
+              {
+                "letter": "C",
+                "text": "systematic"
+              },
+              {
+                "letter": "D",
+                "text": "systematically"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "assume"
+              },
+              {
+                "letter": "B",
+                "text": "assumes"
+              },
+              {
+                "letter": "C",
+                "text": "assumed"
+              },
+              {
+                "letter": "D",
+                "text": "be assumed"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "examine"
+              },
+              {
+                "letter": "B",
+                "text": "to examine"
+              },
+              {
+                "letter": "C",
+                "text": "examining"
+              },
+              {
+                "letter": "D",
+                "text": "will examine"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "184 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two letters.\nFebr•uaxy 12, 20 February 16, 20\nKathleen Hollinger Dean Ayers\nProduct Development Department Marketing Department\nNew Age Systems, Inc. New Age Systems, Inc.\n475 Cutter Avenue 475 Cutter Avenue\nSellingham, WA 90876 Sellingham, WA 90876\nDear Ms. Hollinger, Dear Mr. Ayers,\nI understand that the company has an opening in the Thank you for your letter expressing interest in apply-\nProduct Development Department. I am interested ing for the position in the Product Development\nin applying for this position. I have been worhng for Department. Unfortunately, the position you are\nNew Age Systems for close to a decade. Currently I interested in has already been filled. However, I have\nam a research assistant in the Marketing Department. communicated with your supervisor, and he speaks\nDuring my time at New Age Systems, I have worked very highly of you. I have also examined your work\nin several departments at the company and have had record. It is clear that you would be a good asset to\nthe opportuniY to learn a great deal about its work. I our department. I expect that we will have another\nfeel that I am now ready to assume the responsibilities opening before the end of this year. As soon as I have\nof a higher level position. I am anxious to speak with ascertained the availability of that position, I %ill be in\nyou about working in the Product Development contact •with you. I look forward to meeting with you\nDepartment. Thank you for your attention. I look forin the near future.\nward to hearing from you.\nSincerely,\nSincerely,\nKathleen Hollinger\nDean Ayers Manager, Product Development Department"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How long has Mr. Ayers worked for New Age Systems, Inc.?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Almost ten years"
+              },
+              {
+                "letter": "B",
+                "text": "Exactly ten years"
+              },
+              {
+                "letter": "C",
+                "text": "Almost twenty years"
+              },
+              {
+                "letter": "D",
+                "text": "More than twenty years"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What job does Mr. Ayers have now?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Product developer"
+              },
+              {
+                "letter": "B",
+                "text": "Department head"
+              },
+              {
+                "letter": "C",
+                "text": "Marketing manager"
+              },
+              {
+                "letter": "D",
+                "text": "Research assistant"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What will Ms. Hollinger do?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Hire Mr. Ayers right away"
+              },
+              {
+                "letter": "B",
+                "text": "Ask Mr. Ayers to supervise a project"
+              },
+              {
+                "letter": "C",
+                "text": "Tell Mr. Ayers when a position becomes available"
+              },
+              {
+                "letter": "D",
+                "text": "Send Mr. Ayers a copy of his work record"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word assume in line 9 of the first letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "teach"
+              },
+              {
+                "letter": "B",
+                "text": "study"
+              },
+              {
+                "letter": "C",
+                "text": "decide"
+              },
+              {
+                "letter": "D",
+                "text": "take"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word examined in line 6 of the second letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "looked at"
+              },
+              {
+                "letter": "B",
+                "text": "brought up"
+              },
+              {
+                "letter": "C",
+                "text": "taken back"
+              },
+              {
+                "letter": "D",
+                "text": "given up"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

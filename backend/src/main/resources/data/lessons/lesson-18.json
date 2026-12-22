@@ -1,0 +1,635 @@
+{
+  "lessonId": 18,
+  "title": "Shipping",
+  "audioUrl": "/api/exercises/lessons/18/audio",
+  "photoUrl": "/images/lessons/lesson-18.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "accurate",
+      "carrier",
+      "catalog",
+      "fulfill",
+      "integral",
+      "inventory",
+      "minimize",
+      "on hand",
+      "remember",
+      "shipping",
+      "sufficient",
+      "supplies"
+    ],
+    "passage": "For Mr. Park's Asian housewares store, shipping is an {{1}} BLANK _____ part of the business. Many customers need to send their purchases to friends or relatives who live far away. Other customers, who do not live near one of his stores, shop by {{2}} and need their orders sent by mail. {{3}} is, of course, the process of getting goods delivered to a customer, but it is more than just getting a box in the mail. Goods must be packaged carefully to {{4}} breakage and ensure that they arrive safely. Staff members must keep {{5}} records of the inventory shipped, so Mr. Park knows at all times the answers to these questions: When did a box leave the store? Who was the {{6}} who delivered it? When did it arrive at its destination? Customers will have confidence in Mr. Park's business when he can give quick and accurate answers. The shipping process must be tied to the store's {{7}} When orders are taken, the shipping staff must know that there is {{8}} inventory of the product on hand to {{9}} the request. If a product is on order, the sales staff should advise the customer to expect a delay. When orders are shipped out, they must be deleted from the inventory records so Mr. Park knows exactly how many items are {{10}} in his warehouse. It takes a good computer program to keep track of the additions and deletions to the inventory. Sales staff must {{11}} to charge for shipping and appropriate taxes. Mr. Park must keep good records on the cost of the shipping and packing materials and other {{12}} the cost of the carriers, and staff time to assess whether he is billing enough to cover his shipping expenses.",
+    "answers": {
+      "1": "integral",
+      "2": "catalog",
+      "3": "shipping",
+      "4": "minimize",
+      "5": "accurate",
+      "6": "carrier",
+      "7": "inventory",
+      "8": "sufficient",
+      "9": "fulfill",
+      "10": "on hand",
+      "11": "remember",
+      "12": "supplies"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/18/audio",
+      "photoUrl": "/images/lessons/lesson-18.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the problem?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "There aren't enough boxes"
+            },
+            {
+              "letter": "B",
+              "text": "The addresses were lost"
+            },
+            {
+              "letter": "C",
+              "text": "The packages need repair"
+            },
+            {
+              "letter": "D",
+              "text": "The wrong materials were shipped"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who is responsible for the problem?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The woman"
+            },
+            {
+              "letter": "B",
+              "text": "The man"
+            },
+            {
+              "letter": "C",
+              "text": "The packers"
+            },
+            {
+              "letter": "D",
+              "text": "The suppliers"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When should the boxes be shipped?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Today"
+            },
+            {
+              "letter": "B",
+              "text": "Tomorrow"
+            },
+            {
+              "letter": "C",
+              "text": "By Friday"
+            },
+            {
+              "letter": "D",
+              "text": "On the weekend. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the topic of the talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Company mottos"
+            },
+            {
+              "letter": "B",
+              "text": "High prices"
+            },
+            {
+              "letter": "C",
+              "text": "Customer loyalty"
+            },
+            {
+              "letter": "D",
+              "text": "A weak point in the catalog"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the company's basic philosophy?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Unsurpassed customer service"
+            },
+            {
+              "letter": "B",
+              "text": "A good catalog can sell anything"
+            },
+            {
+              "letter": "C",
+              "text": "Outperform the competition"
+            },
+            {
+              "letter": "D",
+              "text": "High quality at low cost. the best response"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the catalog show a comparison of prices?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "January"
+            },
+            {
+              "letter": "B",
+              "text": "May"
+            },
+            {
+              "letter": "C",
+              "text": "September"
+            },
+            {
+              "letter": "D",
+              "text": "December"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Pan 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The goods are scanned in the catalog.\n(B) The supplies are being counted by hand.\n(C) The trucks are loading at the shipping dock.\n(D) The carriers are using bicycles for deliveries.\nPart 2: Questlon—Response\nNumber 2.\nAre these numbers accurate?\n(A) They've been checked and double-checked.\n(B) The numbers were written down.\n(C) The spillage was minimal.\nNumber 3.\nHow many items are listed in the catalog?\n(A) About three hundred fifty.\n(B) It is sufficiently clear.\n(C) To fulfill customer's wishes.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] We are completely out of packing supplies and\ncannot prepare anymore boxes today.\n[WI It's your job to make certain that you have enough\npacking materials to fulfill orders. Remember, those\nboxes have to be addressed and shipped out before the\nend of the week.\n[MJ I thought we had enough boxes on hand, but I was\nwrong. Anyhow, I can pick up some more tomorrow.\n[WI As long as they're ready to send by Friday.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nA quick review of our catalog shows the variety and\nquality of the merchandise we carry, but it does nothing\nto draw attention to our competitive pricing. Competitive\npricing is integral to our success. Customers want to\nminimize costs and maximize value. Remember our\nmotto: we supply the best, you pay the least. In the\nfuture, our catalogs will reflect this motto by comparing\nour prices with those of our competitors. For selected\nitems throughout the catalog, we will show the prices\ncharged by competitors for the same or similar items.\nSome people may question this information, but it is\nguaranteed to be as accurate as possibie. We will rely\non careful research to obtain the pricing information we\npublish. Remember, honesty is the best policy. This\ninformation on competitors' pricing will first appear in\nnext winter's catalog, available in January."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "To assure that your order is _____ filled, it will be checked by a two-person team",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "accurately"
+            },
+            {
+              "letter": "B",
+              "text": "accurateness"
+            },
+            {
+              "letter": "C",
+              "text": "accurate"
+            },
+            {
+              "letter": "D",
+              "text": "accuracy"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The suppliers have _____ the terms of our agreement and are now our supplier of choice",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "fulfilling"
+            },
+            {
+              "letter": "B",
+              "text": "fulfillment"
+            },
+            {
+              "letter": "C",
+              "text": "fulfilled"
+            },
+            {
+              "letter": "D",
+              "text": "fulfill"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Scanning the shipment number is an _____ part of tracking these containers",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "integral"
+            },
+            {
+              "letter": "B",
+              "text": "integrate"
+            },
+            {
+              "letter": "C",
+              "text": "integrating"
+            },
+            {
+              "letter": "D",
+              "text": "integration"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Keeping customer complaints to a _____ is the job of everyone who works in the store",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "minimum"
+            },
+            {
+              "letter": "B",
+              "text": "minimal"
+            },
+            {
+              "letter": "C",
+              "text": "minimize"
+            },
+            {
+              "letter": "D",
+              "text": "minimally"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "To keep distribution costs low, we have selected only two _____ firms for the region",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "ship"
+            },
+            {
+              "letter": "B",
+              "text": "shipment"
+            },
+            {
+              "letter": "C",
+              "text": "shipping"
+            },
+            {
+              "letter": "D",
+              "text": "shipper"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Based on their credit check, it seems likely that they have _____ funds to cover this order",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "suffice"
+            },
+            {
+              "letter": "B",
+              "text": "sufficient"
+            },
+            {
+              "letter": "C",
+              "text": "sufficiently"
+            },
+            {
+              "letter": "D",
+              "text": "sufficed"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Packing Guidelines\nIn order to —1$— breakage of merchandise and loss of shipments and to ensure accurate fulfillment of orders,\nplease observe the following guidelines when preparing packages for shipment:\n1) Check the order form carefully to make sure the item number matches the item number and description in the\ncatalog.\n2) Make sure that the address label has been ______(17)______ filled out, and particularly that names have been spelled\ncorrectly.\n3) Each box must be —1.8— filled with packing material to protect the contents from damage.\n4) Packages must be ready to be picked up by the carrier before 3:30 p.m. daily.\nFollowing these guidelines is of the utmost importance. Lost and damaged shipments cost the company valuable time\nand money.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "minimum"
+              },
+              {
+                "letter": "B",
+                "text": "minimize"
+              },
+              {
+                "letter": "C",
+                "text": "minimal"
+              },
+              {
+                "letter": "D",
+                "text": "minimally"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "acutely"
+              },
+              {
+                "letter": "B",
+                "text": "accessibly"
+              },
+              {
+                "letter": "C",
+                "text": "actively"
+              },
+              {
+                "letter": "D",
+                "text": "accurately"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "sufficiently"
+              },
+              {
+                "letter": "B",
+                "text": "sufficient"
+              },
+              {
+                "letter": "C",
+                "text": "suffice"
+              },
+              {
+                "letter": "D",
+                "text": "suffuse"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "114 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following letter.\nApril 15\nCustomer Service Department\nFleetwood Fashions\n21986 North Featherstone Avenue\nMN\nDear Customer Service,\nI am writing about an order I made from the Fleetwood Fashions catalog over a month ago, which I have not yet received.\nWhen I called to order two new purses and several spring shirts, the customer service representative assured me that there\nwas sumcient inventory on hand to fulfill the order. He told me that it would be shipped before the end of the week and\nthat I would receive it ten days. When I såll had not received the shipment after 14 days, I called the compmy. The\ncustomer service representative checked the ordering information on the computer, and we discovered that my address\nhad not been accurately recorded. He promised to reship the order with my correct address and told me I would receive\nit within ten days. That was over two weeks ago, and I have not received the shipment. I cannot understand this.\nPerhaps the canier that you use is not reliable. In any case, I am tired of waiting for my order and would like to cancel it.\nI am not sure whether I will make an order from your company again. This is unfortunate since it is one of the few places\nthat carry dresses and shoes in my size and at a reasonable price. However, this is the second Hme I have had a problem\nwith an order, and I don't want this to happen again. Please cancel my order #20857631. Thank you.\nSincerely,\nLucinda Walker"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When did Lucinda Walker make an order from Fleetwood Fashions?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Last week"
+              },
+              {
+                "letter": "B",
+                "text": "Ten days ago"
+              },
+              {
+                "letter": "C",
+                "text": "Fourteen days ago"
+              },
+              {
+                "letter": "D",
+                "text": "Last month"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What did she order?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Purses"
+              },
+              {
+                "letter": "B",
+                "text": "Skirts"
+              },
+              {
+                "letter": "C",
+                "text": "Shoes"
+              },
+              {
+                "letter": "D",
+                "text": "Dresses"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the problem with her order?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The price is unreasonable"
+              },
+              {
+                "letter": "B",
+                "text": "The dress size is wrong"
+              },
+              {
+                "letter": "C",
+                "text": "She hasn't received it yet"
+              },
+              {
+                "letter": "D",
+                "text": "It contained the wrong merchandise"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word fulfill in line 3 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "pay for"
+              },
+              {
+                "letter": "B",
+                "text": "complete"
+              },
+              {
+                "letter": "C",
+                "text": "send"
+              },
+              {
+                "letter": "D",
+                "text": "receive"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word carrier in line 8 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "communication"
+              },
+              {
+                "letter": "B",
+                "text": "employee"
+              },
+              {
+                "letter": "C",
+                "text": "transporter"
+              },
+              {
+                "letter": "D",
+                "text": "operator"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "lessonId": 30,
+  "title": "Renting and Leasing",
+  "audioUrl": "/api/exercises/lessons/30/audio",
+  "photoUrl": "/images/lessons/lesson-30.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "apprehensive",
+      "circumstances",
+      "condition",
+      "due to",
+      "fluctuations",
+      "get out of",
+      "indicator",
+      "lease",
+      "lock themselves into",
+      "Occupancy",
+      "options",
+      "subject to"
+    ],
+    "passage": "condition get out of lock into subject to\n\nStarting a new business is both an exciting and frightening undertaking. Most new business owners are {{1}} about their ability to make all the decisions that arise during the course of opening a business. One of the first issues that will arise is whether to buy or {{2}} property. In order to evaluate the options, business owners research the current real estate market. {{3}} rates are a good {{4}} of the overall business climate. Prices per square foot will increase as the occupancy rate increases. Economic change is part of the business climate. There are often large {{5}} in prices within a given city. These fluctuations are {{6}} many factors like the {{7}} of the building, the surrounding neighborhood, access to public transportation, and business projections for the area. Because there is so much uncertainty in starting a business, many owners do not want to {{8}} themselves a long-term lease. Many negotiate clauses in their contracts to {{9}} a lease under certain {{10}} They want to insure the prices and conditions of a property before making a large commitment. Leases often provide more flexibility than buying a property. They like to leave their {{11}} open. They don't like to be {{12}} the whims of the marketplace.",
+    "answers": {
+      "1": "apprehensive",
+      "2": "lease",
+      "3": "Occupancy",
+      "4": "indicator",
+      "5": "fluctuations",
+      "6": "due to",
+      "7": "condition",
+      "8": "lock themselves into",
+      "9": "get out of",
+      "10": "circumstances",
+      "11": "options",
+      "12": "subject to"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/30/audio",
+      "photoUrl": "/images/lessons/lesson-30.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man want to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Validate his signature"
+            },
+            {
+              "letter": "B",
+              "text": "Sign a contract"
+            },
+            {
+              "letter": "C",
+              "text": "Become a lawyer"
+            },
+            {
+              "letter": "D",
+              "text": "Get out of a lease"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is he afraid of?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Wearing the wrong suit"
+            },
+            {
+              "letter": "B",
+              "text": "Paying too much money"
+            },
+            {
+              "letter": "C",
+              "text": "Making the wrong decision"
+            },
+            {
+              "letter": "D",
+              "text": "Being sued"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When does he have to make a decision?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Before 10:00"
+            },
+            {
+              "letter": "B",
+              "text": "Before the end of the month"
+            },
+            {
+              "letter": "C",
+              "text": "In four months"
+            },
+            {
+              "letter": "D",
+              "text": "In ten months. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the audience for this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Customers and clients"
+            },
+            {
+              "letter": "B",
+              "text": "Landlords"
+            },
+            {
+              "letter": "C",
+              "text": "Lawyers"
+            },
+            {
+              "letter": "D",
+              "text": "Tenants"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What should a business owner do before signing a lease?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Make sure her business is successful"
+            },
+            {
+              "letter": "B",
+              "text": "Look at the neighborhood"
+            },
+            {
+              "letter": "C",
+              "text": "Get more customers"
+            },
+            {
+              "letter": "D",
+              "text": "Occupy the space"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What length of time does the speaker recommend for a lease?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Four years"
+            },
+            {
+              "letter": "B",
+              "text": "Five years"
+            },
+            {
+              "letter": "C",
+              "text": "Nine years"
+            },
+            {
+              "letter": "D",
+              "text": "Ten years"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The woman is apprehensive about signing the\nlease.\n(B) The couple is due to arrive any minute.\n(C) The man is trying to get out of the building.\n(D) The occupancy rate for this room is 450.\nPart 2: Question—Response\nNumber 2.\nWho are the occupants on the second floor?\n(A) They'll take occupancy next week.\n(B) Two lawyer's offices.\n(C) No, we only occupy the first floor.\nNumber 3.\nIs the building in good condition?\n(A) Yes, the landlord keeps it in good repair.\n(B) Yes, it's near all the bus routes.\n(C) Yes, all the tenants are very nice.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n1M] I understand that we may be able to get out of this\nunfortunate circumstance.\nIWI Yes, under certain conditions a clause in your\ncontract may not be valid.\n[M] I'll pay you whatever it takes to get us out of this\nlegally. I don't want to be subjected to any lawsuit.\n[W] You dont need to be apprehensive about that. Due\nto the poorly written clause, you have the option to get\nout of the contract if you decide to do so by the end of\nthe month.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nBefore you sign a lease on a space for your business,\nmake sure you have chosen the best location. Look for\nthe indicators of a neighborhood that is good for\nbusiness. Are there other, successful businesses\noccupying spaces nearby? Is there access to public\ntransportation? Is the area attractive to customers and\nclients? If the conditions dont look right for your\nbusiness, look into other options. Don't lock yourself into\na long-term lease on a space that isn't right for you.\nOnce you have found the best space for your business,\nthen you can look at signing a long-term lease. Rental\nrates often fluctuate. If you sign a lease for five years,\nthen you are guaranteed a rent you can afford."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The president was _____ about adding more space to the factory",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "apprehend"
+            },
+            {
+              "letter": "B",
+              "text": "apprehensive"
+            },
+            {
+              "letter": "C",
+              "text": "apprehension"
+            },
+            {
+              "letter": "D",
+              "text": "apprehended"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The financial _____ of our business dont allow us to lease an office with such a high monthly rent",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "circumstances"
+            },
+            {
+              "letter": "B",
+              "text": "circumstantial"
+            },
+            {
+              "letter": "C",
+              "text": "circumstantially"
+            },
+            {
+              "letter": "D",
+              "text": "circumstanced"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The reai estate agent couldn't determine how to best work with a company that placed so many on everything that they did",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "conditional"
+            },
+            {
+              "letter": "B",
+              "text": "condition"
+            },
+            {
+              "letter": "C",
+              "text": "conditioned"
+            },
+            {
+              "letter": "D",
+              "text": "conditions"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The buyer _____ with a nod of his head that he was placing a bid on the property",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "indicates"
+            },
+            {
+              "letter": "B",
+              "text": "indication"
+            },
+            {
+              "letter": "C",
+              "text": "indicated"
+            },
+            {
+              "letter": "D",
+              "text": "indicator"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "_____ as it does, I dont understand how anyone can depend on that country's market to provide a safe investment",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Fluctuated"
+            },
+            {
+              "letter": "B",
+              "text": "Fluctuating"
+            },
+            {
+              "letter": "C",
+              "text": "Fluctuation"
+            },
+            {
+              "letter": "D",
+              "text": "Fluctuate"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The lawyers signed the papers and the company took _____ of the new building",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "occupied"
+            },
+            {
+              "letter": "B",
+              "text": "occupants"
+            },
+            {
+              "letter": "C",
+              "text": "occupancy"
+            },
+            {
+              "letter": "D",
+              "text": "occupying"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "For Rent\nLarge, sunny office in prime downtown location. We are seeking a tenant to take over the lease from the current\noccupant, who must leave due 16 unforeseen circumstances. The new tenant will take over the six months\nremaining on the lease and will have the 17 to renew for an additional year. The office has been recently\nrepainted and is in excellent _IE. Call 567-0943 between 10:00 and 4:00 Monday through Friday to make an\nappointment to see the space.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "to"
+              },
+              {
+                "letter": "B",
+                "text": "of"
+              },
+              {
+                "letter": "C",
+                "text": "by"
+              },
+              {
+                "letter": "D",
+                "text": "on"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "optionally"
+              },
+              {
+                "letter": "B",
+                "text": "optional"
+              },
+              {
+                "letter": "C",
+                "text": "option"
+              },
+              {
+                "letter": "D",
+                "text": "opt"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "fluctuation"
+              },
+              {
+                "letter": "B",
+                "text": "indication"
+              },
+              {
+                "letter": "C",
+                "text": "apprehension"
+              },
+              {
+                "letter": "D",
+                "text": "condition"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "190 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following e-mail message.\nTed Van Dorn\nFroin: Bernadette Riley\nSubject: Office space\nDate: April IO\nTed,\nI have found the solution to our office problens. I know that you have been wanting to get\nout of the neighborhood where our office is currentlv located, but that you have been\napprehensive about the cost of renting in a better neighborhood. I have found an office\ndowntown that I •aln sure we can afford. It is a bit smaller than our current space, but J\nthink it will be l)ig enough. The l)est part is. the rent is the same as sve are paying now. This\nis due to the fact that the office is not in e.xcellent condition. r lowever. I think it will be\neasy för us to paint it and Inake a few small repairs. The space be available för occupancy on the fifteenth of next month. We have the option of signing a ()ncor two-vear\nlease, so we won'l have to lock ourselves into a long-tenn contract. However, in order to\nget the low rent, we have to sign the thiltietll of this 11101)t11. If you are interested ill this,\nI can arrange for you to see the space this weekend. let ine know u; soot] possible.\nBeru"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why doesn't Ted like his current office?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It is in a bad location"
+              },
+              {
+                "letter": "B",
+                "text": "It is too expensive"
+              },
+              {
+                "letter": "C",
+                "text": "It isn't big enough"
+              },
+              {
+                "letter": "D",
+                "text": "It isn't in good condition"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When can Ted and Bernadette move into the new office?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "April 10"
+              },
+              {
+                "letter": "B",
+                "text": "April 15"
+              },
+              {
+                "letter": "C",
+                "text": "May 10"
+              },
+              {
+                "letter": "D",
+                "text": "May 15"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What do they have to do before the end of this month?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Paint the office"
+              },
+              {
+                "letter": "B",
+                "text": "Sign the lease"
+              },
+              {
+                "letter": "C",
+                "text": "Change the locks"
+              },
+              {
+                "letter": "D",
+                "text": "Leave their old office"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word apprehensive in line 3 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "certain"
+              },
+              {
+                "letter": "B",
+                "text": "relaxed"
+              },
+              {
+                "letter": "C",
+                "text": "anxious"
+              },
+              {
+                "letter": "D",
+                "text": "delighted"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word option in line 8 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "choice"
+              },
+              {
+                "letter": "B",
+                "text": "desire"
+              },
+              {
+                "letter": "C",
+                "text": "necessity"
+              },
+              {
+                "letter": "D",
+                "text": "requirement"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "lessonId": 11,
+  "title": "Job Advertising and Recruiting",
+  "audioUrl": "/api/exercises/lessons/11/audio",
+  "photoUrl": "/images/lessons/lesson-11.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "abundant",
+      "accomplishments",
+      "bring together",
+      "candidates",
+      "coming up with",
+      "commensurate",
+      "match",
+      "profile",
+      "qualifications",
+      "recruit",
+      "submit",
+      "time-consuming"
+    ],
+    "passage": "Recruiting employees is a {{1}} and costly process. Therefore, employers want to {{2}} the right person with the right job the first time around. There are many ways to {{3}} good employees: advertising in newspapers and professional journals, recruiting on college campuses or at conferences, or getting referrals from headhunters. Recruiting is a time for a company to brag about its {{4}} and excite people about its future. Each company is trying to {{5}} the best and the brightest, but they are not alone. Their competition is trying to do the same thing. When jobs are {{6}} and there is low unemployment, employers may face higher demands from job seekers. Conversely, when the economy is slowing down and jobs are few, employers are in a better position for attracting the best {{7}} Employers look for certain characteristics and {{8}} in their employees. {{9}} a very specific {{10}} that fits the company culture and the specific job requirements is a difficult job. Employers want to see a well-rounded candidate and someone who has related work experience. They are willing to offer a salary that is {{11}} with that experience. Employers will make hiring and salary determinations based on the information candidates {{12}} throughout the application and interview process.",
+    "answers": {
+      "1": "time-consuming",
+      "2": "match",
+      "3": "recruit",
+      "4": "accomplishments",
+      "5": "bring together",
+      "6": "abundant",
+      "7": "candidates",
+      "8": "qualifications",
+      "9": "coming up with",
+      "10": "profile",
+      "11": "commensurate",
+      "12": "submit"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/11/audio",
+      "photoUrl": "/images/lessons/lesson-11.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What has the woman been doing lately?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Fixing her drain"
+            },
+            {
+              "letter": "B",
+              "text": "Earning money"
+            },
+            {
+              "letter": "C",
+              "text": "Looking for matches"
+            },
+            {
+              "letter": "D",
+              "text": "Searching for a job"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How long has she been doing this?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two months"
+            },
+            {
+              "letter": "B",
+              "text": "Four months"
+            },
+            {
+              "letter": "C",
+              "text": "Five months"
+            },
+            {
+              "letter": "D",
+              "text": "Nine months"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What did she do yesterday?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She had an interview"
+            },
+            {
+              "letter": "B",
+              "text": "She read a review"
+            },
+            {
+              "letter": "C",
+              "text": "She helped someone"
+            },
+            {
+              "letter": "D",
+              "text": "She accepted a new position. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What should the résumé include?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Your major in college"
+            },
+            {
+              "letter": "B",
+              "text": "Your grade point average"
+            },
+            {
+              "letter": "C",
+              "text": "A current reference"
+            },
+            {
+              "letter": "D",
+              "text": "A list of concrete achievements"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the employer looking for?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Employees with long-term career plans"
+            },
+            {
+              "letter": "B",
+              "text": "People to fill positions immediately"
+            },
+            {
+              "letter": "C",
+              "text": "Aggressive marketers"
+            },
+            {
+              "letter": "D",
+              "text": "People willing to accept minimum wage. the best response"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who should apply for a position now?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Accountants"
+            },
+            {
+              "letter": "B",
+              "text": "Recruiters"
+            },
+            {
+              "letter": "C",
+              "text": "School teachers"
+            },
+            {
+              "letter": "D",
+              "text": "Apartment managers"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The job profile is posted on the board,\n(B) The qualifications are listed on the wall.\nThe harvest this season is abundant.\n(D) The candidate is checking the job listings in\nthe newspaper.\nPart 2: Question—Response\nNumber 2.\nWhich candidate mentioned her father's fish boat?\n(A) The first one.\n(B) She fishes for a living.\n(C) Her father sells oats.\nNumber 3.\nWhat recent accomplishment are you most proud of?\n(A) I need to resend this package.\n(B) I won the employee-of-the-month award in\nMay.\n(C) I found it most time-consuming.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI Have you come up with any ideas for finishing your\njob search?\n[WI It's been very time-consuming and draining, but I\nthink it's finally coming to an end. And it's about time,\ntoo. I've been at this for five months now.\n(MI Does this mean that you've found the job that's the\nperfect match?\n[WI Maybe. I'm very hopeful about a position I\ninterviewed for yesterday. I know I have all the\nqualifications.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nCandidates are asked to submit a current résumé and\nletter of interest. Your résumé should list your\nqualifications for the job you are applying for. It should\nalso list specific accomplishments in past jobs or in\nschool. Your letter of interest should also outline your\nlong-term career goals. If you bring together a picture of\nyour past, your current goals, and your future, your\nprofile will be more cohesive to our hirers. We are\ncurrently recruiting for entry-level positions in our\naccounting department. Salaries are competitive and\ncommensurate with experience."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Your résumé shows you have _____ a great deal in your last position",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "accomplish"
+            },
+            {
+              "letter": "B",
+              "text": "accomplishment"
+            },
+            {
+              "letter": "C",
+              "text": "accomplished"
+            },
+            {
+              "letter": "D",
+              "text": "accomplishing"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "This program is used to scan résumés and search for key words that",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "match"
+            },
+            {
+              "letter": "B",
+              "text": "matched"
+            },
+            {
+              "letter": "C",
+              "text": "matching"
+            },
+            {
+              "letter": "D",
+              "text": "will match"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It is illegal to _____ candidates based on gender or ethnicity",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "profile"
+            },
+            {
+              "letter": "B",
+              "text": "profiling"
+            },
+            {
+              "letter": "C",
+              "text": "profiled"
+            },
+            {
+              "letter": "D",
+              "text": "will profile"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The applicants who _____ will be flown to the corporate office and interviewed there",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "qualification"
+            },
+            {
+              "letter": "B",
+              "text": "qualify"
+            },
+            {
+              "letter": "C",
+              "text": "qualifying"
+            },
+            {
+              "letter": "D",
+              "text": "qualifies"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The company hired a professional _____ to filt the vacant positions",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "recruited"
+            },
+            {
+              "letter": "B",
+              "text": "recruiting"
+            },
+            {
+              "letter": "C",
+              "text": "recruitment"
+            },
+            {
+              "letter": "D",
+              "text": "recruiter"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After _____ all his materials, he had no option but to sit back and wait for some response",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "submitting"
+            },
+            {
+              "letter": "B",
+              "text": "submitted"
+            },
+            {
+              "letter": "C",
+              "text": "submission"
+            },
+            {
+              "letter": "D",
+              "text": "submit"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Attention Job Seekers!\nAttend the National Recruiting Fair to be held next Saturday, May 11, at the Hinton Hotel. This fair\n16 representatives of over 150 major national corporations. They are all looking for qualified candidates to apply\nfor thousands of currently available job openings. Attendees are advised to bring 15 copies of a current résumé that\nlists education, job experience, and professional 17 . Many interviews will be conducted on site. Now you can\nstop that 18 job search, making call after call and sending out résumé after résumé. All the companies you want\nto work for will be together under one roof. You are sure to find the company that is the best match for you. Admission\njs free.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "bring together"
+              },
+              {
+                "letter": "B",
+                "text": "brings together"
+              },
+              {
+                "letter": "C",
+                "text": "brought together"
+              },
+              {
+                "letter": "D",
+                "text": "to bring together"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "accomplishes"
+              },
+              {
+                "letter": "B",
+                "text": "accomplished"
+              },
+              {
+                "letter": "C",
+                "text": "accomplishing"
+              },
+              {
+                "letter": "D",
+                "text": "accomplishments"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "time-consuming"
+              },
+              {
+                "letter": "B",
+                "text": "submitting"
+              },
+              {
+                "letter": "C",
+                "text": "recruiting"
+              },
+              {
+                "letter": "D",
+                "text": "profiling"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "70 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two e-mail messages.\nTo: Marjorie Morgan Bill Smithers\nFrom: Bill Smithers From: Marjorie Morgan\nSubject: Recruiting Subject: re: Recruiting\nAttachment: ad draft\nMarjorie,\nBill,\nWe need to start looking at recruiti.ng some new staff\nmembers over the sum_mer. Our company has gotten Here is my plan for recruiting new staff members for\nlots of new contracts recently. We have abundant this summer. I will place ads in our local newspapers,\nwork and need to take on two or three new employees in two major national papers, and on the major web\nto help with it. We should advertise the positions as sites by April 1. The deadline for submission of applienby-level with room for promotion. We should cations will be April 30. We will start interviews on\nchoose the job candidates carefully as I don't want to May 8. In the ads I will carefully outline the qualificahave to end up firing anyone who turns out to be a bad tions we are looking for. I am attaching a draft of the\nmatch. I would like the new staff members to start ad. Please look it over and send me your comments. I\nwork by June 10. Therefore, we should ask interested want to make sure it contains all the details you want.\ncandidates to submit their applications before the end\nof April so that we can start interviewing in early May. Marjorie\nPlease come up with a recruiting plan and let me\nknow. Thanks.\nBill."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why does Mr. Smithers need to hire new staff members?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "He has recently fired several employees"
+              },
+              {
+                "letter": "B",
+                "text": "His company has a lot of work"
+              },
+              {
+                "letter": "C",
+                "text": "Marjorie Morgan is leaving her job"
+              },
+              {
+                "letter": "D",
+                "text": "Several employees have been promoted"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does Mr. Smithers ask Ms. Morgan to do?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Interview job candidates"
+              },
+              {
+                "letter": "B",
+                "text": "Send him comments"
+              },
+              {
+                "letter": "C",
+                "text": "Make a plan to recruit new employees"
+              },
+              {
+                "letter": "D",
+                "text": "Read the major national newspapers"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What will happen by April 30?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Job candidates will submit their applications"
+              },
+              {
+                "letter": "B",
+                "text": "Interviews will begin"
+              },
+              {
+                "letter": "C",
+                "text": "Two or three new staff members will be hired"
+              },
+              {
+                "letter": "D",
+                "text": "The new staff members will begin working"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word candidates in line 7 of the first e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "advertisements"
+              },
+              {
+                "letter": "B",
+                "text": "descriptions"
+              },
+              {
+                "letter": "C",
+                "text": "recommendations"
+              },
+              {
+                "letter": "D",
+                "text": "applicants"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word qualifications in lines 6—7 of the second e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "quantities"
+              },
+              {
+                "letter": "B",
+                "text": "positions"
+              },
+              {
+                "letter": "C",
+                "text": "abilities"
+              },
+              {
+                "letter": "D",
+                "text": "salaries"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

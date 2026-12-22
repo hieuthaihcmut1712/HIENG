@@ -1,5 +1,6 @@
 :root {
   --color-primary: #4f46e5;
+  --color-primary-text: #4f46e5;
   --color-on-primary: #ffffff;
   --color-secondary: #818cf8;
   --color-on-secondary: #0f172a;
@@ -8,15 +9,38 @@
   --color-background: #eef2ff;
   --color-foreground: #1e1b4b;
   --color-card: #ffffff;
+  --color-surface-subtle: #f8faff;
+  --color-soft-indigo: #e0e7ff;
   --color-muted: #ebeef8;
   --color-muted-foreground: #475569;
   --color-border: #c7d2fe;
   --color-ring: #4f46e5;
 
+  --surface-correct: #dcfce7;
+  --border-correct: #16a34a;
+  --border-correct-soft: #86efac;
+  --text-correct: #14532d;
+
+  --surface-wrong: #fee2e2;
+  --border-wrong: #dc2626;
+  --text-wrong: #7f1d1d;
+
+  --surface-warn: #fef3c7;
+  --border-warn: #d97706;
+  --border-warn-soft: #fcd34d;
+  --text-warn: #78350f;
+
+  --surface-info: #dbeafe;
+  --border-info: #60a5fa;
+  --text-info: #1e3a8a;
+
+  --modal-scrim: rgba(30, 27, 75, 0.48);
+
   --clay-peach: #fdbcb4;
   --clay-blue: #add8e6;
   --clay-mint: #98ff98;
   --clay-lilac: #e6e6fa;
+  --clay-badge-text: #1e1b4b;
 
   --font-heading: 'Baloo 2', sans-serif;
   --font-body: 'Be Vietnam Pro', sans-serif;
@@ -37,13 +61,85 @@
     inset 2px 2px 6px rgba(255, 255, 255, 0.35),
     0 6px 14px rgba(79, 70, 229, 0.32);
 
+  --body-bg-color: #dbe4ff;
+  --body-bg-image:
+    radial-gradient(circle at 12% 16%, rgba(253, 188, 180, 0.72) 0%, transparent 42%),
+    radial-gradient(circle at 86% 18%, rgba(129, 140, 248, 0.5) 0%, transparent 44%),
+    radial-gradient(circle at 82% 84%, rgba(152, 255, 152, 0.52) 0%, transparent 42%),
+    radial-gradient(circle at 18% 82%, rgba(173, 216, 230, 0.7) 0%, transparent 44%),
+    linear-gradient(135deg, #e0e7ff 0%, #ede9fe 48%, #fce7f3 100%);
+
   --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+[data-theme='dark'] {
+  --color-primary: #6366f1;
+  --color-primary-text: #a5b4fc;
+  --color-on-primary: #ffffff;
+  --color-secondary: #818cf8;
+  --color-on-secondary: #0f172a;
+  --color-accent: #fb923c;
+  --color-on-accent: #0f172a;
+  --color-background: #0f1428;
+  --color-foreground: #f1f5f9;
+  --color-card: #1a213d;
+  --color-surface-subtle: #141a32;
+  --color-soft-indigo: #28335f;
+  --color-muted: #242e52;
+  --color-muted-foreground: #cbd5e1;
+  --color-border: #3d4b82;
+  --color-ring: #a5b4fc;
+
+  --surface-correct: #103322;
+  --border-correct: #22c55e;
+  --border-correct-soft: #16a34a;
+  --text-correct: #bbf7d0;
+
+  --surface-wrong: #3b171b;
+  --border-wrong: #f87171;
+  --text-wrong: #fecaca;
+
+  --surface-warn: #3a2a10;
+  --border-warn: #f59e0b;
+  --border-warn-soft: #d97706;
+  --text-warn: #fde68a;
+
+  --surface-info: #172554;
+  --border-info: #60a5fa;
+  --text-info: #bfdbfe;
+
+  --modal-scrim: rgba(7, 10, 22, 0.72);
+
+  --shadow-clay-surface:
+    inset -2px -2px 6px rgba(0, 0, 0, 0.35),
+    inset 2px 2px 6px rgba(255, 255, 255, 0.06),
+    0 14px 32px rgba(0, 0, 0, 0.42);
+  --shadow-clay-pill:
+    inset -2px -2px 5px rgba(0, 0, 0, 0.3),
+    inset 2px 2px 5px rgba(255, 255, 255, 0.06),
+    0 4px 12px rgba(0, 0, 0, 0.28);
+  --shadow-clay-primary:
+    inset -2px -2px 6px rgba(15, 23, 42, 0.35),
+    inset 2px 2px 6px rgba(255, 255, 255, 0.22),
+    0 6px 16px rgba(99, 102, 241, 0.38);
+
+  --body-bg-color: #0b1020;
+  --body-bg-image:
+    radial-gradient(circle at 12% 16%, rgba(99, 102, 241, 0.24) 0%, transparent 42%),
+    radial-gradient(circle at 86% 18%, rgba(168, 85, 247, 0.2) 0%, transparent 44%),
+    radial-gradient(circle at 82% 84%, rgba(20, 184, 166, 0.16) 0%, transparent 42%),
+    radial-gradient(circle at 18% 82%, rgba(56, 189, 248, 0.18) 0%, transparent 44%),
+    linear-gradient(135deg, #0b1020 0%, #111833 50%, #17142e 100%);
 }
 
 *,
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
 }
 
 html,
@@ -56,21 +152,13 @@ body {
   line-height: 1.5;
 }
 
-html {
-  font-size: 16px;
-}
-
 body {
   min-height: 100vh;
   font-size: 1.5rem;
-  background-color: #dbe4ff;
-  background-image:
-    radial-gradient(circle at 12% 16%, rgba(253, 188, 180, 0.72) 0%, transparent 42%),
-    radial-gradient(circle at 86% 18%, rgba(129, 140, 248, 0.5) 0%, transparent 44%),
-    radial-gradient(circle at 82% 84%, rgba(152, 255, 152, 0.52) 0%, transparent 42%),
-    radial-gradient(circle at 18% 82%, rgba(173, 216, 230, 0.7) 0%, transparent 44%),
-    linear-gradient(135deg, #e0e7ff 0%, #ede9fe 48%, #fce7f3 100%);
+  background-color: var(--body-bg-color);
+  background-image: var(--body-bg-image);
   background-attachment: fixed;
+  transition: background-color 200ms ease-out, color 200ms ease-out;
 }
 
 :focus-visible {

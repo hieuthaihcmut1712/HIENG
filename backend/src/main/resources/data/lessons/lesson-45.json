@@ -1,0 +1,635 @@
+{
+  "lessonId": 45,
+  "title": "Media",
+  "audioUrl": "/api/exercises/lessons/45/audio",
+  "photoUrl": "/images/lessons/lesson-45.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "assignments",
+      "chooses",
+      "constant",
+      "constitutes",
+      "decisions",
+      "disseminated",
+      "impact",
+      "in-depth",
+      "investigative",
+      "links",
+      "subscribes",
+      "thoroughly"
+    ],
+    "passage": "Chen likes to get his news from the paper. Lemma turns on the television to find out what's going on in the world. Eve {{1}} to more magazines than she can keep track of, whereas Kobi {{2}} to listen to radio talk shows that cover issues {{3}} to tap into what's going on in the world. All these people are touched by the media. What is the media? What {{4}} the media? The media consists of all the ways that news and information is {{5}} to a mass audience. The media covers everything from hard news, which is {{6}} reporting, to stories that are purely entertaining, such as whether your favorite movie star was on the \"Best Dressed/Worst Dressed\" list. Whether in print or broadcast on TV, the stories are the product of the reporting of many journalists who write the stories, and editors who give out the {{7}} assess the quality of the writing and research, and make the {{8}} about where and when the stories run. The news has an immediate {{9}} The Internet puts global news onto the personal computer on your desk. Almost all browsers have {{10}} to up-to-the-minute news stories from various news services. You can get {{11}} news updates from a variety of sources via your personal computer, providing you with the most up-to-date and {{12}} coverage.",
+    "answers": {
+      "1": "subscribes",
+      "2": "chooses",
+      "3": "thoroughly",
+      "4": "constitutes",
+      "5": "disseminated",
+      "6": "investigative",
+      "7": "assignments",
+      "8": "decisions",
+      "9": "impact",
+      "10": "links",
+      "11": "constant",
+      "12": "in-depth"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/45/audio",
+      "photoUrl": "/images/lessons/lesson-45.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "According to the woman, why are newspapers better than TV news shows?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Newspaper editors are decisive"
+            },
+            {
+              "letter": "B",
+              "text": "Newspaper coverage is more thorough"
+            },
+            {
+              "letter": "C",
+              "text": "Newspaper stories are more interesting"
+            },
+            {
+              "letter": "D",
+              "text": "Newspapers cover better stories"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How long has the woman worked as a newspaper reporter?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Four years"
+            },
+            {
+              "letter": "B",
+              "text": "Thirteen years"
+            },
+            {
+              "letter": "C",
+              "text": "Fourteen years"
+            },
+            {
+              "letter": "D",
+              "text": "Thirty years"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the man's job?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Investigative reporter"
+            },
+            {
+              "letter": "B",
+              "text": "TV news reader"
+            },
+            {
+              "letter": "C",
+              "text": "Journalism teacher"
+            },
+            {
+              "letter": "D",
+              "text": "Journalism student. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the topic of the news report?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A speech made by the country's president"
+            },
+            {
+              "letter": "B",
+              "text": "The state of the national economy"
+            },
+            {
+              "letter": "C",
+              "text": "Fraud committed by a company president"
+            },
+            {
+              "letter": "D",
+              "text": "An industry report"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "At what time can this news report be heard?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "5:00"
+            },
+            {
+              "letter": "B",
+              "text": "12:00"
+            },
+            {
+              "letter": "C",
+              "text": "6:00"
+            },
+            {
+              "letter": "D",
+              "text": "10:00"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Why won't Mary Milo report the news tonight?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She is sick"
+            },
+            {
+              "letter": "B",
+              "text": "She got a new job"
+            },
+            {
+              "letter": "C",
+              "text": "She is away on vacation"
+            },
+            {
+              "letter": "D",
+              "text": "She has another assignment"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked number 1.\nThe magazine reader is subscribing to a\njournal.\n(B) The newspaper journalist is choosing a story.\n(C) The TV reporter is covering an assignment.\n(D) The e-columnist is adding a link online.\nPart 2: Question—Response\nNumber 2.\nWhy do you subscribe to that newspaper?\nI decided to buy the newspaper.\n(B) Yes, I write for that newspaper.\nBecause it's the best newspaper around.\nNumber 3.\nWho did you assign that story to?\n(A) I gave the assignment to Mr. Lee.\n(B) I've already signed the papers.\n(C) I didn't see the signs.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI Would you choose to work for television instead of\na newspaper?\n[W] Never! Newspapers can cover a story much more\nthoroughly than television news shows can.\n[M] That's certainly a decisive answer. But I suppose\nyour thirteen years as an investigative reporter for a\nnewspaper gives you the authority .to answer the\nquestion.\n[W] Yes. It's clear that newspapers can offer in-depth\nnews in ways that television just can't. It's important for\nyou, as a journalism student, to understand that.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nComing up next on the six o'clock news we'll bring you\nin-depth coverage of the investigation into the fraud\nallegedly committed by the president of the National\nIndustrial Company over the past twelve months. We'll\nhave commentary on whether or not the president's\nalleged actions constitute a crime that should be\nprosecuted in court, then we'll look at the impact this\ncontroversy could have on our national economy.\nRemember, you heard it first on the Channel Five Six\nO'clock News, your link to what's happening in the\nworld. The news tonight will be reported by James\nSmith, substituting for Mary Milo who is away on a\nspecial assignment."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I don't want to pressure you, but you need to the reporter who will cover the mayor's race this year",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "chosen"
+            },
+            {
+              "letter": "B",
+              "text": "choosy"
+            },
+            {
+              "letter": "C",
+              "text": "choose"
+            },
+            {
+              "letter": "D",
+              "text": "choice"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "By _____ asking questions, Harry was able to get the information he wanted for his report",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "constant"
+            },
+            {
+              "letter": "B",
+              "text": "constancy"
+            },
+            {
+              "letter": "C",
+              "text": "consistence"
+            },
+            {
+              "letter": "D",
+              "text": "constantly"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Georgette _____ to stop subscribing to the newspaper because she felt the quality of the reporting had deteriorated",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "decision"
+            },
+            {
+              "letter": "B",
+              "text": "decided"
+            },
+            {
+              "letter": "C",
+              "text": "decides"
+            },
+            {
+              "letter": "D",
+              "text": "decisive"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The reporters followed the official _____ by interviewing all the witnesses to the crime",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "investigate"
+            },
+            {
+              "letter": "B",
+              "text": "investigation"
+            },
+            {
+              "letter": "C",
+              "text": "investigative"
+            },
+            {
+              "letter": "D",
+              "text": "investigational"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I need to renew my _____ for cable television, but I can't find the form",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "subscribing"
+            },
+            {
+              "letter": "B",
+              "text": "subscription"
+            },
+            {
+              "letter": "C",
+              "text": "subscriber"
+            },
+            {
+              "letter": "D",
+              "text": "subscribe"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The editor was impressed with how _____ the reporter was in getting the details from his sources",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "thorough"
+            },
+            {
+              "letter": "B",
+              "text": "thoroughness"
+            },
+            {
+              "letter": "C",
+              "text": "thoroughly"
+            },
+            {
+              "letter": "D",
+              "text": "thoroughbred"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Stay on top of what's happening in today's world by ______(16)______ to News Story Weekly, the weekly news magazine that\nis read by politicians, corporate executives, and ordinary citizens like you.\nNews Story Weekly provides you with _I_Z_ coverage of the week's most important news, both national and\ninternational. News Story Weekly thoroughly investigates worldwide events that have an impact on your life and\ndelivers this news to your mailbox every week.\nNews Story Weekly is disseminated throughout the country and is read by citizens from all walks of life. People who\ncare about what's happening in the world 18 News Story Weekly. Shouldn't you be one of them?\nTo subscribe to News Story Weekly, call our offices at 888-685-9321 , or visit us online at www.nsw.com.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "subscribe"
+              },
+              {
+                "letter": "B",
+                "text": "to subscribe"
+              },
+              {
+                "letter": "C",
+                "text": "subscribing"
+              },
+              {
+                "letter": "D",
+                "text": "should subscribe"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "depth"
+              },
+              {
+                "letter": "B",
+                "text": "in-depth"
+              },
+              {
+                "letter": "C",
+                "text": "deepen"
+              },
+              {
+                "letter": "D",
+                "text": "deepened"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "is choosing"
+              },
+              {
+                "letter": "B",
+                "text": "has chosen"
+              },
+              {
+                "letter": "C",
+                "text": "chooses"
+              },
+              {
+                "letter": "D",
+                "text": "choose"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "286 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two letters.\nApril 12, 20 April 19, 9.0\nMark Conway\nMichelle Richards 1255 Park Place, Apt. IO\nNews Story Weekly Bluefield, MA\n346 Howard Avenue\nWhite River, NH Dear Mr. Conway,\nDear Ms. Richards, Thank you for your letter of April 12 inquiring\nabout a position as a reporter. We are constantly\nI am a journalist and an avid reader of News Story Weekly. It looking for reporters to work for our magazine,\nhas long been my dream to write for your magazine. I graduand we currently have an opening for a reporter\nated from National University a year ago with a degree in jourto cover regonal news. You seem to be wellnalism. For the past six months I have been working as an qualified, and we would welcome your applicainvestigaåve reporter for the Bluefield Daily, my hometown tion. I would need to see your reference letters\nnewspaper. Tbis newspaper is disseminated throughout the as well as a resume. The closing date for this\nstate. I work on assignments involving local politics. position is May 15. We will make our choice\nafter that date and let you how what we decide\nIn my opinion, News Story Weekly is the top news magazine by the first of June. Thank you for your interest\nin the county. It has had a great impact on my life. I started in News Story Weekly.\nreading it at an early age, and it inspired me to pursue a career\nas a reporter. If there is a posiüon avadable for a reporter at Sincerely,\nNews Story Weekly, I would be interested in applying for it. I\nbelieve that my educational background and work eperience Michelle Richards\nqual.i$r me for such a position. I am enclosing several of my\narticles that appeared in the Bluefield Daily as writing samples. I have letters of reference available if you need them. I\nlook forward to hearing from you.\nSincerely,\nMark Conway"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did Mark Conway write the letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "To express an opinion about the news"
+              },
+              {
+                "letter": "B",
+                "text": "To get a subscription to News Story Weekly"
+              },
+              {
+                "letter": "C",
+                "text": "To offer Ms. Richards an assignment"
+              },
+              {
+                "letter": "D",
+                "text": "To apply for a job as a reporter"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What did Mark Conway enclose with his letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Newspaper articles"
+              },
+              {
+                "letter": "B",
+                "text": "A resume"
+              },
+              {
+                "letter": "C",
+                "text": "Letters of reference"
+              },
+              {
+                "letter": "D",
+                "text": "His university diploma"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When will Mark Conway know Michelle Richards's decision?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "April 12"
+              },
+              {
+                "letter": "B",
+                "text": "April 15"
+              },
+              {
+                "letter": "C",
+                "text": "May 15"
+              },
+              {
+                "letter": "D",
+                "text": "June 1"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word impact in the first letter, second paragraph, line 2 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "interest"
+              },
+              {
+                "letter": "B",
+                "text": "influence"
+              },
+              {
+                "letter": "C",
+                "text": "difference"
+              },
+              {
+                "letter": "D",
+                "text": "education"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word constantly in the second letter, line 2 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "always"
+              },
+              {
+                "letter": "B",
+                "text": "sometimes"
+              },
+              {
+                "letter": "C",
+                "text": "rarely"
+              },
+              {
+                "letter": "D",
+                "text": "infrequently"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

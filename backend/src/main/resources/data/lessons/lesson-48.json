@@ -1,0 +1,635 @@
+{
+  "lessonId": 48,
+  "title": "Health Insurance",
+  "audioUrl": "/api/exercises/lessons/48/audio",
+  "photoUrl": "/images/lessons/lesson-48.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "allow",
+      "alternatives",
+      "aspect",
+      "concerns",
+      "emphasize",
+      "incurs",
+      "personnel",
+      "poEicy",
+      "portion",
+      "regardless",
+      "salary",
+      "suitable"
+    ],
+    "passage": "The cost and availability of health insurance is one of the greatest {{1}} BLANK _____ of company {{2}} covered employee should be familiar with the terms and conditions of the insurance {{3}} Although the insured pays a {{4}} of the cost of his or her coverage through {{5}} deductions, the employer generally covers most of the cost. Self-employed persons can arrange for their own insurance or join an association of those performing similar work in order to get lower premiums. Traditionally, the insurance carrier will {{6}} most of the charges related to medical care, although the insured might be responsible for a small portion. Although the company or association negotiates the most {{7}} terms they can, most experts {{8}} that employees should be on the lookout for {{9}} that might better suit their needs. {{10}} of the cost of premiums, the most important {{11}} of good health insurance is that it meets the needs of the insured and {{12}} the least possible cost for necessary procedures.",
+    "answers": {
+      "1": "concerns",
+      "2": "personnel",
+      "3": "poEicy",
+      "4": "portion",
+      "5": "salary",
+      "6": "allow",
+      "7": "suitable",
+      "8": "emphasize",
+      "9": "alternatives",
+      "10": "regardless",
+      "11": "aspect",
+      "12": "incurs"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/48/audio",
+      "photoUrl": "/images/lessons/lesson-48.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What will happen if the man sees a specialist without a referral?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "He will be dropped from his health plan"
+            },
+            {
+              "letter": "B",
+              "text": "He will see only a portion of the bill"
+            },
+            {
+              "letter": "C",
+              "text": "He won't be provided with good care"
+            },
+            {
+              "letter": "D",
+              "text": "He will pay a higher percentage of the cost"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When can the man get an appointment with his primary care provider?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In three days"
+            },
+            {
+              "letter": "B",
+              "text": "In ten days"
+            },
+            {
+              "letter": "C",
+              "text": "In two weeks"
+            },
+            {
+              "letter": "D",
+              "text": "In three weeks. Pan 4 Talk Listen to the talk. Then read each question and choose the"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman recommend to the man?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "See a specialist soon"
+            },
+            {
+              "letter": "B",
+              "text": "See his primary care provider first"
+            },
+            {
+              "letter": "C",
+              "text": "Get a treatment for his headache"
+            },
+            {
+              "letter": "D",
+              "text": "Get a special procedure. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Why has a new health plan been chosen?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To help people save money"
+            },
+            {
+              "letter": "B",
+              "text": "Because the old plan is no longer available"
+            },
+            {
+              "letter": "C",
+              "text": "To get more benefits"
+            },
+            {
+              "letter": "D",
+              "text": "Because people are interested in alternative medicine"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who will the new plan be available to?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Only people who earn a low salary"
+            },
+            {
+              "letter": "B",
+              "text": "Anyone who is interested"
+            },
+            {
+              "letter": "C",
+              "text": "Only people who have special heafth concerns"
+            },
+            {
+              "letter": "D",
+              "text": "Just those who have worked at the company for a tong time"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the new health plan be in effect?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Today"
+            },
+            {
+              "letter": "B",
+              "text": "In two weeks"
+            },
+            {
+              "letter": "C",
+              "text": "In several months"
+            },
+            {
+              "letter": "D",
+              "text": "Next year"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) Specialized personnel give a CAT scan.\n(B) The woman is signing a health insurance\npolicy.\n(C) The pay clerk is preparing the salary checks.\n(D) Administrators emphasize the importance of\nrest.\nPart 2: Question—Response\nNumber 2.\nWill my insurance policy cover my elective surgery?\n(A) Yes, it covers emergencies.\n(B) You can select any surgeon on the list.\n(C) No, you have to pay for that yourself.\nNumber 3.\nWho was in charge of choosing an insurance policy for\nour company?\n(A) It's charged against your monthly salary.\n(B) The Director of Personnel chose it.\n(C) We cant make any changes.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] Does the health plan allow me to see a specialist\nimmediately, or do I have to see my primary care\nprovider first?\n[WI If you go without your primary provider's referral,\nyou will incur a higher percentage of the total cost.\n[M] Then I would pay an increased portion of the bill.\nBut if I go through my primary care provider first, it will\ntake a lot longer to get to the specialist because the\nsoonest I can get an appointment with the primary care\nprovider is three weeks from now.\n[WI I still think it's your best alternative. If you follow the\nusual procedure and see your primary care provider\nfirst, you'll save yourself a lot of headaches as well as\nmoney.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nIn response to the concerns many of our personnel\nhave expressed about the cost of our current health\nplan, we have decided to make an alternative plan\navailable to anyone who is interested. This plan offers\nfewer benefits, but those who opt for it will incur fewer\ncosts. I would like to emphasize that even though we\nhave chosen this alternative to help people save money,\nit is available to everyone regardless of what your salary\nis or how long you have worked at the company. We\nhave spent several months searching for an alternative\nhealth insurance policy, and I am happy to say we have\nfinally found one that will suit our needs in all aspects. If\nyou are interested in switching to the new plan, please\nlet Human Resources know within the next two weeks.\nThe new policy will go into effect at the beginning Of\nnext year."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Office policy does not _____ employees to leave the office for medicat appointments",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "allow"
+            },
+            {
+              "letter": "B",
+              "text": "allowing"
+            },
+            {
+              "letter": "C",
+              "text": "allowable"
+            },
+            {
+              "letter": "D",
+              "text": "allowance"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "You should investigate to see if there are any to costly hospital stays",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "alternate"
+            },
+            {
+              "letter": "B",
+              "text": "alternatively"
+            },
+            {
+              "letter": "C",
+              "text": "alternatives"
+            },
+            {
+              "letter": "D",
+              "text": "alternating"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It _____ me that our company is not willing to look for an alternative to our current health insurance plan",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "concern"
+            },
+            {
+              "letter": "B",
+              "text": "concerned"
+            },
+            {
+              "letter": "C",
+              "text": "concerns"
+            },
+            {
+              "letter": "D",
+              "text": "concerning"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I'm really pleased that my health plan provider is paying for my gym membership as a way to its concern for my health",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "emphasis"
+            },
+            {
+              "letter": "B",
+              "text": "emphasize"
+            },
+            {
+              "letter": "C",
+              "text": "emphatic"
+            },
+            {
+              "letter": "D",
+              "text": "emphasizing"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "_____ health insurance as an indispensable job benefit",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "regardless"
+            },
+            {
+              "letter": "B",
+              "text": "regardful"
+            },
+            {
+              "letter": "C",
+              "text": "regarding"
+            },
+            {
+              "letter": "D",
+              "text": "regard"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The employee's goal is to find her family health coverage",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "suit"
+            },
+            {
+              "letter": "B",
+              "text": "suitable"
+            },
+            {
+              "letter": "C",
+              "text": "suitably"
+            },
+            {
+              "letter": "D",
+              "text": "suitability"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: All personnel\nFrom: Human Resources Office\nHealth Insurance\nMany of you have expressed an interest in certain ______(16)______ health care treatments such as acupuncture and massage.\nIn response to this, we have negotiated a new health insurance ______(17)______ with our provider, and benefits now include\na discount on visits to acupuncturists, massage therapists, and naturopaths. In order to take advantage of this\ndiscount, you need only to present your insurance card on your first visit to an approved provider. Please be advised\nthat this discount _1_8_ only on visits to providers from the approved list. Please notify this office if you would like a\ncopy of the list of approved alternative health care providers.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "alter"
+              },
+              {
+                "letter": "B",
+                "text": "alternate"
+              },
+              {
+                "letter": "C",
+                "text": "alternative"
+              },
+              {
+                "letter": "D",
+                "text": "alternatively"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "policy"
+              },
+              {
+                "letter": "B",
+                "text": "police"
+              },
+              {
+                "letter": "C",
+                "text": "politic"
+              },
+              {
+                "letter": "D",
+                "text": "polite"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "allow"
+              },
+              {
+                "letter": "B",
+                "text": "allows"
+              },
+              {
+                "letter": "C",
+                "text": "is allowed"
+              },
+              {
+                "letter": "D",
+                "text": "are allowed"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "306 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following notice.\nWorkshop\nDid you know that full medical coverage is available\nto all company employees and their families, regardless of position or salary? If you need to know more,\nattend the workshop that will be held in Conference\nRoom 3 next Friday at 11:00. All aspects of our\nhealth care policy will be explained. This workshop\nwill be particularly useful to new personnel,\nalthough all are welcome. However, you must register to attend. Please contact the Human Resources\nOffice before 5:00 Thursday.\nWe will go over the various alternative plans available to company employees and discuss what criteria you need to consider in selecting the plan that\nbest suits your needs. We will explain exactly what is\ncovered and what is not under each alternative, and\nwhat portion of each doctors visit or treatment that\nyou must pay out of pocket. We will leave time at the\nend for a question-and-answer session to make sure\nthat all your concerns are addressed. This workshop\nwill last two hours."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the workshop about?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Choosing a doctor"
+              },
+              {
+                "letter": "B",
+                "text": "Health insurance"
+              },
+              {
+                "letter": "C",
+                "text": "Alternative medicine"
+              },
+              {
+                "letter": "D",
+                "text": "Planning a medical treatment"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who can attend the workshop?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Anyone"
+              },
+              {
+                "letter": "B",
+                "text": "New personnel only"
+              },
+              {
+                "letter": "C",
+                "text": "The Human Resources staff"
+              },
+              {
+                "letter": "D",
+                "text": "Only employees with families"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What time will the workshop end?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "11 :OO"
+              },
+              {
+                "letter": "B",
+                "text": "1:00"
+              },
+              {
+                "letter": "C",
+                "text": "2:00"
+              },
+              {
+                "letter": "D",
+                "text": "5:00"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word suits in the second paragraph, line 4 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "depends"
+              },
+              {
+                "letter": "B",
+                "text": "satisfies"
+              },
+              {
+                "letter": "C",
+                "text": "expresses"
+              },
+              {
+                "letter": "D",
+                "text": "emphasizes"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word concerns in the second paragraph, line 9 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "assignments"
+              },
+              {
+                "letter": "B",
+                "text": "answers"
+              },
+              {
+                "letter": "C",
+                "text": "benefits"
+              },
+              {
+                "letter": "D",
+                "text": "worries"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

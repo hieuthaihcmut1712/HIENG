@@ -1,0 +1,635 @@
+{
+  "lessonId": 31,
+  "title": "Selecting a Restaurant",
+  "audioUrl": "/api/exercises/lessons/31/audio",
+  "photoUrl": "/images/lessons/lesson-31.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "appeal",
+      "arrive",
+      "compromise",
+      "daring",
+      "familiar",
+      "guidance",
+      "majority",
+      "mix",
+      "relies",
+      "secure",
+      "subjective",
+      "suggestion"
+    ],
+    "passage": "When Atul is trying to impress business contacts who are potential new clients, he takes them to the best restaurant in town. He hopes this will help {{1}} a new contract for his telecommunications business. It's hard to determine which restaurants are best. Atul {{2}} on newspaper and magazine reviews. He also asks his friends and colleagues for {{3}} They are happy to make a {{4}} Food tastes are {{5}} Although Atul likes to be {{6}} and take risks, he knows that the food should {{7}} to a variety of palates. He wants the {{8}} of his guests to be happy. He usually decides to {{9}} on a restaurant that offers a menu with a {{10}} of {{11}} standards and some exciting specials. When he calls to book the table, he tells the person taking the reservation what time his pany will {{12}} and the number of people he needs seating for.",
+    "answers": {
+      "1": "secure",
+      "2": "relies",
+      "3": "guidance",
+      "4": "suggestion",
+      "5": "subjective",
+      "6": "daring",
+      "7": "appeal",
+      "8": "majority",
+      "9": "compromise",
+      "10": "mix",
+      "11": "familiar",
+      "12": "arrive"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/31/audio",
+      "photoUrl": "/images/lessons/lesson-31.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How often do restaurant reviews appear in the local newspaper?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Every day"
+            },
+            {
+              "letter": "B",
+              "text": "Every week"
+            },
+            {
+              "letter": "C",
+              "text": "Every month"
+            },
+            {
+              "letter": "D",
+              "text": "Every year"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the speakers' opinion of restaurant reviews?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "They are appealing"
+            },
+            {
+              "letter": "B",
+              "text": "They are usually helpful"
+            },
+            {
+              "letter": "C",
+              "text": "They are very subjective"
+            },
+            {
+              "letter": "D",
+              "text": "They are mean"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who recommends restaurants to the man?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "His friends"
+            },
+            {
+              "letter": "B",
+              "text": "His mother"
+            },
+            {
+              "letter": "C",
+              "text": "His brother"
+            },
+            {
+              "letter": "D",
+              "text": "His coworkers. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where is the listener now?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "At home"
+            },
+            {
+              "letter": "B",
+              "text": "In the bar"
+            },
+            {
+              "letter": "C",
+              "text": "At the restaurant"
+            },
+            {
+              "letter": "D",
+              "text": "In the parking lot"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What does the speaker suggest?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Driving to the restaurant"
+            },
+            {
+              "letter": "B",
+              "text": "Arriving early for drinks"
+            },
+            {
+              "letter": "C",
+              "text": "Making a reservation"
+            },
+            {
+              "letter": "D",
+              "text": "Bringing a big appetite"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What time is the reservation for?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "7:30"
+            },
+            {
+              "letter": "B",
+              "text": "8:00"
+            },
+            {
+              "letter": "C",
+              "text": "8:30"
+            },
+            {
+              "letter": "D",
+              "text": "11 :OO"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) They're relying on the waiter's suggestions.\n(B) They're guiding the man through the mall.\n(C) They're arriving at an empty restaurant.\n(D) They're securing the cloth to the table.\nPart 2: Question—Response\nNumber 2.\nHow can I secure reservations at such a popular\nrestaurant?\n(A) Call early in the day.\n(B) You can feel secure at that restaurant.\nI can recommend a popular restaurant.\nNumber 3.\nHow can I choose a good restaurant?\n(A) Look in the restaurant guide.\n(B) I never refuse food at a restaurant.\n(C) Yes, it's a very good restaurant.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WJ The woman who writes the weekly restaurant\nreviews for the local newspaper has published a guide\nto local restaurants.\n[M] That won't be too helpful. I don't think the same\nfood appeals to her as appeals to me.\n[WI I know what you mean. There's a lot of subjectivity\nin reviewing restaurants.\n[M] Yes, I usually don't bother reading the reviews. I\noften eat out on weekends, but I rely on my coworkers\nto suggest good places to eat. They're familiar with a lot\nof the restaurants in the city.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nGood afternoon. I am calling from the Patio Terrace\nRestaurant about your request for a reservation. 1 have\nsecured a reservation for you at 8:30 P.M. tomorrow\nevening. Please arrive on time. We have a bar where\nyou can enjoy appetizers and mixed drinks before\ndinner. If that idea appeals to you, I suggest arriving at\nseven thirty or eight o'clock. We have a parking lot in\nback for the exclusive use of our customers. Are you\nfamiliar with our location, or will you need directions?"
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The colorful vegetables made the dish look",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "appealed"
+            },
+            {
+              "letter": "B",
+              "text": "appealing"
+            },
+            {
+              "letter": "C",
+              "text": "appeals"
+            },
+            {
+              "letter": "D",
+              "text": "appealingly"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Even though the restaurant looked expensive, Pat to order her meal without asking about the prices",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "daring"
+            },
+            {
+              "letter": "B",
+              "text": "daringly"
+            },
+            {
+              "letter": "C",
+              "text": "dared"
+            },
+            {
+              "letter": "D",
+              "text": "dares"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If you need some _____ on what to order, be sure to consult your server",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "guide"
+            },
+            {
+              "letter": "B",
+              "text": "guides"
+            },
+            {
+              "letter": "C",
+              "text": "guided"
+            },
+            {
+              "letter": "D",
+              "text": "guidance"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Your father is in the kitchen _____ a batch of his famous chocolate chip cookies",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "mixture"
+            },
+            {
+              "letter": "B",
+              "text": "mixed"
+            },
+            {
+              "letter": "C",
+              "text": "mix"
+            },
+            {
+              "letter": "D",
+              "text": "mixing"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "This guidebook is several years old, so I would question its",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "rely"
+            },
+            {
+              "letter": "B",
+              "text": "reliance"
+            },
+            {
+              "letter": "C",
+              "text": "reliability"
+            },
+            {
+              "letter": "D",
+              "text": "relying"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I have always found Lola's restaurant _____ to be very good, so I continue to seek her guidance",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "suggestions"
+            },
+            {
+              "letter": "B",
+              "text": "suggest"
+            },
+            {
+              "letter": "C",
+              "text": "suggestive"
+            },
+            {
+              "letter": "D",
+              "text": "suggestible"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Are you looking for a delicious lunch experience that won't empty your wallet?\nTry the Blue Shutters Café.\nOur varied menu —16— to all tastes.\nWe're famous for our homemade soups, garden-fresh salads,\nand freshly baked breads and pastries.\nTry our homemade pies in all flavors from _I_Z_ favorites like apple\npie to exotic choices such as loganberry and chestnut meringue.\nBut —l.a_ on our word alone. Come on down and try for yourself.\nWe're open Monday through Saturday from 11 A.M. until 2:30 P.M.\nRead about the Blue Shutters Café in the recent edition of\nthe local restaurant guide \"Restaurants of Riverdale.\"",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "appeal"
+              },
+              {
+                "letter": "B",
+                "text": "appeals"
+              },
+              {
+                "letter": "C",
+                "text": "appealed"
+              },
+              {
+                "letter": "D",
+                "text": "are appealing"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "famously"
+              },
+              {
+                "letter": "B",
+                "text": "famished"
+              },
+              {
+                "letter": "C",
+                "text": "familiar"
+              },
+              {
+                "letter": "D",
+                "text": "family"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "no rely"
+              },
+              {
+                "letter": "B",
+                "text": "not rely"
+              },
+              {
+                "letter": "C",
+                "text": "not to reiy"
+              },
+              {
+                "letter": "D",
+                "text": "don't rely"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "198 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following restaurant review and e-mail message.\nMargaret Smithers\nThe Mountain View Restaurant is a charming din-\nFrom: Anna Silnpson\nner location that just opened up in Falls Village.\nSubject: Dinner out\nThe Inenu provides an interesting mix ofboth meat\nand vegetarian entrées. The chef, who trained in\nHi Margaret,\nParis, has introduced some exotic dishes such as\nOctopus Soufflé and Three Tuber Salad. For the\nDid you read the review of the. Mountain View Inn in\nless daring diner, the menu also abounds in such\nthis Sunday's Falls Village Times? It sounds grat. I\nfatniliar choices as Baked Chicken and Pepper\nusually read the restaurant reviews in that paper, and\nCrusted Steak. Whether you choose to rely on a\nthe majority of them are quite accurate. I rely on\nfamiliar dish or decide. to experiment with somethose reviews a great deal more than the ones in our\nthing exotic, you are, sure to be delighted with your\nlocal restaurant guide. I think we should try the inn.\nmeal. All the selections I tasted were delicious, and\nAre you free Saturday night? I think we should arrive\nthe prices are quite reasonable. Don't forget to\nat the time suggested in the paper, Then we can have\nleave room for desserts I especially suggest the\na relaxed meal and still have time to go to an 8:30\nchocolate cake. It's thc best in town. Unfortunately,\nmovie afterwards. Can you do it? Let me know before\nthe charm of the Inenu selections is not matched\nyou leave work today\nbv the chann of the décor. It is rather drab and\nuninspiring. If you visit the inn on a weekend\nAnna\nevening, arrive by 6:00 since the restaurant does\nnot take. reservations, and it is difficult to get a\ntable after unless you are Mdlling to wait half\nan hour or more."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the reviewer's opinion of the restaurant?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The prices are too high"
+              },
+              {
+                "letter": "B",
+                "text": "The food is very good"
+              },
+              {
+                "letter": "C",
+                "text": "The décor is exotic"
+              },
+              {
+                "letter": "D",
+                "text": "The menu is boring"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does the reviewer recommend ordering?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Octopus soufflé"
+              },
+              {
+                "letter": "B",
+                "text": "Tuber salad"
+              },
+              {
+                "letter": "C",
+                "text": "Baked chicken"
+              },
+              {
+                "letter": "D",
+                "text": "Chocolate cake"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When does Anna want to arrive at the restaurant?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Before 6:00"
+              },
+              {
+                "letter": "B",
+                "text": "After 7:00"
+              },
+              {
+                "letter": "C",
+                "text": "At 8:00"
+              },
+              {
+                "letter": "D",
+                "text": "By 8:30"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word mixin line 3 of the restaurant review is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "style"
+              },
+              {
+                "letter": "B",
+                "text": "combination"
+              },
+              {
+                "letter": "C",
+                "text": "number"
+              },
+              {
+                "letter": "D",
+                "text": "course"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word majority in line 4 of the e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "few"
+              },
+              {
+                "letter": "B",
+                "text": "some"
+              },
+              {
+                "letter": "C",
+                "text": "most"
+              },
+              {
+                "letter": "D",
+                "text": "several"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

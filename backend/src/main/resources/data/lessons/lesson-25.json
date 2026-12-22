@@ -1,0 +1,635 @@
+{
+  "lessonId": 25,
+  "title": "Financial Statements",
+  "audioUrl": "/api/exercises/lessons/25/audio",
+  "photoUrl": "/images/lessons/lesson-25.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "desired",
+      "detailed",
+      "forecasts",
+      "level",
+      "overall",
+      "perspective",
+      "projected",
+      "realistic",
+      "target",
+      "translate",
+      "typical",
+      "yield"
+    ],
+    "passage": "A business budget focuses on future profits and future capital requirements. A budget can help the business owner determine the amount of profit the business is expected to make, the amount of sales it will take to reach a goal, and what {{1}} of expenses are attached to those sales. A business establishes a {{2}} a goal to work toward. A business {{3}} the sales that will be needed to reach this target. Projecting or planning ahead is part of {{4}} business planning. When creating a {{5}} income statement, a business owner tries to determine how to reach the {{6}} target. The annual profit must be sufficient to {{7}} the owner a return for his or her time spent operating the business, plus a return on the investment. The owner's target income is the sum of a reasonable salary for the time spent running the business and a normal retum on the amount invested in the firm. After projecting the income needed, the business owner has to {{8}} the target profit into a net sales figure for the forecasted period. The owner has to determine whether this sales volume is {{9}} One useful technique is to break down the required annual sales into a daily sales figure to get a better {{10}} of the sales required to yield the annual profit. At this stage in the financial plan, the owner should create a {{11}} picture of the firm's expected operating expenses. Many books and business organizations give {{12}} operating statistics data, based on a percentage of net sales. The business's accountant can help you assign dollar values to anticipated expenses. Developing a projected income statement is an important part of any financial plan, as the process forces the business owner to examine the firm's future profitability.",
+    "answers": {
+      "1": "level",
+      "2": "target",
+      "3": "forecasts",
+      "4": "overall",
+      "5": "projected",
+      "6": "desired",
+      "7": "yield",
+      "8": "translate",
+      "9": "realistic",
+      "10": "perspective",
+      "11": "detailed",
+      "12": "typical"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/25/audio",
+      "photoUrl": "/images/lessons/lesson-25.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the woman doing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Developing a project report"
+            },
+            {
+              "letter": "B",
+              "text": "Preparing a financial statement"
+            },
+            {
+              "letter": "C",
+              "text": "Making a weather forecast"
+            },
+            {
+              "letter": "D",
+              "text": "Writing an expense report"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When does she want to have this finished?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By noon"
+            },
+            {
+              "letter": "B",
+              "text": "Before 8:00"
+            },
+            {
+              "letter": "C",
+              "text": "By the end of the week"
+            },
+            {
+              "letter": "D",
+              "text": "Before the end of the year"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man offer to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Write a check"
+            },
+            {
+              "letter": "B",
+              "text": "Sign a statement"
+            },
+            {
+              "letter": "C",
+              "text": "Solve her financial problems"
+            },
+            {
+              "letter": "D",
+              "text": "Correct her calculations. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is this talk directed at?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Large companies"
+            },
+            {
+              "letter": "B",
+              "text": "Financiai advisors"
+            },
+            {
+              "letter": "C",
+              "text": "Small business owners"
+            },
+            {
+              "letter": "D",
+              "text": "Finance companies"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When does a business typically become profitable?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "During the first five years"
+            },
+            {
+              "letter": "B",
+              "text": "During the first year"
+            },
+            {
+              "letter": "C",
+              "text": "After five years"
+            },
+            {
+              "letter": "D",
+              "text": "After two years"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "According to the speaker, what is the first step to take when starting a small business?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Get an office with a key"
+            },
+            {
+              "letter": "B",
+              "text": "Write a financial statement"
+            },
+            {
+              "letter": "C",
+              "text": "Raise start-up funds"
+            },
+            {
+              "letter": "D",
+              "text": "Hire a project manager"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\nThis orchard yields a lot of fruit.\n(B) The weather reporter is making a forecast.\n(C) The crew is making the drive level.\n(D) The arrow hit its target.\nPart 2: Question—Response\nNumber 2.\nWhat is our projected income for next year?\n(A) We expect several projects to come in.\n(B) It cant be protected.\n(C) It'll probably be slightly higher than this year.\nNumber 3.\nIs this an accurate translation of the statement?\n(A) Yes, the translator did an excellent job.\n(B) No, we don't need eight translators.\n(C) The transportation in this area is not\nadequate.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[W] I'm developing a projected financial statement for\nmy business. I'll use it to see what kind of profits I can\nexpect to yield this year.\n[M] That's great. It'll also help you forecast periods\nwhere you might have financial problems.\n[WJ Yes. I'm sure it will be worth the effort for several\nreasons. I hope to have it finished soon—by the end of\nthis week, in fact.\n[MI I'm sure you'll have no problem with that. If you like,\nI can look over the details when it's finished and check\nyour calculations and make any necessary corrections.\nPart 4: Talk\nQuestions 7 through 9 relale to the following\nrecording.\nMany small businesses fail because of poor financial\nadvice. Remember, a small business is no different from\na large company in that financial planning is the key to\nsuccess. Therefore, creating a projected financial\nstatement is the first and most important step one\nshould take when starting up a small business. It is\nrealistic to expect your small business to become\nprofitable during its first five years, but typically not\nduring the first year. With this in mind, you can set\nreasonable targets and project expenses for the first\nyear or two of your business. This will help you know\nwhat funds you need to raise in order to get and keep\nyour business going."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Before we begin, I think we should all focus on the outcome of this effort",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "desirableness"
+            },
+            {
+              "letter": "B",
+              "text": "desire"
+            },
+            {
+              "letter": "C",
+              "text": "desired"
+            },
+            {
+              "letter": "D",
+              "text": "desirability"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The accountant can review all the _____ of the financial statement with you",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "detailed"
+            },
+            {
+              "letter": "B",
+              "text": "detailing"
+            },
+            {
+              "letter": "C",
+              "text": "details"
+            },
+            {
+              "letter": "D",
+              "text": "detail"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ figures for the next quarter will not be available until a week from tomorrow",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "project"
+            },
+            {
+              "letter": "B",
+              "text": "projected"
+            },
+            {
+              "letter": "C",
+              "text": "projection"
+            },
+            {
+              "letter": "D",
+              "text": "projects"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The projected financial statement demonstrated to Susan that her business had a _____ chance of increasing its profit over the next two quarters",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "realistic"
+            },
+            {
+              "letter": "B",
+              "text": "realist"
+            },
+            {
+              "letter": "C",
+              "text": "realistically"
+            },
+            {
+              "letter": "D",
+              "text": "reality"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "To create our financial strategy, our consultant took the experiences of similar businesses and relevant outcomes to our situation",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "translatable"
+            },
+            {
+              "letter": "B",
+              "text": "translation"
+            },
+            {
+              "letter": "C",
+              "text": "translator"
+            },
+            {
+              "letter": "D",
+              "text": "translated"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Our business experienced a _____ fall in profits during the third quarter of the year",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "typical"
+            },
+            {
+              "letter": "B",
+              "text": "typically"
+            },
+            {
+              "letter": "C",
+              "text": "type"
+            },
+            {
+              "letter": "D",
+              "text": "typed"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: Department Heads\nFrom: Roy Jones, Manager\nPlanning Meeting\nAs you know, our quarterly planning meeting will take place in two weeks. I want to let you know some of the topics\nthat will be discussed, to give you a chance to prepare.\nFirst, the overall economic situation in the country looks very good for the coming year. Economists —16— an\nincrease in consumer spending, especially in our sector. Therefore, we should look into increasing production. I\nbelieve that a 15 percent increase by the end of the year is a realistic target.\nSecond, since the company plans to increase sales overseas, we will need to hire several —II—. We will need to\ndiscuss how many we need and which languages should have priority.\nThese are the most important topics for the meeting. If anyone _lß_ to put a special item on the meeting\nagenda, please let me know by the beginning of next week.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "foreclose"
+              },
+              {
+                "letter": "B",
+                "text": "forebode"
+              },
+              {
+                "letter": "C",
+                "text": "forego"
+              },
+              {
+                "letter": "D",
+                "text": "forecast"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "translators"
+              },
+              {
+                "letter": "B",
+                "text": "translates"
+              },
+              {
+                "letter": "C",
+                "text": "translations"
+              },
+              {
+                "letter": "D",
+                "text": "transports"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "desire"
+              },
+              {
+                "letter": "B",
+                "text": "desires"
+              },
+              {
+                "letter": "C",
+                "text": "will desire"
+              },
+              {
+                "letter": "D",
+                "text": "have desired"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "158 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following article and e-mail message.\nTo: Shirley Haines\nDo you have a sound financial plan for your sman\nFrom: Matthew Rockwell\nbusiness? You should. The majority of small busi-\nSubject: Financial planning\nnesses fail during the first five years, ypically\nAttach: Financial Plans for Small Businesses\nbecause they have not made realistic financial\nplans. A new business owner may start out with the\nnecessary funds, a qualified staff, and omce space Shirley,\nand equipment. These things may not save the\nHave you seen the attached article on financial planbusiness from disaster, however, if the business\nning? It appeared in this week's issue of Small\nowner hasn't set realistic targets and made plans to\nBusiness Owner magazine. It has given me a new\nreach them. Everyone who contemplates starting a\nperspective on things. I can't believe we have already\nnew business should sit down and write out all the\nbeen running our business for six months, but we still\ndetails of a financial plan before doing anything\nhaven't sat down together to write out a financial plan.\nelse.\nOverall, I believe our business is doing well, and we\ncertainly have enough clients. But, I now understand\nthat our future success depends on having a good\nfinancial plan. We need to project our earnings för the\nnext year and set financial targets. We should get to\nwork on this right away. Can we meet tomorrow afternoon? Three o'clock is a good time for me. Let me\nknow soon.\nMatthew"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "According to the article, why do most small businesses fail?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Lack of financial planning"
+              },
+              {
+                "letter": "B",
+                "text": "Lack of adequate office space"
+              },
+              {
+                "letter": "C",
+                "text": "Lack of qualified staff"
+              },
+              {
+                "letter": "D",
+                "text": "Lack of adequate funds"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did Matthew write the e-mail message?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "He wants to start a small business with Shirley"
+              },
+              {
+                "letter": "B",
+                "text": "He is writing an article for a magazine"
+              },
+              {
+                "letter": "C",
+                "text": "He wants to make a financial plan"
+              },
+              {
+                "letter": "D",
+                "text": "He is looking for new clients"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When does Matthew want to meet with Shirley?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Tomorrow"
+              },
+              {
+                "letter": "B",
+                "text": "Next week"
+              },
+              {
+                "letter": "C",
+                "text": "In six months"
+              },
+              {
+                "letter": "D",
+                "text": "Next year"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word typically in line 3 of the article is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "unfortunately"
+              },
+              {
+                "letter": "B",
+                "text": "usually"
+              },
+              {
+                "letter": "C",
+                "text": "really"
+              },
+              {
+                "letter": "D",
+                "text": "sadly"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word perspective in line 4 of the e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "information"
+              },
+              {
+                "letter": "B",
+                "text": "advice"
+              },
+              {
+                "letter": "C",
+                "text": "goal"
+              },
+              {
+                "letter": "D",
+                "text": "view"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -6,17 +6,20 @@ import {
   ArrowsLeftRight,
   BookOpenText,
   CheckCircle,
+  ClipboardText,
   Clock,
   Lightbulb,
   ListBullets,
   Play,
   Scales,
+  SignIn,
   SpeakerHigh,
   Translate,
   WarningCircle,
   X,
   XCircle,
 } from '@phosphor-icons/react'
+import { authFetch } from '../utils/authClient.js'
 import {
   buildChoices,
   buildMaskHint,
@@ -28,6 +31,7 @@ import {
   pickWeightedWord,
   speakEnglish,
 } from '../utils/vocabQuiz.js'
+import TopicExercisePage from './TopicExercisePage.jsx'
 import './VocabularySection.css'
 
 const ACCENTS = ['peach', 'blue', 'mint', 'lilac']
@@ -35,21 +39,18 @@ const ACCENTS = ['peach', 'blue', 'mint', 'lilac']
 const MODES = [
   {
     id: 'en-to-vi',
-    label: 'Anh → Việt',
     Icon: Translate,
     weightKey: 'quizWeight',
     learnMaxWeight: 10,
   },
   {
     id: 'vi-to-en',
-    label: 'Việt → Anh',
     Icon: ArrowsLeftRight,
     weightKey: 'reverseWeight',
     learnMaxWeight: 10,
   },
   {
     id: 'listen-spell',
-    label: 'Nghe & Chính tả',
     Icon: SpeakerHigh,
     weightKey: 'listeningWeight',
     learnMaxWeight: 5,
@@ -70,45 +71,38 @@ function initWeightsMap(words, mode, studyType) {
   return map
 }
 
-function getRatingMeta(rating, delta, mode) {
-  const deltaText = delta > 0 ? `+${delta}` : delta < 0 ? `${delta}` : '0'
+function getRatingMeta(rating, delta, mode, t) {
   if (rating === 'Perfect') {
     return {
       className: 'is-perfect',
       label:
         mode === 'listen-spell'
-          ? `Perfect! (${deltaText} trọng số · không nghe lại)`
-          : `Perfect! (${deltaText} trọng số)`,
+          ? t.vocab.ratings.perfectListen(delta)
+          : t.vocab.ratings.perfectQuiz(delta),
     }
   }
   if (rating === 'Great') {
-    return { className: 'is-great', label: `Great! (${deltaText} trọng số)` }
+    return { className: 'is-great', label: t.vocab.ratings.great(delta) }
   }
   if (rating === 'Good') {
-    return {
-      className: 'is-good',
-      label:
-        mode === 'listen-spell'
-          ? `Good! (${deltaText} trọng số)`
-          : `Good! (${deltaText} trọng số)`,
-    }
+    return { className: 'is-good', label: t.vocab.ratings.good(delta) }
   }
   if (rating === 'Slow') {
     return {
       className: 'is-slow',
       label:
         mode === 'listen-spell'
-          ? 'Chính xác (nghe lại >2 lần, không trừ)'
-          : 'Chính xác (≥5s, không trừ)',
+          ? t.vocab.ratings.slowListen
+          : t.vocab.ratings.slowQuiz,
     }
   }
   return {
     className: 'is-wrong',
-    label: `Chưa đúng (${deltaText} trọng số)`,
+    label: t.vocab.ratings.wrong(Math.abs(delta)),
   }
 }
 
-function DeckPreviewModal({ deck, words, loading, error, onRetry, onClose }) {
+function DeckPreviewModal({ deck, words, loading, error, t, onRetry, onClose }) {
   const [query, setQuery] = useState('')
   const closeBtnRef = useRef(null)
 
@@ -164,7 +158,9 @@ function DeckPreviewModal({ deck, words, loading, error, onRetry, onClose }) {
           <div className="preview-modal-heading">
             <div className="preview-modal-badges">
               <span className={`vocab-badge accent-${deck.accent}`}>{deck.badge}</span>
-              <span className="vocab-count">{deck.wordCount} từ</span>
+              <span className="vocab-count">
+                {deck.wordCount} {t.vocab.wordsUnit}
+              </span>
             </div>
             <h2 id="preview-modal-title">{deck.displayTitle}</h2>
           </div>
@@ -173,7 +169,7 @@ function DeckPreviewModal({ deck, words, loading, error, onRetry, onClose }) {
             ref={closeBtnRef}
             type="button"
             className="preview-close-btn"
-            aria-label="Đóng xem trước từ vựng"
+            aria-label={t.vocab.closePreview}
             onClick={onClose}
           >
             <X size={26} weight="bold" aria-hidden="true" />
@@ -182,14 +178,14 @@ function DeckPreviewModal({ deck, words, loading, error, onRetry, onClose }) {
 
         <div className="preview-search-wrap">
           <label htmlFor="preview-word-search" className="sr-only">
-            Tìm từ tiếng Anh hoặc nghĩa tiếng Việt
+            {t.vocab.searchPlaceholder}
           </label>
           <input
             id="preview-word-search"
             type="search"
             className="preview-search-input"
             value={query}
-            placeholder="Tìm từ tiếng Anh hoặc nghĩa tiếng Việt..."
+            placeholder={t.vocab.searchPlaceholder}
             onChange={(event) => setQuery(event.target.value)}
           />
           {Array.isArray(words) && words.length > 0 && (
@@ -206,16 +202,16 @@ function DeckPreviewModal({ deck, words, loading, error, onRetry, onClose }) {
               <p>{error}</p>
               <button type="button" className="clay-btn clay-btn-primary" onClick={onRetry}>
                 <ArrowCounterClockwise size={22} weight="bold" aria-hidden="true" />
-                <span>Thử lại</span>
+                <span>{t.vocab.retry}</span>
               </button>
             </div>
           ) : loading && !words ? (
             <div className="preview-state" role="status">
-              <p>Đang tải danh sách {deck.wordCount} từ vựng...</p>
+              <p>{t.vocab.loadingWords(deck.displayTitle)}</p>
             </div>
           ) : filteredWords.length === 0 ? (
             <div className="preview-state" role="status">
-              <p>Không tìm thấy từ nào khớp với "{query}".</p>
+              <p>{t.vocab.searchEmpty(query)}</p>
             </div>
           ) : (
             <ol className="preview-ol">
@@ -237,7 +233,7 @@ function DeckPreviewModal({ deck, words, loading, error, onRetry, onClose }) {
                   <button
                     type="button"
                     className="preview-speak-btn"
-                    aria-label={`Nghe phát âm ${item.word}`}
+                    aria-label={`${t.vocab.listenPronunciation} ${item.word}`}
                     onClick={() => speakEnglish(item.word, 0.95)}
                   >
                     <SpeakerHigh size={24} weight="duotone" aria-hidden="true" />
@@ -257,12 +253,14 @@ function VocabPractice({
   words,
   mode,
   studyType,
+  t,
   onChangeMode,
   onSwitchStudyType,
   onProgressSaved,
   onBack,
 }) {
   const modeInfo = MODES.find((item) => item.id === mode)
+  const modeLabel = t.vocab.modes[mode]
   const maxWeight = studyType === 'practice' ? 5 : (modeInfo?.learnMaxWeight ?? 10)
   const rememberingThreshold = mode === 'listen-spell' ? 3 : 5
 
@@ -284,7 +282,7 @@ function VocabPractice({
   const [elapsedSec, setElapsedSec] = useState(0)
   const [answerFeedback, setAnswerFeedback] = useState(null)
 
-  // Listen & spelling state
+  // Listen & spelling state (NO timer!)
   const [spellInput, setSpellInput] = useState('')
   const [replayCount, setReplayCount] = useState(0)
   const [spellResult, setSpellResult] = useState(null)
@@ -295,13 +293,11 @@ function VocabPractice({
   const questionStartRef = useRef(performance.now())
   const inputRef = useRef(null)
   const nextBtnRef = useRef(null)
-  const currentWordRef = useRef(null)
 
   const currentWord = useMemo(
     () => words.find((item) => item.id === currentWordId) ?? null,
     [words, currentWordId]
   )
-  currentWordRef.current = currentWord
 
   const liveProgress = useMemo(
     () => computeModeProgress(weightsById, words.length, rememberingThreshold),
@@ -345,7 +341,7 @@ function VocabPractice({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [deck.id, mode, studyType])
 
-  // Live timer for multiple-choice speed scoring
+  // Live timer for multiple-choice speed scoring ONLY
   useEffect(() => {
     if (completed || !currentWord || mode === 'listen-spell' || selectedChoiceId !== null) {
       return undefined
@@ -358,7 +354,6 @@ function VocabPractice({
     return () => window.clearInterval(timer)
   }, [completed, currentWord, mode, selectedChoiceId])
 
-  // Auto-play audio for listen-spell when a new word appears
   useEffect(() => {
     if (completed || !currentWord || mode !== 'listen-spell') return
     const ok = speakEnglish(currentWord.word, 0.95)
@@ -384,7 +379,7 @@ function VocabPractice({
   async function persistProgress({ wordId, correct, responseTimeSeconds, replays }) {
     setSaveError('')
     try {
-      const response = await fetch(`/api/decks/${deck.id}/progress`, {
+      const response = await authFetch(`/api/decks/${deck.id}/progress`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -393,7 +388,6 @@ function VocabPractice({
           correct,
           responseTimeSeconds,
           replayCount: replays,
-          profile: 'hieu',
         }),
       })
       if (!response.ok) {
@@ -410,7 +404,7 @@ function VocabPractice({
       })
       onProgressSaved(deck.id, mode, wordId, data.newWeight, data.deckProgress)
     } catch {
-      setSaveError('Không lưu được tiến độ lên máy chủ (đang cập nhật tạm trên màn hình).')
+      setSaveError(t.vocab.saveError)
     }
   }
 
@@ -496,16 +490,16 @@ function VocabPractice({
   const isChoiceAnswered = selectedChoiceId !== null
   const chosenOption = isChoiceAnswered ? choices.find((c) => c.id === selectedChoiceId) : null
   const ratingMeta = answerFeedback
-    ? getRatingMeta(answerFeedback.rating, answerFeedback.delta, mode)
+    ? getRatingMeta(answerFeedback.rating, answerFeedback.delta, mode, t)
     : null
   const isCompleteBar = liveProgress.percent >= 100
 
   return (
-    <section className="vocab-section" aria-label={`Luyện tập ${deck.displayTitle}`}>
+    <section className="vocab-section" aria-label={deck.displayTitle}>
       <div className="practice-topbar">
         <button type="button" className="clay-btn clay-btn-muted" onClick={onBack}>
           <ArrowLeft size={24} weight="bold" aria-hidden="true" />
-          <span>Quay lại bộ từ</span>
+          <span>{t.vocab.backToDecks}</span>
         </button>
 
         <div className="practice-title-group">
@@ -514,8 +508,8 @@ function VocabPractice({
         </div>
       </div>
 
-      <div className="mode-switcher" role="tablist" aria-label="Chế độ luyện tập">
-        {MODES.map(({ id, label, Icon }) => {
+      <div className="mode-switcher" role="tablist">
+        {MODES.map(({ id, Icon }) => {
           const isActive = mode === id
           return (
             <button
@@ -527,19 +521,19 @@ function VocabPractice({
               onClick={() => onChangeMode(id)}
             >
               <Icon size={24} weight="duotone" aria-hidden="true" />
-              <span>{label}</span>
+              <span>{t.vocab.modes[id]}</span>
             </button>
           )
         })}
       </div>
 
-      <div className="progress-wrap" aria-label="Tiến độ học">
+      <div className="progress-wrap">
         <div className="progress-meta">
           <span>
             <span className={`study-type-chip ${studyType === 'learn' ? 'is-learn' : 'is-practice'}`}>
-              {studyType === 'learn' ? 'Học (lưu tiến độ)' : 'Luyện tập (trọng số 5)'}
+              {studyType === 'learn' ? t.vocab.studyLearnChip : t.vocab.studyPracticeChip}
             </span>{' '}
-            {modeInfo?.label}
+            {modeLabel}
           </span>
           <span className="progress-score">{liveProgress.percent}%</span>
         </div>
@@ -559,15 +553,15 @@ function VocabPractice({
 
         <div className="mode-stats-row practice-stats-strip">
           <div className="mode-stat-cell stat-mastered">
-            <span>Thuộc</span>
+            <span>{t.vocab.mastered}</span>
             <strong>{liveProgress.mastered}</strong>
           </div>
           <div className="mode-stat-cell stat-remembering">
-            <span>Đang nhớ</span>
+            <span>{t.vocab.remembering}</span>
             <strong>{liveProgress.remembering}</strong>
           </div>
           <div className="mode-stat-cell stat-learning">
-            <span>Đang học</span>
+            <span>{t.vocab.learning}</span>
             <strong>{liveProgress.learning}</strong>
           </div>
         </div>
@@ -584,13 +578,13 @@ function VocabPractice({
           <CheckCircle size={64} weight="duotone" className="summary-icon" aria-hidden="true" />
           <h3>
             {studyType === 'learn' && answeredCount === 0
-              ? 'Bạn đã thuộc 100% bộ từ này!'
-              : 'Hoàn thành tất cả từ!'}
+              ? t.vocab.allMasteredTitle
+              : t.vocab.completedTitle}
           </h3>
           <p className="summary-desc">
             {studyType === 'learn'
-              ? `Tất cả ${words.length} từ trong ${deck.displayTitle} (${modeInfo?.label}) đã đạt trọng số 1.`
-              : `Bạn đã đưa tất cả ${words.length} từ của phiên luyện tập về trọng số 1.`}
+              ? t.vocab.completedLearnDesc(words.length, deck.displayTitle, modeLabel)
+              : t.vocab.completedPracticeDesc(words.length)}
           </p>
           <div className="summary-actions">
             {studyType === 'learn' ? (
@@ -600,7 +594,7 @@ function VocabPractice({
                 onClick={onSwitchStudyType}
               >
                 <ArrowCounterClockwise size={24} weight="bold" aria-hidden="true" />
-                <span>Chuyển sang Luyện tập (trọng số 5)</span>
+                <span>{t.vocab.switchToPractice}</span>
               </button>
             ) : (
               <button
@@ -609,12 +603,12 @@ function VocabPractice({
                 onClick={() => startFreshSession(mode, 'practice')}
               >
                 <ArrowCounterClockwise size={24} weight="bold" aria-hidden="true" />
-                <span>Luyện tập lại (trọng số 5)</span>
+                <span>{t.vocab.practiceAgain}</span>
               </button>
             )}
             <button type="button" className="clay-btn clay-btn-muted" onClick={onBack}>
               <ArrowLeft size={24} weight="bold" aria-hidden="true" />
-              <span>Quay lại bộ từ</span>
+              <span>{t.vocab.backToDecks}</span>
             </button>
           </div>
         </div>
@@ -623,7 +617,9 @@ function VocabPractice({
           <div className="prompt-status-bar">
             <span className="status-pill is-weight">
               <Scales size={20} weight="duotone" aria-hidden="true" />
-              <span>Trọng số: {currentWeight}</span>
+              <span>
+                {t.vocab.weight}: {currentWeight}
+              </span>
             </span>
             <span
               className={`status-pill is-timer${
@@ -643,9 +639,7 @@ function VocabPractice({
 
           <div className="prompt-area">
             <span className="prompt-label">
-              {mode === 'en-to-vi'
-                ? 'Chọn nghĩa tiếng Việt đúng:'
-                : 'Chọn từ tiếng Anh tương ứng:'}
+              {mode === 'en-to-vi' ? t.vocab.chooseMeaning : t.vocab.chooseEnglish}
             </span>
 
             {mode === 'en-to-vi' ? (
@@ -657,11 +651,11 @@ function VocabPractice({
                 <button
                   type="button"
                   className="clay-btn clay-btn-soft audio-mini-btn"
-                  aria-label={`Nghe phát âm từ ${currentWord.word}`}
+                  aria-label={`${t.vocab.listenPronunciation} ${currentWord.word}`}
                   onClick={() => handleSpeak(0.95, false)}
                 >
                   <SpeakerHigh size={26} weight="duotone" aria-hidden="true" />
-                  <span>Nghe</span>
+                  <span>{t.vocab.listen}</span>
                 </button>
               </div>
             ) : (
@@ -719,7 +713,7 @@ function VocabPractice({
                     {ratingMeta.label}
                   </span>
                   <span className="weight-transition">
-                    {answerFeedback.responseTimeSeconds?.toFixed(1)}s · Trọng số:{' '}
+                    {answerFeedback.responseTimeSeconds?.toFixed(1)}s · {t.vocab.weight}:{' '}
                     <strong>{answerFeedback.oldWeight}</strong> →{' '}
                     <strong>{answerFeedback.newWeight}</strong>
                   </span>
@@ -727,7 +721,9 @@ function VocabPractice({
 
                 {!chosenOption?.isCorrect && (
                   <strong>
-                    Đáp án đúng là "{mode === 'en-to-vi' ? currentWord.meaning : currentWord.word}".
+                    {t.vocab.correctAnswerWas(
+                      mode === 'en-to-vi' ? currentWord.meaning : currentWord.word
+                    )}
                   </strong>
                 )}
 
@@ -743,14 +739,14 @@ function VocabPractice({
                       onClick={() => handleSpeak(0.95, false)}
                     >
                       <SpeakerHigh size={22} weight="duotone" aria-hidden="true" />
-                      <span>Nghe phát âm</span>
+                      <span>{t.vocab.listenPronunciation}</span>
                     </button>
                   </div>
                 )}
               </div>
 
               <button type="button" className="clay-btn clay-btn-primary" onClick={handleNext}>
-                <span>Câu tiếp theo</span>
+                <span>{t.vocab.nextQuestion}</span>
                 <ArrowRight size={24} weight="bold" aria-hidden="true" />
               </button>
             </div>
@@ -761,16 +757,19 @@ function VocabPractice({
           <div className="prompt-status-bar">
             <span className="status-pill is-weight">
               <Scales size={20} weight="duotone" aria-hidden="true" />
-              <span>Trọng số: {currentWeight}</span>
+              <span>
+                {t.vocab.weight}: {currentWeight}
+              </span>
             </span>
             <span className="status-pill is-replay">
               <SpeakerHigh size={20} weight="duotone" aria-hidden="true" />
-              <span>Nghe lại: {replayCount} lần</span>
+              <span>{t.vocab.replays(replayCount)}</span>
             </span>
           </div>
 
           <div className="prompt-area">
-            <span className="prompt-label">Nghe phát âm và nhập đúng chính tả tiếng Anh:</span>
+            <span className="prompt-label">{t.vocab.listenAndTypePrompt}</span>
+            <span className="prompt-subnote">{t.vocab.noTimeLimitNote}</span>
 
             <div className="audio-controls">
               <button
@@ -779,7 +778,7 @@ function VocabPractice({
                 onClick={() => handleSpeak(0.95, true)}
               >
                 <SpeakerHigh size={26} weight="fill" aria-hidden="true" />
-                <span>Nghe từ</span>
+                <span>{t.vocab.listenWord}</span>
               </button>
               <button
                 type="button"
@@ -787,7 +786,7 @@ function VocabPractice({
                 onClick={() => handleSpeak(0.65, true)}
               >
                 <SpeakerHigh size={24} weight="regular" aria-hidden="true" />
-                <span>Nghe chậm</span>
+                <span>{t.vocab.listenSlow}</span>
               </button>
               {!solved && (
                 <button
@@ -796,28 +795,35 @@ function VocabPractice({
                   onClick={() => setHintLevel((prev) => Math.min(prev + 1, 2))}
                 >
                   <Lightbulb size={24} weight="duotone" aria-hidden="true" />
-                  <span>{hintLevel === 0 ? 'Gợi ý' : hintLevel === 1 ? 'Thêm gợi ý' : 'Đã mở hết gợi ý'}</span>
+                  <span>
+                    {hintLevel === 0
+                      ? t.vocab.hint
+                      : hintLevel === 1
+                        ? t.vocab.moreHint
+                        : t.vocab.allHints}
+                  </span>
                 </button>
               )}
             </div>
 
             {!speechSupported && (
               <p className="speech-warning" role="alert">
-                Trình duyệt này chưa hỗ trợ đọc giọng nói Web Speech API. Bạn hãy mở gợi ý để xem nghĩa và chữ cái nhé.
+                {t.vocab.speechUnsupported}
               </p>
             )}
 
             {hintLevel >= 1 && !solved && (
               <div className="hint-box">
                 <p>
-                  <strong>Nghĩa:</strong> {currentWord.meaning}{' '}
+                  <strong>{t.vocab.meaningLabel}:</strong> {currentWord.meaning}{' '}
                   {currentWord.partOfSpeech && (
                     <span className="pos-tag">{currentWord.partOfSpeech}</span>
                   )}
                 </p>
                 {hintLevel >= 2 && (
                   <p className="hint-mask">
-                    <strong>Chữ cái:</strong> <code>{buildMaskHint(currentWord.word)}</code>
+                    <strong>{t.vocab.lettersLabel}:</strong>{' '}
+                    <code>{buildMaskHint(currentWord.word)}</code>
                   </p>
                 )}
               </div>
@@ -826,7 +832,7 @@ function VocabPractice({
 
           <form className="spell-form" onSubmit={handleSpellSubmit} noValidate>
             <label htmlFor="spell-answer-input" className="spell-label">
-              Nhập từ bạn nghe được:
+              {t.vocab.typeWordLabel}
             </label>
             <div className="spell-input-row">
               <input
@@ -840,7 +846,7 @@ function VocabPractice({
                 autoCorrect="off"
                 autoCapitalize="none"
                 spellCheck="false"
-                placeholder="Gõ từ tiếng Anh..."
+                placeholder={t.vocab.typeWordPlaceholder}
                 aria-invalid={spellResult ? !spellResult.isCorrect : undefined}
                 aria-describedby={spellResult ? 'spell-feedback' : undefined}
                 onChange={(event) => {
@@ -852,7 +858,7 @@ function VocabPractice({
               />
               {!solved ? (
                 <button type="submit" className="clay-btn clay-btn-accent">
-                  <span>Kiểm tra</span>
+                  <span>{t.vocab.check}</span>
                   <CheckCircle size={24} weight="bold" aria-hidden="true" />
                 </button>
               ) : (
@@ -862,7 +868,7 @@ function VocabPractice({
                   className="clay-btn clay-btn-primary"
                   onClick={handleNext}
                 >
-                  <span>Từ tiếp theo</span>
+                  <span>{t.vocab.nextWord}</span>
                   <ArrowRight size={24} weight="bold" aria-hidden="true" />
                 </button>
               )}
@@ -873,14 +879,14 @@ function VocabPractice({
             <div id="spell-feedback" className="feedback-banner is-wrong spell-feedback" role="alert">
               <div className="feedback-text">
                 <div className="feedback-rating-row">
-                  <span className="rating-badge is-wrong">Sai (+1 trọng số)</span>
+                  <span className="rating-badge is-wrong">{t.vocab.wrongSpellBadge}</span>
                   <span className="weight-transition">
-                    Trọng số: <strong>{answerFeedback.oldWeight}</strong> →{' '}
+                    {t.vocab.weight}: <strong>{answerFeedback.oldWeight}</strong> →{' '}
                     <strong>{answerFeedback.newWeight}</strong>
                   </span>
                 </div>
-                <strong>Nghe lại và nhập tiếp đến khi chính xác nhé!</strong>
-                <div className="char-diff" aria-label="Đối chiếu từng ký tự">
+                <strong>{t.vocab.wrongSpellRetry}</strong>
+                <div className="char-diff">
                   {spellResult.chars.map((item, idx) => {
                     const displayChar =
                       item.typed === ' '
@@ -908,7 +914,7 @@ function VocabPractice({
                     {ratingMeta.label}
                   </span>
                   <span className="weight-transition">
-                    Trọng số: <strong>{answerFeedback.oldWeight}</strong> →{' '}
+                    {t.vocab.weight}: <strong>{answerFeedback.oldWeight}</strong> →{' '}
                     <strong>{answerFeedback.newWeight}</strong>
                   </span>
                 </div>
@@ -928,24 +934,27 @@ function VocabPractice({
   )
 }
 
-export default function VocabularySection() {
+export default function VocabularySection({ lang, t, user, onOpenAuth }) {
   const [decks, setDecks] = useState([])
   const [decksLoading, setDecksLoading] = useState(true)
   const [decksError, setDecksError] = useState('')
 
   const [session, setSession] = useState(null)
+  const [exerciseTarget, setExerciseTarget] = useState(null)
   const [previewDeckId, setPreviewDeckId] = useState(null)
   const [wordsByDeck, setWordsByDeck] = useState({})
   const [wordsLoading, setWordsLoading] = useState(false)
   const [wordsError, setWordsError] = useState('')
   const wordsCacheRef = useRef({})
   const previewTriggerRef = useRef(null)
+  const activeProfileKey = user?.username || 'hieng'
 
   const loadDecks = useCallback(async () => {
     setDecksLoading(true)
     setDecksError('')
     try {
-      const response = await fetch('/api/decks')
+      const url = user ? '/api/decks' : '/api/decks?profile=hieng'
+      const response = await authFetch(url)
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`)
       }
@@ -955,42 +964,61 @@ export default function VocabularySection() {
         return {
           ...deck,
           ...meta,
+          deckIndex: idx,
           accent: ACCENTS[idx % ACCENTS.length],
           badge: `Topic ${idx + 1}`,
         }
       })
       setDecks(decorated)
     } catch {
-      setDecksError('Không thể tải danh sách bộ từ từ máy chủ. Hãy kiểm tra backend đang chạy.')
+      setDecksError(t.vocab.loadDecksError)
     } finally {
       setDecksLoading(false)
     }
-  }, [])
+  }, [t.vocab.loadDecksError, user])
 
   useEffect(() => {
+    wordsCacheRef.current = {}
+    setWordsByDeck({})
+    setSession(null)
     loadDecks()
-  }, [loadDecks])
+  }, [activeProfileKey, loadDecks])
 
-  const loadDeckWords = useCallback(async (deckId) => {
-    if (wordsCacheRef.current[deckId]) {
-      return
-    }
-    setWordsLoading(true)
-    setWordsError('')
-    try {
-      const response = await fetch(`/api/decks/${deckId}/words`)
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`)
+  // Close exercise page on browser Back button
+  useEffect(() => {
+    function handleHashChange() {
+      if (!window.location.hash.startsWith('#exercise/lesson-')) {
+        setExerciseTarget(null)
       }
-      const data = await response.json()
-      wordsCacheRef.current[deckId] = data
-      setWordsByDeck((prev) => ({ ...prev, [deckId]: data }))
-    } catch {
-      setWordsError('Không thể tải từ vựng của bộ này. Vui lòng thử lại.')
-    } finally {
-      setWordsLoading(false)
     }
+    window.addEventListener('hashchange', handleHashChange)
+    return () => window.removeEventListener('hashchange', handleHashChange)
   }, [])
+
+  const loadDeckWords = useCallback(
+    async (deckId) => {
+      if (wordsCacheRef.current[deckId]) {
+        return
+      }
+      setWordsLoading(true)
+      setWordsError('')
+      try {
+        const url = user ? `/api/decks/${deckId}/words` : `/api/decks/${deckId}/words?profile=hieng`
+        const response = await authFetch(url)
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`)
+        }
+        const data = await response.json()
+        wordsCacheRef.current[deckId] = data
+        setWordsByDeck((prev) => ({ ...prev, [deckId]: data }))
+      } catch {
+        setWordsError(t.vocab.loadWordsError)
+      } finally {
+        setWordsLoading(false)
+      }
+    },
+    [t.vocab.loadWordsError, user]
+  )
 
   const handleProgressSaved = useCallback((deckId, mode, wordId, newWeight, deckProgress) => {
     const modeMeta = MODES.find((item) => item.id === mode)
@@ -1031,8 +1059,26 @@ export default function VocabularySection() {
   function handleStartSession(deckId, mode, studyType = 'practice') {
     setWordsError('')
     setPreviewDeckId(null)
+    setExerciseTarget(null)
     setSession({ deckId, mode, studyType })
     loadDeckWords(deckId)
+  }
+
+  function handleOpenExercise(deck, subIndex, subtopicTitle) {
+    const lessonId = deck.deckIndex * 5 + subIndex + 1
+    setWordsError('')
+    setPreviewDeckId(null)
+    setSession(null)
+    setExerciseTarget({ deckId: deck.id, lessonId, subIndex, subtopicTitle })
+    window.location.hash = `exercise/lesson-${lessonId}`
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  function handleCloseExercise() {
+    setExerciseTarget(null)
+    if (window.location.hash.startsWith('#exercise/')) {
+      window.location.hash = 'vocabulary'
+    }
   }
 
   function handleOpenPreview(deckId, triggerEl) {
@@ -1060,10 +1106,29 @@ export default function VocabularySection() {
     return decks.find((item) => item.id === session.deckId) ?? null
   }, [decks, session])
 
+  const exerciseDeck = useMemo(() => {
+    if (!exerciseTarget) return null
+    return decks.find((item) => item.id === exerciseTarget.deckId) ?? null
+  }, [decks, exerciseTarget])
+
   const previewDeck = useMemo(() => {
     if (!previewDeckId) return null
     return decks.find((item) => item.id === previewDeckId) ?? null
   }, [decks, previewDeckId])
+
+  if (exerciseTarget && exerciseDeck) {
+    return (
+      <TopicExercisePage
+        deck={exerciseDeck}
+        lessonId={exerciseTarget.lessonId}
+        subtopicTitle={exerciseTarget.subtopicTitle}
+        lang={lang}
+        t={t}
+        user={user}
+        onBack={handleCloseExercise}
+      />
+    )
+  }
 
   if (session && activeDeck) {
     const activeWords = wordsByDeck[activeDeck.id]
@@ -1074,6 +1139,7 @@ export default function VocabularySection() {
           words={activeWords}
           mode={session.mode}
           studyType={session.studyType}
+          t={t}
           onChangeMode={(nextMode) =>
             setSession({ deckId: activeDeck.id, mode: nextMode, studyType: session.studyType })
           }
@@ -1087,11 +1153,11 @@ export default function VocabularySection() {
     }
 
     return (
-      <section className="vocab-section" aria-label={`Đang tải ${activeDeck.displayTitle}`}>
+      <section className="vocab-section">
         <div className="practice-topbar">
           <button type="button" className="clay-btn clay-btn-muted" onClick={() => setSession(null)}>
             <ArrowLeft size={24} weight="bold" aria-hidden="true" />
-            <span>Quay lại bộ từ</span>
+            <span>{t.vocab.backToDecks}</span>
           </button>
         </div>
 
@@ -1106,11 +1172,15 @@ export default function VocabularySection() {
                 onClick={() => loadDeckWords(activeDeck.id)}
               >
                 <ArrowCounterClockwise size={24} weight="bold" aria-hidden="true" />
-                <span>Thử lại</span>
+                <span>{t.vocab.retry}</span>
               </button>
             </>
           ) : (
-            <p>{wordsLoading ? `Đang tải từ vựng bộ "${activeDeck.displayTitle}"...` : 'Bộ từ này hiện chưa có từ vựng nào.'}</p>
+            <p>
+              {wordsLoading
+                ? t.vocab.loadingWords(activeDeck.displayTitle)
+                : t.vocab.emptyDeck}
+            </p>
           )}
         </div>
       </section>
@@ -1124,18 +1194,32 @@ export default function VocabularySection() {
           <span className="vocab-hero-icon" aria-hidden="true">
             <BookOpenText size={32} weight="duotone" />
           </span>
-          <h1 id="vocab-heading">Khu vực từ vựng</h1>
+          <h1 id="vocab-heading">{t.vocab.heading}</h1>
         </div>
         <p className="vocab-hero-subtitle">
           {decks.length > 0
-            ? `${decks.length} bộ từ vựng · ${totalWords} từ thiết yếu TOEIC — chọn bộ từ và bắt đầu luyện ngay với 3 chế độ.`
-            : 'Chọn một bộ từ vựng bên dưới và luyện ngay với 3 chế độ: Anh → Việt, Việt → Anh, và Nghe viết chính tả.'}
+            ? t.vocab.subtitleWithCount(decks.length, totalWords)
+            : t.vocab.subtitleDefault}
         </p>
       </div>
 
+      {!user && onOpenAuth && (
+        <div className="guest-auth-banner" role="region" aria-label={t.auth.openLogin}>
+          <p>{t.auth.guestBannerText}</p>
+          <button
+            type="button"
+            className="clay-btn clay-btn-primary guest-auth-btn"
+            onClick={() => onOpenAuth('login')}
+          >
+            <SignIn size={20} weight="bold" aria-hidden="true" />
+            <span>{t.auth.openLogin}</span>
+          </button>
+        </div>
+      )}
+
       {decksLoading ? (
         <div className="vocab-state-card" role="status" aria-live="polite">
-          <p>Đang tải danh sách bộ từ từ cơ sở dữ liệu...</p>
+          <p>{t.vocab.loadingDecks}</p>
         </div>
       ) : decksError ? (
         <div className="vocab-state-card is-error" role="alert">
@@ -1143,7 +1227,7 @@ export default function VocabularySection() {
           <h2>{decksError}</h2>
           <button type="button" className="clay-btn clay-btn-primary" onClick={loadDecks}>
             <ArrowCounterClockwise size={24} weight="bold" aria-hidden="true" />
-            <span>Thử lại</span>
+            <span>{t.vocab.retry}</span>
           </button>
         </div>
       ) : (
@@ -1154,7 +1238,9 @@ export default function VocabularySection() {
               <div className="vocab-set-body">
                 <div className="vocab-set-meta">
                   <span className={`vocab-badge accent-${deck.accent}`}>{deck.badge}</span>
-                  <span className="vocab-count">{deck.wordCount} từ</span>
+                  <span className="vocab-count">
+                    {deck.wordCount} {t.vocab.wordsUnit}
+                  </span>
                 </div>
 
                 <h2 className="vocab-set-title">{deck.displayTitle}</h2>
@@ -1177,16 +1263,17 @@ export default function VocabularySection() {
                   onClick={(event) => handleOpenPreview(deck.id, event.currentTarget)}
                 >
                   <ListBullets size={24} weight="bold" aria-hidden="true" />
-                  <span>Xem trước tất cả {deck.wordCount} từ</span>
+                  <span>{t.vocab.previewAll(deck.wordCount)}</span>
                 </button>
 
                 <div className="vocab-mode-actions">
-                  {MODES.map(({ id, label, Icon }) => {
+                  {MODES.map(({ id, Icon }) => {
                     const stats = deck.progress?.[id] ?? {
                       ...EMPTY_PROGRESS,
                       learning: deck.wordCount || 0,
                     }
                     const isComplete = stats.percent >= 100
+                    const label = t.vocab.modes[id]
                     return (
                       <div key={id} className={`mode-card mode-${id}`}>
                         <div className="mode-card-head">
@@ -1205,7 +1292,7 @@ export default function VocabularySection() {
                           aria-valuenow={stats.percent}
                           aria-valuemin={0}
                           aria-valuemax={100}
-                          aria-label={`Tiến độ thuộc ${label}: ${stats.percent}%`}
+                          aria-label={`${label}: ${stats.percent}%`}
                         >
                           <div
                             className={`mode-progress-fill${isComplete ? ' is-complete' : ''}`}
@@ -1215,15 +1302,15 @@ export default function VocabularySection() {
 
                         <div className="mode-stats-row">
                           <div className="mode-stat-cell stat-mastered">
-                            <span>Thuộc</span>
+                            <span>{t.vocab.mastered}</span>
                             <strong>{stats.mastered}</strong>
                           </div>
                           <div className="mode-stat-cell stat-remembering">
-                            <span>Đang nhớ</span>
+                            <span>{t.vocab.remembering}</span>
                             <strong>{stats.remembering}</strong>
                           </div>
                           <div className="mode-stat-cell stat-learning">
-                            <span>Đang học</span>
+                            <span>{t.vocab.learning}</span>
                             <strong>{stats.learning}</strong>
                           </div>
                         </div>
@@ -1235,7 +1322,7 @@ export default function VocabularySection() {
                             onClick={() => handleStartSession(deck.id, id, 'learn')}
                           >
                             <Play size={20} weight="fill" aria-hidden="true" />
-                            <span>Học</span>
+                            <span>{t.vocab.learn}</span>
                           </button>
                           <button
                             type="button"
@@ -1243,13 +1330,38 @@ export default function VocabularySection() {
                             onClick={() => handleStartSession(deck.id, id, 'practice')}
                           >
                             <ArrowCounterClockwise size={20} weight="bold" aria-hidden="true" />
-                            <span>Luyện tập</span>
+                            <span>{t.vocab.practice}</span>
                           </button>
                         </div>
                       </div>
                     )
                   })}
                 </div>
+
+                {deck.subtopics?.length > 0 && (
+                  <div className="vocab-exercise-group">
+                    <span className="exercise-group-label">{t.vocab.exerciseGroupLabel}</span>
+                    <div className="exercise-btn-grid">
+                      {deck.subtopics.map((topic, subIdx) => {
+                        const lessonId = deck.deckIndex * 5 + subIdx + 1
+                        return (
+                          <button
+                            key={topic}
+                            type="button"
+                            className="exercise-topic-btn"
+                            onClick={() => handleOpenExercise(deck, subIdx, topic)}
+                          >
+                            <ClipboardText size={20} weight="duotone" className="ex-topic-icon" aria-hidden="true" />
+                            <span className="ex-topic-label">
+                              {lessonId}. {topic}
+                            </span>
+                            <ArrowRight size={18} weight="bold" className="ex-topic-arrow" aria-hidden="true" />
+                          </button>
+                        )
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
             </article>
           ))}
@@ -1262,6 +1374,7 @@ export default function VocabularySection() {
           words={wordsByDeck[previewDeck.id]}
           loading={wordsLoading}
           error={wordsError}
+          t={t}
           onRetry={() => loadDeckWords(previewDeck.id)}
           onClose={handleClosePreview}
         />

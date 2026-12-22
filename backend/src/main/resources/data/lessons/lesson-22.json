@@ -1,0 +1,635 @@
+{
+  "lessonId": 22,
+  "title": "Accounting",
+  "audioUrl": "/api/exercises/lessons/22/audio",
+  "photoUrl": "/images/lessons/lesson-22.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "accounting",
+      "accumulated",
+      "assets",
+      "audited",
+      "budget",
+      "building up",
+      "clients",
+      "debt",
+      "outstanding",
+      "profitable",
+      "reconcile",
+      "tumover"
+    ],
+    "passage": "Accounting information is pulled together or {{1}} to help someone make decisions. A manager must come up with a {{2}} to heip control expenses. A retail store owner realizes that her {{3}} have {{4}} bills. A restaurant owner wants to know if it is {{5}} to serve lunch. A nonprofit organization is being {{6}} by the govemment. All of these people and organizations could use the services of an accountant. Accountants and {{7}} systems help a company stay on track. They raise flags when expenses are {{8}} and keep an eye on the {{9}} of inventory. They {{10}} their clients' accounts to ensure that their clients' records are correct. Good accounting systems allow managers to come up with ways to improve their business. The accountant prepares information for both intemal and extemal use. Financial statements provide a quick look into the life of a business. They show how much {{11}} the company is carrying and how much its {{12}} are worth. The outside world uses this information to judge the health of the company.",
+    "answers": {
+      "1": "accumulated",
+      "2": "budget",
+      "3": "clients",
+      "4": "outstanding",
+      "5": "profitable",
+      "6": "audited",
+      "7": "accounting",
+      "8": "building up",
+      "9": "tumover",
+      "10": "reconcile",
+      "11": "debt",
+      "12": "assets"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/22/audio",
+      "photoUrl": "/images/lessons/lesson-22.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What time does the woman expect to return to the office?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By 1:00"
+            },
+            {
+              "letter": "B",
+              "text": "By 2:00"
+            },
+            {
+              "letter": "C",
+              "text": "By 4:00"
+            },
+            {
+              "letter": "D",
+              "text": "By 5:00"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the client's problem?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "He doesn't understand his accountant"
+            },
+            {
+              "letter": "B",
+              "text": "He won't be in his office today"
+            },
+            {
+              "letter": "C",
+              "text": "He has a lot of debt"
+            },
+            {
+              "letter": "D",
+              "text": "He doesn't have a savings account"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman plan to do with the client today?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Show him a new budget"
+            },
+            {
+              "letter": "B",
+              "text": "Give him a present"
+            },
+            {
+              "letter": "C",
+              "text": "Ask him for more work"
+            },
+            {
+              "letter": "D",
+              "text": "Make a business deal with him. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the topic of this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "How to start an accounting firm"
+            },
+            {
+              "letter": "B",
+              "text": "How to avoid client turnover"
+            },
+            {
+              "letter": "C",
+              "text": "How to have a profitable accounting firm"
+            },
+            {
+              "letter": "D",
+              "text": "How to get clients"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How can an accounting firm make more money?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By charging higher fees"
+            },
+            {
+              "letter": "B",
+              "text": "By getting recommendations from their ctients"
+            },
+            {
+              "letter": "C",
+              "text": "By hiring new accountants"
+            },
+            {
+              "letter": "D",
+              "text": "By making a new list of clients"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "According to the speaker, what is a firm's most valuable asset?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The staff"
+            },
+            {
+              "letter": "B",
+              "text": "Money"
+            },
+            {
+              "letter": "C",
+              "text": "Office space"
+            },
+            {
+              "letter": "D",
+              "text": "Equipment"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked number 1.\n(A) The auditor is looking over the books.\n(B) Snow is accumulating on the ground.\n(C) The employee turnover is high.\n(D) She is meeting her clients in her office.\nPart 2: Question—Response\nNumber 2.\nDo you have any outstanding debts?\n(A) Yes, I understand all about debts.\n(B) Yes, I stifl owe money on my car.\n(C) Yes, he's a very upstanding citizen.\nNumber 3.\nWhat assets do you have?\n(A) I own my house and I have some money in\nthe bank.\n(B) I fett quite upset by the news.\n(C) I don't have an assistant.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\nIWI I have a one o'clock appointment with a client\ntoday. I should be back at the office before five.\n[MJ Is this the client you are trying to save from all his\ndebt?\n[W] That's the one! How he accumulated so much debt,\nI'll never understand. I've worked out a budget for him\nfor the coming year and plan to present it to him this\nafternoon.\n[MI Good luck! I know you've put a good deal of work\ninto that, and I hope your client finds it acceptable.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThe most important factor in making your accounting\nfirm profitable is to build up a solid list of clients. You\nwant your clients to continue bringing their accounting\nbusiness to you year after year and to avoid the\nproblem of client turnover. Also, keep in mind that\ncharging higher fees does not mean that you will make\nmore money. If your clients feel that your fees are fair,\nthey will recommend your services to their friends and\ncolleagues. Finally, never forget what your most\nvaluable asset is. It's easy to spend money on office\nequipment and rental fees for your space, but these are\nnot the things that attract clients. It is important to make\nsure you have a team of excellent accountants on your\nstaff. A qualified staff is the most valuable asset any\naccounting firm can have."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The firm's _____ studied finance and business administration",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "account"
+            },
+            {
+              "letter": "B",
+              "text": "accounting"
+            },
+            {
+              "letter": "C",
+              "text": "accounted"
+            },
+            {
+              "letter": "D",
+              "text": "accountant"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The account manager has _____ a tremendous amount of wealth in a very short time",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "accumulated"
+            },
+            {
+              "letter": "B",
+              "text": "accumulation"
+            },
+            {
+              "letter": "C",
+              "text": "accumulating"
+            },
+            {
+              "letter": "D",
+              "text": "accumulates"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We went over our records carefully in order to prepare for the meeting with the",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "audit"
+            },
+            {
+              "letter": "B",
+              "text": "auditor"
+            },
+            {
+              "letter": "C",
+              "text": "auditing"
+            },
+            {
+              "letter": "D",
+              "text": "audited"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "At the end of next week, all the division heads will meet to present one consolidated",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "budgeting"
+            },
+            {
+              "letter": "B",
+              "text": "budget"
+            },
+            {
+              "letter": "C",
+              "text": "budgeted"
+            },
+            {
+              "letter": "D",
+              "text": "budgets"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I _____ some savings in my bank account before I made any investments in business",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "building up"
+            },
+            {
+              "letter": "B",
+              "text": "buildup"
+            },
+            {
+              "letter": "C",
+              "text": "built up"
+            },
+            {
+              "letter": "D",
+              "text": "build"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "All the employees will benefit if the company's continue to increase",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "profited"
+            },
+            {
+              "letter": "B",
+              "text": "profitable"
+            },
+            {
+              "letter": "C",
+              "text": "profits"
+            },
+            {
+              "letter": "D",
+              "text": "profitably"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Wilson and Jones, Ltd.\nAccountants\nWe specialize in small businesses.\nAre you having trouble reconciling your accounts?\nDo you need to improve your tax situation?\nDo you want to get out of debt and make your business ______(16)______—?\nWilson & Jones, Ltd., is a full-service accounting firm that can help small business owners like you with all aspects of\nyour accounts. Our budget planning service will help you pay off _I_Z_ debts so that you can start accumulating\nsavings. Our tax sentice provides tax planning assistance, tax return preparation, and preparation for audits. Our\nbookkeeping service guarantees that your accounts are always up to date. Call us today for an appointment. You'll\nbe out of the red and free of 18 tomorrow.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "profiting"
+              },
+              {
+                "letter": "B",
+                "text": "profitable"
+              },
+              {
+                "letter": "C",
+                "text": "profitably"
+              },
+              {
+                "letter": "D",
+                "text": "profiteer"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "client"
+              },
+              {
+                "letter": "B",
+                "text": "budget"
+              },
+              {
+                "letter": "C",
+                "text": "turnover"
+              },
+              {
+                "letter": "D",
+                "text": "outstanding"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "debate"
+              },
+              {
+                "letter": "B",
+                "text": "doubt"
+              },
+              {
+                "letter": "C",
+                "text": "debit"
+              },
+              {
+                "letter": "D",
+                "text": "debt"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "140 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following letter.\nJanuary 17, 20—\nBuzi Accountants\n128 Waterford Drive\nNew Hanover, VA\nDear Ms. Buzzi,\nI have just found out that my tax records will be audited by the government. I would like to hire someone from your\nfirm to help me prepare for this. I run a small editing business which I started five years ago. I initially took out a loan\nfrom the bank to get my business started, My business has always been profitable, and I was able to repay the loan quickly. As of now, my business has no outstanding debts. My staff is quite small. I started out wiff one assistant, who is still\nwith me. As I built up my client list, I hired a second assistant, who is also still working for me. Thus, I have not had a\nproblem with staff turnover. In short, you can see ffat my business and financial situation are quite stable.\nI have always prepared my taxes carefllly, and I keep thorough records. I imagine that this audit will be fairly routine.\nHowever, I want to be sure that I am correctly prepared for it, and I feel that hiring an accountant is the best route to\ntake. Please call me so that we can discuss the matter. I can be reached at my once Mondays, Wednesdays, and Fridays.\nOne of my assistants is also usually in the ome on Tuesdays and Thursdays and the occasional Saturday and will take\nmessages for me.\nI look forward to speaking with you.\nSincerely,\nJonathan Stein"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why does Mr. Stein want to hire an accountant?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "To prepare his taxes"
+              },
+              {
+                "letter": "B",
+                "text": "To help with an audit"
+              },
+              {
+                "letter": "C",
+                "text": "To get him out of debt"
+              },
+              {
+                "letter": "D",
+                "text": "To help him stabilize his finances"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How many people work for Mr. Stein?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "One"
+              },
+              {
+                "letter": "B",
+                "text": "Two"
+              },
+              {
+                "letter": "C",
+                "text": "Three"
+              },
+              {
+                "letter": "D",
+                "text": "Four"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When is Mr. Stein in his office?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Monday through Friday"
+              },
+              {
+                "letter": "B",
+                "text": "Tuesday and Thursday"
+              },
+              {
+                "letter": "C",
+                "text": "Monday, Wednesday, and Friday"
+              },
+              {
+                "letter": "D",
+                "text": "On occasional Saturdays"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word profitable in the first paragraph, line 3 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "large"
+              },
+              {
+                "letter": "B",
+                "text": "in debt"
+              },
+              {
+                "letter": "C",
+                "text": "interesting"
+              },
+              {
+                "letter": "D",
+                "text": "earning money"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The words built up in the first paragraph, line 5 are closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "constructed"
+              },
+              {
+                "letter": "B",
+                "text": "increased"
+              },
+              {
+                "letter": "C",
+                "text": "employed"
+              },
+              {
+                "letter": "D",
+                "text": "served"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

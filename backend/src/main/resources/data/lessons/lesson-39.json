@@ -1,0 +1,635 @@
+{
+  "lessonId": 39,
+  "title": "Hotels",
+  "audioUrl": "/api/exercises/lessons/39/audio",
+  "photoUrl": "/images/lessons/lesson-39.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "advance",
+      "chains",
+      "check in",
+      "confirm",
+      "expect",
+      "housekeeper",
+      "notify",
+      "preclude",
+      "quoted",
+      "rates",
+      "reservations",
+      "service"
+    ],
+    "passage": "People stay in hotels for business and personal travel. But with room rates being so high, many travelers are staying home. Since high costs can {{1}} travel, smart travelers know they can save money and get the best {{2}} for a room by making {{3}} welt in {{4}} of the beginning of their trip. When you make a reservation, the hotel staff will ask you to {{5}} them as soon as there is any change in your travel plans. To avoid any surprises, it's a good idea to call and {{6}} the availability of your room and the rate you were {{7}} In selecting a hotel, first think about the kinds of {{8}} you will need or like to have. You naturally {{9}} a clean, well-lit room. You naturally expect that a {{10}} will clean your room daily even in the smallest hotels. Large hotel {{11}} offer the most services, such as a pool, health club, or money exchange. The front desk clerks will tell you about such services when you {{12}} at the hotel.",
+    "answers": {
+      "1": "preclude",
+      "2": "rates",
+      "3": "reservations",
+      "4": "advance",
+      "5": "notify",
+      "6": "confirm",
+      "7": "quoted",
+      "8": "service",
+      "9": "expect",
+      "10": "housekeeper",
+      "11": "chains",
+      "12": "check in"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/39/audio",
+      "photoUrl": "/images/lessons/lesson-39.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When must a customer notify the hotel?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "When he wants to leave a deposit"
+            },
+            {
+              "letter": "B",
+              "text": "When he will check in early"
+            },
+            {
+              "letter": "C",
+              "text": "When he expects to return to the hotel"
+            },
+            {
+              "letter": "D",
+              "text": "When he wants to cancel a reservation"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How much in advance should the customer notify the hotel?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two to four hours"
+            },
+            {
+              "letter": "B",
+              "text": "Four hours"
+            },
+            {
+              "letter": "C",
+              "text": "Twenty-four hours"
+            },
+            {
+              "letter": "D",
+              "text": "Forty-four hours"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man tell the woman to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Telephone the customer"
+            },
+            {
+              "letter": "B",
+              "text": "Send the customer a bill"
+            },
+            {
+              "letter": "C",
+              "text": "Charge the customer extra"
+            },
+            {
+              "letter": "D",
+              "text": "Get the customer's credit card number. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the speaker addressing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "New hotel employees"
+            },
+            {
+              "letter": "B",
+              "text": "Regular hotel customers"
+            },
+            {
+              "letter": "C",
+              "text": "Experienced hotel managers"
+            },
+            {
+              "letter": "D",
+              "text": "Hotel chain owners"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the goal of the hotel chain?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To get more customers"
+            },
+            {
+              "letter": "B",
+              "text": "To provide the best service"
+            },
+            {
+              "letter": "C",
+              "text": "To charge higher rates"
+            },
+            {
+              "letter": "D",
+              "text": "To hire more employees"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where will the speaker take the listeners?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To the front door"
+            },
+            {
+              "letter": "B",
+              "text": "To the service entrance"
+            },
+            {
+              "letter": "C",
+              "text": "To the tour office"
+            },
+            {
+              "letter": "D",
+              "text": "To the dining room"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The guests are checking into the hotel.\n(B) The housekeeper is cleaning the room.\n(C) This room has been serviced and is ready for\noccupancy.\n(D) The reservations agent is quoting a high rate-\nPart 2: Question—Response\nNumber 2.\nWhat rate do you charge for a double room?\n(A) Yes, you could change to a double room.\n(B) It costs eighty-five dollars a night.\n(C) This hotel has great rooms.\nNumber 3.\nWhat time should we check in?\n(A) Before nine o'clock.\n(B) We only take credit cards.\nAt the registration desk.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI What is our hotel chain's policy on canceling\nreservations?\n[M) if we are notified of a cancellation at least twentyfour hours in advance of check-in time, we refund the\ndeposit.\n[WI That's good news because I just talked to a\ncustomer who wants to cancel and expects to have his\ndeposit returned.\n(MI That should be no problem. Just call the customer\nback and tell him we will remove the charge from his\ncredit card.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWelcome to the Palm Garden Hotel chain. As a hotel\nemployee, many opportunities await you. You may be\nstarting out as housekeepers, but any one of you could\nadvance to manager as you gain experience. Our goal\nat the Palm Garden Hotels is to provide the highest\nlevel of service possible. Our customers pay high rates\nto stay at our hotels, and they expect an advanced level\nof service in retum. This goal, quite naturally, precludes\nanything but a professional attitude on the part of our\nemployees. We expect the highest level of service from\nall of you. Now, we are ready to start our tour of the\nhotel. We'll begin right next door in the dining room,\nthen move on to the kitchen. This way, please."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We paid a lot of money for this room and we expect an _____ level of service",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "advance"
+            },
+            {
+              "letter": "B",
+              "text": "advances"
+            },
+            {
+              "letter": "C",
+              "text": "advanced"
+            },
+            {
+              "letter": "D",
+              "text": "advancing"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Gladys _____ her reservation by calling in advance",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "confirmation"
+            },
+            {
+              "letter": "B",
+              "text": "confirmed"
+            },
+            {
+              "letter": "C",
+              "text": "confirming"
+            },
+            {
+              "letter": "D",
+              "text": "confirmative"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The Chamber of Commerce had high for the amount of business the new hotel would bring to the town",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "expectancy"
+            },
+            {
+              "letter": "B",
+              "text": "expected"
+            },
+            {
+              "letter": "C",
+              "text": "expect"
+            },
+            {
+              "letter": "D",
+              "text": "expectations"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The hotel received the _____ of our early arrival and had everything ready for us",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "notified"
+            },
+            {
+              "letter": "B",
+              "text": "notifies"
+            },
+            {
+              "letter": "C",
+              "text": "notification"
+            },
+            {
+              "letter": "D",
+              "text": "notify"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I expect the rate that I was _____ over the phone and I will not accept any changes",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "quoted"
+            },
+            {
+              "letter": "B",
+              "text": "quotation"
+            },
+            {
+              "letter": "C",
+              "text": "quotable"
+            },
+            {
+              "letter": "D",
+              "text": "quotes"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Since we had made our _____ so far in advance, we saved considerably on the room rate",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "reserve"
+            },
+            {
+              "letter": "B",
+              "text": "reservation"
+            },
+            {
+              "letter": "C",
+              "text": "reserved"
+            },
+            {
+              "letter": "D",
+              "text": "reservable"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Welcome to the Springflower Radford Hotel. We are part of the Radford Hotel Group, one of the top hotel chains in\nthe world.\nYour comfort is important to us. When you check ______(16)______, please let us know if you will need any special services\nduring your stay.\nA —-11— will clean your room daily and supply you with fresh linens. Please notify her if you need any extra supplies\nfor your room.\nThe exercise room and pool are available for the use of all guests. Exercise classes are offered daily. Registration is\nrequired in —IL. Please see the front desk clerk for more information.\nYou can book city tours through us. See the front desk clerk for a price quote. If you have already made a reservation\nfor a city tour, we can confirm it for you.\nThank you for choosing a Radford Hotel. Have a pleasant stay.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "in"
+              },
+              {
+                "letter": "B",
+                "text": "out"
+              },
+              {
+                "letter": "C",
+                "text": "up"
+              },
+              {
+                "letter": "D",
+                "text": "for"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "manager"
+              },
+              {
+                "letter": "B",
+                "text": "server"
+              },
+              {
+                "letter": "C",
+                "text": "housekeeper"
+              },
+              {
+                "letter": "D",
+                "text": "janitor"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "advancement"
+              },
+              {
+                "letter": "B",
+                "text": "advanced"
+              },
+              {
+                "letter": "C",
+                "text": "advancer"
+              },
+              {
+                "letter": "D",
+                "text": "advance"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "248 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two letters.\nJune 10, 20— June. 17, 2()—\nGisela Frie(l Andrew Wyatt\nSpringflower Radford Hotel 23 North Cuttersville Road\n2857 King Street Creek Lake, MI\nHartsdale, VVI\nDear Mr. Wyatt,\nDear Ms. Fried,\nThank you very much for your letter of June IO\nI ani writing to let you know of the excellent service I notifying Nie of the fine service you received during\nreceived fronl your staff during my recent stay at the your stay at the Springilower Radford Hotel. I arn\nSpringflower Radford Hotel. Although I had made an pleased to know that you had such a good experience\nadvance resewation for my stay, I had forgotten to confinn as our guest. We at the Radford Hotel chain pride\nit. Thus, when I checked in at the hotel, there were no ourselves on thc high quality of our service. As the\nrooms available of the type I had wanted. Your kind ancl hotel manager, I sometimes hear complaints about my\nprofessional staff immediatelv found another, more luxuristaff, but it is just as important for me to bear about\nous, room for rne, Although it wtus more expensive than the the fine work that they do.\nroom I bad reserved, they charged me the rate I had originally been quoted. I am enclosing a coupon for the hotel restaurant so\nthat the next time you stay with us, you can enjoy a\nThe excellent service continued throughout my stay and, meal free of charge at the Springfiower Restaurant.\nindeed. exceeded my expectations. For example, the housekeeper cheerfully arrived to clean my room at one Sincerely,\nevening after I had had problems with the bathtub overflowing. The staff at the front desk were always ready to Gisela Fried\nanswer lily questions and were vey helpful in assisting me\nto find my way around the city. All in all, my stay at the hotel\nwas a very pleasant experience. I will certainly recommend\nthis hotel to any of my friends who plan a visit to Hartsdale\nin the future.\nSincerely,\nAndrew Wyatt"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did Mr. Wyatt write the letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "To complain about the hotel"
+              },
+              {
+                "letter": "B",
+                "text": "To ask for a rate quote"
+              },
+              {
+                "letter": "C",
+                "text": "To reserve a room"
+              },
+              {
+                "letter": "D",
+                "text": "To praise the hotel staff"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is Ms. Fried?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A hotel guest"
+              },
+              {
+                "letter": "B",
+                "text": "The hotel manager"
+              },
+              {
+                "letter": "C",
+                "text": "A housekeeper"
+              },
+              {
+                "letter": "D",
+                "text": "The front desk clerk"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does Ms. Fried offer Mr. Wyatt?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A free meal"
+              },
+              {
+                "letter": "B",
+                "text": "A less expensive room"
+              },
+              {
+                "letter": "C",
+                "text": "A recommendation"
+              },
+              {
+                "letter": "D",
+                "text": "A job"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word rate in the first letter, first paragraph, line 9 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "time"
+              },
+              {
+                "letter": "B",
+                "text": "place"
+              },
+              {
+                "letter": "C",
+                "text": "price"
+              },
+              {
+                "letter": "D",
+                "text": "speed"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word notifying in the second letter, first paragraph, line 2 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "advertising"
+              },
+              {
+                "letter": "B",
+                "text": "complaining"
+              },
+              {
+                "letter": "C",
+                "text": "informing"
+              },
+              {
+                "letter": "D",
+                "text": "scolding"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

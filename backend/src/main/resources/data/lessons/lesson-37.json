@@ -1,0 +1,636 @@
+{
+  "lessonId": 37,
+  "title": "Airlines",
+  "audioUrl": "/api/exercises/lessons/37/audio",
+  "photoUrl": "/images/lessons/lesson-37.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "deal with",
+      "destination",
+      "distinguishable",
+      "economical",
+      "equivalent",
+      "excursion",
+      "expensive",
+      "extending",
+      "prospective",
+      "situation",
+      "substantial",
+      "system"
+    ],
+    "passage": "If you travel, you most likely will have to {{1}} flying. Flying is the quickest, most convenient means of travel between countries, and often between different parts of one country. Flying is {{2}} but when all costs are taken into account for traveling any {{3}} distance, air travel is usually less expensive than driving by car. It is also the most {{4}} way to go in terms of time. You'll miss the scenery en route, but you'll have more time at your vacation {{5}} with air travel. Airlines sell seats at a variety of prices under a {{6}} of requirements and restrictions. Full-fare tickets are the most expensive, but give you the most flexibility in terms of making changes. A {{7}} traveler can buy a ticket up to takeoff time as long as a seat is available. Fares change rapidlyr and even travel experts find it difficult to keep up. The changing {{8}} is due to many factors, including increased competition. As a general rule, the less you pay for the ticket, the more restrictions you can expect. If you are trying to save money, look for {{9}} fares. These are the airline's {{10}} of a special sale. Most excursion fares are for round-trip travel and have strict regulations and a minimum and maximum length of stay, so dont count on {{11}} your vacation or staying less time than required. However, once you are on the plane, you are not {{12}} from passengers who paid higher fares.",
+    "answers": {
+      "1": "deal with",
+      "2": "expensive",
+      "3": "substantial",
+      "4": "economical",
+      "5": "destination",
+      "6": "system",
+      "7": "prospective",
+      "8": "situation",
+      "9": "excursion",
+      "10": "equivalent",
+      "11": "extending",
+      "12": "distinguishable"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/37/audio",
+      "photoUrl": "/images/lessons/lesson-37.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What are the speakers discussing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The length of the trip"
+            },
+            {
+              "letter": "B",
+              "text": "The schedule of the airline"
+            },
+            {
+              "letter": "C",
+              "text": "The cost of the ticket"
+            },
+            {
+              "letter": "D",
+              "text": "The quality of the airline"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How can the woman get a lower airfare?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By staying for just two days"
+            },
+            {
+              "letter": "B",
+              "text": "By flying to a different city"
+            },
+            {
+              "letter": "C",
+              "text": "By charging it as a work expense"
+            },
+            {
+              "letter": "D",
+              "text": "By changing the day of her arrival"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When does the woman want to arrive?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Sunday"
+            },
+            {
+              "letter": "B",
+              "text": "Monday"
+            },
+            {
+              "letter": "C",
+              "text": "Tuesday"
+            },
+            {
+              "letter": "D",
+              "text": "Wednesday. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How can a client find out about tickets to another country?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Call back later"
+            },
+            {
+              "letter": "B",
+              "text": "Press two"
+            },
+            {
+              "letter": "C",
+              "text": "Use the computer"
+            },
+            {
+              "letter": "D",
+              "text": "Press one"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What can a client do by pressing three?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Make hotel reservations"
+            },
+            {
+              "letter": "B",
+              "text": "Purchase airline tickets"
+            },
+            {
+              "letter": "C",
+              "text": "Find out about excursion rates"
+            },
+            {
+              "letter": "D",
+              "text": "Connect with the agency's computer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Why is there no information on excursions?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The excursion rates are no longer available"
+            },
+            {
+              "letter": "B",
+              "text": "The computer system is not working"
+            },
+            {
+              "letter": "C",
+              "text": "The situation has changed"
+            },
+            {
+              "letter": "D",
+              "text": "The excursions have all been reserved"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked number 1.\n(A) The airline system is on strike.\n(B) The tourists are looking for an excursion\nticket.\n(C) The passengers are arriving at their\ndestination.\n(D) The expensive business class section is not\ncrowded.\nPart 2: Question—Response\nNumber 2.\nHow can we keep expenses down?\nYou're right, it's too expensive to keep.\n(B) We can use the elevator.\n(C) We can fly in economy class.\nNumber 3.\nHow long can you extend your stay?\n(A) It's a long way away.\n(B) I can't spend any more money.\n(C) I can stay three more days.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] The airfares to Australia are quite expensive, and I\nknow you need to economize. Let me see what I can do\nto get you a better airfare.\n[WI I'll really need a substantial discount to make my\ntrip possible.\n[M] I understand your situation. Now, if you are willing\nto change your destination and fly into Melbourne rather\nthan Sydney, that would save you some money. And if\nyou extend your trip by just two days, I think I can work\nout a really good fare for you.\n[WI Fine, fine. The only important thing is that I need to\narrive by next Sunday.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThank you for calling Travel Tme Travel Agency, your\nplace for economically-priced airline tickets. If your\ndestination is within this country, press one. If your\ndestination is in another country, press two. If you would\nlike to make hotel reservations or travel arrangements\nother than purchasing airline tickets, press three. We're\nsorry, information on special excursion rates is not\ncurrently available because our computer system is\ndown. Please call back later to find out if the situation\nhas changed."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Let me point out the features of our service that our airline from our competitors",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "distinguishably"
+            },
+            {
+              "letter": "B",
+              "text": "distinguishable"
+            },
+            {
+              "letter": "C",
+              "text": "distinguishing"
+            },
+            {
+              "letter": "D",
+              "text": "distinguish"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Let's shop around until we find a more airfare",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "economical"
+            },
+            {
+              "letter": "B",
+              "text": "economize"
+            },
+            {
+              "letter": "C",
+              "text": "economy"
+            },
+            {
+              "letter": "D",
+              "text": "economically"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We need to keep our _____ down so you'll have to find us better prices on airline tickets",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "expensiveness"
+            },
+            {
+              "letter": "B",
+              "text": "expensively"
+            },
+            {
+              "letter": "C",
+              "text": "expenses"
+            },
+            {
+              "letter": "D",
+              "text": "expensive"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I decided not to _____ my trip since I felt so tired by the time I finished my business meetings",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "extended"
+            },
+            {
+              "letter": "B",
+              "text": "extent"
+            },
+            {
+              "letter": "C",
+              "text": "extensive"
+            },
+            {
+              "letter": "D",
+              "text": "extend"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "My travel agent said there were good _____ of finding a reasonably priced airfare",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "prospective"
+            },
+            {
+              "letter": "B",
+              "text": "prospectively"
+            },
+            {
+              "letter": "C",
+              "text": "prospectors"
+            },
+            {
+              "letter": "D",
+              "text": "prospects"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Unless the airfares differ _____ , you should book seats on the airline with which you have frequent flyer miles",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "substance"
+            },
+            {
+              "letter": "B",
+              "text": "substantially"
+            },
+            {
+              "letter": "C",
+              "text": "substantial"
+            },
+            {
+              "letter": "D",
+              "text": "substantiality"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Renovated City Airport Now Open\nFrequent flyers will be happy to know that the renovations at City Ajrport are finally finished. The airport renovations\nwere scheduled for completion at the end of last year, but the construction team fell behind schedule and —16— the\ndeadlines twice. Now the work is completed, and travelers no longer have to deal _I_Z_ the noise, dust, and\ninconvenience of construction work. Passengers can move more easily and comfortably through the airport, and\neveMhing is easier to find. One of the biggest improvements in the renovated airport is the signs indicating the\nlocation of the various airlines' check-in counters. The new signs are much _l.a_ than the old ones, and it is easier\nfor passengers to find the airlines they are looking for. In general, now that the work at the airport is finally over, the\nsituation there has substantially improved.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "extend"
+              },
+              {
+                "letter": "B",
+                "text": "extended"
+              },
+              {
+                "letter": "C",
+                "text": "have extended"
+              },
+              {
+                "letter": "D",
+                "text": "had extended"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "to"
+              },
+              {
+                "letter": "B",
+                "text": "for"
+              },
+              {
+                "letter": "C",
+                "text": "with"
+              },
+              {
+                "letter": "D",
+                "text": "from"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "distinguishable"
+              },
+              {
+                "letter": "B",
+                "text": "more distinguishable"
+              },
+              {
+                "letter": "C",
+                "text": "most distinguishable"
+              },
+              {
+                "letter": "D",
+                "text": "the most distinguishable"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "236 600 ESSENTIAL WORDS FOR THE TOEtC TEST\nQuestions 19—23 refer to the following two e-mail messages.\nBelinda Tuttle\nFrom: Mark Wallaby\nSubject: Re: Amamn Tours\nDear Ms. Tuttle,\nIn response to your request for information on guided tours in the Amazon region, I have found two\nexcursions that Inay interest you. Both are led by reputable companies that are known for organizing interesting and educational trips at reasonable expense.\nOne led by Jungle Tours, Inc., goes to all the destinations you are interested in visiting and lasts two\nweeks, the length of time you requested. However, it\nleaves on November 10th, a week earlier than the\ndate you mentioned. I don't know whether or not you\nwould be able to leave this early. There is a tour leaving on your designated date, run by Paradise\nAdventures. It doesn't, however, go to all the destinations you are interested in, and it lasts three weeks,\nnot two, so you wouldn't return until December 8th.\nI don't know whether or not you would be able to\nexåend the length of your vacation. If either of these\ntwo prospects interests you, let me know. Otherwise I\nwill keep looking for a tour that will suit you.\nMark Wallaby\nSouthern Travel",
+          "Mark Wallaby\nFrom: Belinda Tuttle\nSubject Re: Amazon Tours\nDear Mr. Wallaby,\nThank you för the information on trips to the Amazon.\nUnfortunately, I cannot change the dates of my vacation because of my work situation. The end of the\nyear is a very busy time for accountants, and I will\nhave a lot of work to deal with as soon as I return from\nmy trip. On the other hand, I don't really need to\neconomize, so I am flexible about the expense. The\nexact destinations don't really matter either. I will be\nhappy just to visit that part of the world. So please\nkeep looking and let me know what you find. Thank\nyou for your efforts.\nBelinda Tuttle"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is Mark Wallaby's job?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Tour guide"
+              },
+              {
+                "letter": "B",
+                "text": "Educator"
+              },
+              {
+                "letter": "C",
+                "text": "Accountant"
+              },
+              {
+                "letter": "D",
+                "text": "Travel agent"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When does Ms. Tuttle want to begin her vacation?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "November 10"
+              },
+              {
+                "letter": "B",
+                "text": "November 17"
+              },
+              {
+                "letter": "C",
+                "text": "December 1"
+              },
+              {
+                "letter": "D",
+                "text": "December 8"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why doesn't Ms. Tuttle like the tours suggested by Mr. Wallaby?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "They are too expensive"
+              },
+              {
+                "letter": "B",
+                "text": "The companies have a bad reputation"
+              },
+              {
+                "letter": "C",
+                "text": "They go to the wrong destinations"
+              },
+              {
+                "letter": "D",
+                "text": "The dates don't fit her vacation time"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word prospects in line 18 of the first e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "possibilities"
+              },
+              {
+                "letter": "B",
+                "text": "businesses"
+              },
+              {
+                "letter": "C",
+                "text": "ideas"
+              },
+              {
+                "letter": "D",
+                "text": "plans"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word situation in line 3 of the second e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "location"
+              },
+              {
+                "letter": "B",
+                "text": "requirements"
+              },
+              {
+                "letter": "C",
+                "text": "circumstances"
+              },
+              {
+                "letter": "D",
+                "text": "responsibilities"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

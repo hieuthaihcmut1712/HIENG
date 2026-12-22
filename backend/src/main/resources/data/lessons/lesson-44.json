@@ -1,0 +1,635 @@
+{
+  "lessonId": 44,
+  "title": "Museums",
+  "audioUrl": "/api/exercises/lessons/44/audio",
+  "photoUrl": "/images/lessons/lesson-44.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "acquire",
+      "admire",
+      "collected",
+      "criticism",
+      "expressing",
+      "fashion",
+      "leisure",
+      "responded",
+      "schedule",
+      "significant",
+      "specialize",
+      "spectrum"
+    ],
+    "passage": "Museums are places to view and {{1}} the great works of art. All large cities, and even many small cities, have good art museums in which you will find a wide {{2}} of paintings, sculptures, drawings, and prints. Museums attempt to collect and display a broad range of examples of how, throughout time, men and women have {{3}} to what they have seen, thought, and felt by {{4}} themselves through materials like stone, clay, and paint, or ink and paper. The artist imposes an order on these materials that is {{5}} Some styles of art or particular objects are in {{6}} for only a while, and others earn positive {{7}} over time and are seen as enduring classics. Museums collect the best of these works for the public to see. When you go to a museum, be sure to {{8}} plenty of time to see the art without feeling rushed. If you are lucky enough to live near a museum, you can come back again at your {{9}} Some museums show a broad collection of art from different times and cultures, often {{10}} and donated by their generous patrons. Other museums {{11}} in displaying art from a certain period, say from the ancient world, or by a certain group or nationality of people, like by Native Americans. The operations of many museums are paid for by the govemment, and these museums are often free to the public; other museums must charge each person upon entry. These fees help the museum operate and {{12}} more works.",
+    "answers": {
+      "1": "admire",
+      "2": "spectrum",
+      "3": "responded",
+      "4": "expressing",
+      "5": "significant",
+      "6": "fashion",
+      "7": "criticism",
+      "8": "schedule",
+      "9": "leisure",
+      "10": "collected",
+      "11": "specialize",
+      "12": "acquire"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/44/audio",
+      "photoUrl": "/images/lessons/lesson-44.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What are the speakers discussing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A drawing"
+            },
+            {
+              "letter": "B",
+              "text": "A sculpture"
+            },
+            {
+              "letter": "C",
+              "text": "A painting"
+            },
+            {
+              "letter": "D",
+              "text": "A photograph"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man like about it?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The size"
+            },
+            {
+              "letter": "B",
+              "text": "The color"
+            },
+            {
+              "letter": "C",
+              "text": "The style"
+            },
+            {
+              "letter": "D",
+              "text": "The subject. Pan 4 Talk Listen to the talk. Then read each question and choose the"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman say about the museum?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The admission fee is too expensive"
+            },
+            {
+              "letter": "B",
+              "text": "They should acquire more works"
+            },
+            {
+              "letter": "C",
+              "text": "It's not very interesting"
+            },
+            {
+              "letter": "D",
+              "text": "The collection is varied. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When does the lecture series at the museum begin?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Next month"
+            },
+            {
+              "letter": "B",
+              "text": "Next week"
+            },
+            {
+              "letter": "C",
+              "text": "This month"
+            },
+            {
+              "letter": "D",
+              "text": "This week"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How can you find out the schedule of guided tours?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Visit the main gallery"
+            },
+            {
+              "letter": "B",
+              "text": "Press two"
+            },
+            {
+              "letter": "C",
+              "text": "Go online"
+            },
+            {
+              "letter": "D",
+              "text": "Speak with an operator"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the topic of the print exhibit?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Fashion"
+            },
+            {
+              "letter": "B",
+              "text": "Sculpture"
+            },
+            {
+              "letter": "C",
+              "text": "African art"
+            },
+            {
+              "letter": "D",
+              "text": "Nineteenth-century art"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The secretary is keeping a schedule.\n(B) The artist is expressing himself by drawing.\n(C) The carpenter is working leisurely.\n(D) The critic is admiring her collection.\nPart 2: Question—Response\nNumber 2.\nWhich artist do you admire most?\n(A) Painting is the hardest to do.\n(B) We hired a photographer.\n(C) Picasso is my favorite.\nNumber 3.\nHave you seen the museum's sculpture collection?\n(A) Yes, your coats are over there.\n(B) Yes, I can give you directions to the museum.\n(C) Yes, they have some amazing pieces of\nsculpture.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] Art historians say that this painting is a significant\ncontribution to the field. Do you like it?\n[M I have to admit that art history was never my strong\nsubject, so I'm not sure what my opinion's worth. I can\nsay that I'm drawn to the painting, but I'm never sure I\ncan tell what abstract art is trying to express.\n[M] Neither can l, but I still think it's a beautiful painting.\nI admire the use of color.\n[W] Well, yes. Fortunately, the museum's collection\ncovers a wide spectrum of styles. They've acquired\nsome really interesting pieces. It's certainly worth the\nprice of admission.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThank you for calling the National Museum of Art. Our\ncollection of newly acquired paintings is on view this\nmonth in the main gallery. Also opening this month is a\nspecial exhibit of prints entitled \"Clothing Fashions of\nthe Early Twentieth Century.\" Next month begins our\nwinter lecture series. The series this year includes\nspecialists in African sculpture, nineteenth-century\npainting, and several well-known art critics. To hear the\nlecture series schedule, press one. To hear the\nschedule of guided tours, press two. To speak with an\noperator, please stay on the line."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The museum was lucky to be given a collection of works by such an _____ artist",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "admiration"
+            },
+            {
+              "letter": "B",
+              "text": "admire"
+            },
+            {
+              "letter": "C",
+              "text": "admired"
+            },
+            {
+              "letter": "D",
+              "text": "admires"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Once Mimi began _____ pottery, her husband gave her pieces as gifts",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "collection"
+            },
+            {
+              "letter": "B",
+              "text": "collectable"
+            },
+            {
+              "letter": "C",
+              "text": "collecting"
+            },
+            {
+              "letter": "D",
+              "text": "collector"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The curator's _____ of the museum's fundraising plan seemed shortsighted",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "criticism"
+            },
+            {
+              "letter": "B",
+              "text": "critic"
+            },
+            {
+              "letter": "C",
+              "text": "critical"
+            },
+            {
+              "letter": "D",
+              "text": "criticize"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We have been asked to _____ to the proposal by the end of the month",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "responsive"
+            },
+            {
+              "letter": "B",
+              "text": "response"
+            },
+            {
+              "letter": "C",
+              "text": "respond"
+            },
+            {
+              "letter": "D",
+              "text": "responding"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The museum offers a _____ of guided tours",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "schedules"
+            },
+            {
+              "letter": "B",
+              "text": "scheduled"
+            },
+            {
+              "letter": "C",
+              "text": "scheduling"
+            },
+            {
+              "letter": "D",
+              "text": "schedule"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After becoming a _____ in Egyptian tomb painting, the art historian lost her interest in other kinds of art",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "specialize"
+            },
+            {
+              "letter": "B",
+              "text": "specialist"
+            },
+            {
+              "letter": "C",
+              "text": "specially"
+            },
+            {
+              "letter": "D",
+              "text": "special"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Thank you for visiting the Museum of History. This brochure has been developed to provide you with information to\nmake your visit more enjoyable.\nViewing the Exhibits\nOur main exhibits are located on the first and second floors of the museum. They cover all aspects of locai history up\nto the present and are organized in chronological order. You are invited to join one of our regular guided tours at no\nextra charge, or you can visit the exhibits on your own and view them at your —IL.\nGroup Tours\nSchool groups and other groups that wish to visit the museum may ______(17)______ special group tours. Please contact the\nMuseum Tour Office for more information.\nMuseum Bookstore\nThe Museum Bookstore is located on the first floor next to the cafeteria. This store specializes in books about local\nhistory. Gift items are also for sale. In _l_a_ to the requests of many of our visitors, the bookstore hours have been\nextended. It is now open daily from 10:00 A.M. until 6:00 P.M.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "lesion"
+              },
+              {
+                "letter": "B",
+                "text": "legion"
+              },
+              {
+                "letter": "C",
+                "text": "ledger"
+              },
+              {
+                "letter": "D",
+                "text": "leisure"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "schedule"
+              },
+              {
+                "letter": "B",
+                "text": "scheduling"
+              },
+              {
+                "letter": "C",
+                "text": "to schedule"
+              },
+              {
+                "letter": "D",
+                "text": "have schedule"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "responsible"
+              },
+              {
+                "letter": "B",
+                "text": "responsive"
+              },
+              {
+                "letter": "C",
+                "text": "response"
+              },
+              {
+                "letter": "D",
+                "text": "respond"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "280 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following brochure.\nMost visitors to our city spend time visiting some of the many museums that we\nare famous for. The City Art Museum, Museum of History, National University\nMuseum of Scientific Research. and the Hall of Presidents are among the most\npopular destinations for museumgoers. The National Transportation Museum,\ncurrently undergoing renovations, is scheduled to reopen next year with a larger\nnumber of exhibits and extended hours.\nVisitors to the City Art Museum can admire the collection of paintings by local\nartists as well as famous art works from around the world. The Illuseumk collection covers a wide spectrum of artists and styles, and critics have called it one of\nthe most significant in the world. Art classes offéred at t]'le museum provide both\nthe serious and the casual student of art with opportunities to explore the world\nof artistic expression. The Museum of History féatures rotating exhibits fbcusing\non various aspects Of our nation's history, and a permanent collection of portraits\nof our nation's presidents. This summer's special exhibit fbcuses on the history of\nfashion. The National University Museum of Scientific Research specializes in\nexhibits on research undertaken at the university. It also fultures a special handson exhibit for children.\nAll musemns have the same entrance price: $10 för adults and $5 for children. A\nspecial $35 weekly pass, available at any museurn, allows the holder entrance to all\ncity museutns for a week. This pass is especially recommended to visitors from out\nof town as it provides the opportunity to visit all the museums at leisure."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is this brochure for?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Museum employees"
+              },
+              {
+                "letter": "B",
+                "text": "Historians"
+              },
+              {
+                "letter": "C",
+                "text": "Students"
+              },
+              {
+                "letter": "D",
+                "text": "Tourists"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Where can portraits of presidents be seen?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "City Art Museum"
+              },
+              {
+                "letter": "B",
+                "text": "Museum of History"
+              },
+              {
+                "letter": "C",
+                "text": "National University Museum"
+              },
+              {
+                "letter": "D",
+                "text": "Hall of Presidents"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the price of a one-day museum ticket for an adult?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "$3.50"
+              },
+              {
+                "letter": "B",
+                "text": "$5"
+              },
+              {
+                "letter": "C",
+                "text": "$10"
+              },
+              {
+                "letter": "D",
+                "text": "$35"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word admire in the second paragraph, line 1 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "look at"
+              },
+              {
+                "letter": "B",
+                "text": "look to"
+              },
+              {
+                "letter": "C",
+                "text": "look up"
+              },
+              {
+                "letter": "D",
+                "text": "look for"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word significant in the second paragraph, line 4 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "large"
+              },
+              {
+                "letter": "B",
+                "text": "varied"
+              },
+              {
+                "letter": "C",
+                "text": "interesting"
+              },
+              {
+                "letter": "D",
+                "text": "important"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "lessonId": 21,
+  "title": "Banking",
+  "audioUrl": "/api/exercises/lessons/21/audio",
+  "photoUrl": "/images/lessons/lesson-21.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "accept",
+      "balance",
+      "borrow",
+      "cautious",
+      "deductions",
+      "dividends",
+      "down payment",
+      "mortgages",
+      "restrict",
+      "signature",
+      "take out",
+      "transact"
+    ],
+    "passage": "Banks are not only places in which to save money or to {{1}} your financial business, but also institutions from which people can {{2}} money. Every day, people look to banks for loans, such as {{3}} for new homes. A loan is essentially a contract that binds the lender to a schedule of payments, so both parties should be {{4}} and not enter into the arrangement without thinking. Banks will look at such factors as how much people have saved towards a {{5}} in determining whether to make a loan. Banks have different kinds of accounts. Some pay high quarterly {{6}} Some accounts even severely {{7}} the number of times, if any, that you can access your account, or the amount of cash you can {{8}} Today, electronic banking can be used to check the {{9}} on an account, or to see if automatic {{10}} have been made. This can all be done from your home or office computer. When you go to the bank, be sure to bring identification. Usually a bank will only {{11}} a photo ID; a {{12}} is not a valid ID.",
+    "answers": {
+      "1": "transact",
+      "2": "borrow",
+      "3": "mortgages",
+      "4": "cautious",
+      "5": "down payment",
+      "6": "dividends",
+      "7": "restrict",
+      "8": "take out",
+      "9": "balance",
+      "10": "deductions",
+      "11": "accept",
+      "12": "signature"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/21/audio",
+      "photoUrl": "/images/lessons/lesson-21.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man want to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Open a bank account"
+            },
+            {
+              "letter": "B",
+              "text": "Get a new driver's license"
+            },
+            {
+              "letter": "C",
+              "text": "Put his signature on file"
+            },
+            {
+              "letter": "D",
+              "text": "Cash a check"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "According to the woman, what is required?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A photo ID"
+            },
+            {
+              "letter": "B",
+              "text": "An order form"
+            },
+            {
+              "letter": "C",
+              "text": "A large deposit"
+            },
+            {
+              "letter": "D",
+              "text": "A signed check"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the man's check clear?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In seven days"
+            },
+            {
+              "letter": "B",
+              "text": "In eight days"
+            },
+            {
+              "letter": "C",
+              "text": "In ten days"
+            },
+            {
+              "letter": "D",
+              "text": "In eleven days. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is this talk for?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "People who are looking for a job"
+            },
+            {
+              "letter": "B",
+              "text": "People who want to borrow money"
+            },
+            {
+              "letter": "C",
+              "text": "People who work in a bank"
+            },
+            {
+              "letter": "D",
+              "text": "People who want to open a bank account"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How big a down payment is required?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "IO percent"
+            },
+            {
+              "letter": "B",
+              "text": "3 percent"
+            },
+            {
+              "letter": "C",
+              "text": "1 percent"
+            },
+            {
+              "letter": "D",
+              "text": "4 percent"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is a requirement?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A new job"
+            },
+            {
+              "letter": "B",
+              "text": "An important address"
+            },
+            {
+              "letter": "C",
+              "text": "Money in the bank"
+            },
+            {
+              "letter": "D",
+              "text": "An accountant"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) She's balancing a cup on his head.\n(B) She's accepting a gift from him.\n(C) She's borrowing money from a friend.\n(D) She's going to make a transaction at an ATM.\nPart 2: Question—Response\nNumber 2.\nHow much money did you take out of your bank\naccount?\n(A) I took out only 100 dollars.\n(B) That accountant charges a lot for his services.\n(C) Yes, I took the money to the bank.\nNumber 3.\nWhat do you want to borrow so much money for?\n(A) It didnt cost so much money.\n(B) I earned all that money myself.\n(C) I want to buy a car.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[W] Since you have an account with this bank, all we\nrequire in order to cash your check is a photo ID. Your\ndriver's license would do.\n[M] I've lost my driver's license, but my signature is on\nfile. Is that enough?\n[W] I'm sorry, but we have to be cautious. We can only\naccept a photo ID for transactions like this. You could,\nhowever, deposit the check in your account. It would\ntake just seven business days to clear, then the funds\nwould be available to you.\n[MI All right, then, do that. Then I'll go downtown and\nget a new driver's license.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nTo qualify for a mortgage, you have to be able to make\na down payment of ten percent. You also have to show\nthat you have been at your current job for at least one\nyear and at your current address for three or more\nyears. It's also a good idea to have some extra money\nin a savings account. Your account balance should be\nequivalent to about three months of your normal takehome salary. All these things assure the lender that you\nwill be able to make your monthly mortgage payments."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I'm going to call the bank manager ahead of time to make certain that she will _____ a personal check to start a new account",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "accept"
+            },
+            {
+              "letter": "B",
+              "text": "accepted"
+            },
+            {
+              "letter": "C",
+              "text": "acceptance"
+            },
+            {
+              "letter": "D",
+              "text": "acceptable"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We felt _____ about applying for such a large loan",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "cautiously"
+            },
+            {
+              "letter": "B",
+              "text": "caution"
+            },
+            {
+              "letter": "C",
+              "text": "cautioning"
+            },
+            {
+              "letter": "D",
+              "text": "cautious"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Every month my automatic car loan payment shows up as a _____ on my monthly statement",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "deduct"
+            },
+            {
+              "letter": "B",
+              "text": "deduction"
+            },
+            {
+              "letter": "C",
+              "text": "deducting"
+            },
+            {
+              "letter": "D",
+              "text": "deducted"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The number of withdrawals at no charge from your savings account is _____ to three",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "restricting"
+            },
+            {
+              "letter": "B",
+              "text": "restricted"
+            },
+            {
+              "letter": "C",
+              "text": "restrict"
+            },
+            {
+              "letter": "D",
+              "text": "restriction"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "There is a counter in the bank lobby where customers can _____ their documents",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "signing"
+            },
+            {
+              "letter": "B",
+              "text": "signed"
+            },
+            {
+              "letter": "C",
+              "text": "sign"
+            },
+            {
+              "letter": "D",
+              "text": "signature"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "These _____ must be completed before the close of business today",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "transacts"
+            },
+            {
+              "letter": "B",
+              "text": "transacting"
+            },
+            {
+              "letter": "C",
+              "text": "transacted"
+            },
+            {
+              "letter": "D",
+              "text": "transactions"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Dear Customer,\nOur records show that you qualify for our new automatic mortgage payment plan. Under this plan, your monthly\nmortgage payments _1_6_ from your savings account automatically. Now you no longer have to worry about making\nyour payments on timel We do it all for you. You must maintain a sufficient _1_7_ in your account to cover\nthe monthly payments. If you are interested in participating in this plan, simply complete the enclosed form. Certain\n18 apply to this plan, so read the explanation on the back of the form carefully. You may return the form in the\nenclosed envelope. Don't forget to sign it at the bottom. Your automatic deductions could begin as early as next\nmonth.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "deduct"
+              },
+              {
+                "letter": "B",
+                "text": "deducted"
+              },
+              {
+                "letter": "C",
+                "text": "are deducted"
+              },
+              {
+                "letter": "D",
+                "text": "are deducting"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "dividend"
+              },
+              {
+                "letter": "B",
+                "text": "balance"
+              },
+              {
+                "letter": "C",
+                "text": "transaction"
+              },
+              {
+                "letter": "D",
+                "text": "down payment"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "restrictions"
+              },
+              {
+                "letter": "B",
+                "text": "restrictive"
+              },
+              {
+                "letter": "C",
+                "text": "restricted"
+              },
+              {
+                "letter": "D",
+                "text": "restricts"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "134 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two letters.\nJuly 16, 20— August 3,\nCustomer Service Office Marvin Gardner\nNaüonal Bank of Augusta 145 Menywood Lane\n1398 State Street Augusta, MD\nAugusta, MD\nDear Mr. Gardner,\nDear Customer Service Office, We recently received your letter asking about charges to\nyour account. M/hi.le it is frue that your account has free\nI am a new customer at your bank I opened an checking, some restrictions apply. You may write five checks\naccount with you last month, and I have recently a month free ofcharge. After that, you must maintain a minreceived my first monthly statement. I find that there imum average balance of $600 in your account in order to\nis a service charge on three of the check that I %T0te. continue with free checking. Since account\nyour average\nI understood that this account had free checking, so I balance last month was only $435, you were entitled to only\nwas surprised to see this charge. Perhaps it is a misfive free checks, A service charge was applied to the check\ntake. I am enclosing a copy of the statement. Please you wrote beyond that minimum. I hope this explanation is\nclarifr this matter for me. Thank you. satisfactory to\nyou.\nSincerely, Let me take this opportunity to make sure that you are\naware of other services you can get with your account. You\nManin Gardner can arrange to have your monthly utility bills deducted from\nyour account. You are also eligible to borrow small amounts\nof money from the bank at a low interest rate. If you are\ninterested in these or any other services, please visit us at\nthe bank, and officer will be happy to explain all the\ndetails to you. Thank you for being a National Bank of\nAugusta customer.\nSincerely,\nEloise Lockwood\nCustomer Service Offcer"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did Mr. Gardner write this letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "To pay his monthly utility bills"
+              },
+              {
+                "letter": "B",
+                "text": "To find out about borrowing money"
+              },
+              {
+                "letter": "C",
+                "text": "To ask a question about his monthly statement"
+              },
+              {
+                "letter": "D",
+                "text": "To order some free checks"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When did he open an account at the National Bank of Augusta?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "May"
+              },
+              {
+                "letter": "B",
+                "text": "June"
+              },
+              {
+                "letter": "C",
+                "text": "July"
+              },
+              {
+                "letter": "D",
+                "text": "August"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How many checks did he write last month?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Three"
+              },
+              {
+                "letter": "B",
+                "text": "Five"
+              },
+              {
+                "letter": "C",
+                "text": "Six"
+              },
+              {
+                "letter": "D",
+                "text": "Eight"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word restrictions in line 3 of the second letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "limitations"
+              },
+              {
+                "letter": "B",
+                "text": "fees"
+              },
+              {
+                "letter": "C",
+                "text": "customers"
+              },
+              {
+                "letter": "D",
+                "text": "numbers"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word deducted in line 13 of the second letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "borrowed"
+              },
+              {
+                "letter": "B",
+                "text": "attached"
+              },
+              {
+                "letter": "C",
+                "text": "subtracted"
+              },
+              {
+                "letter": "D",
+                "text": "added"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

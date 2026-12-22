@@ -1,0 +1,635 @@
+{
+  "lessonId": 38,
+  "title": "Trains",
+  "audioUrl": "/api/exercises/lessons/38/audio",
+  "photoUrl": "/images/lessons/lesson-38.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "comprehensive",
+      "deluxe",
+      "directories",
+      "duration",
+      "entitle",
+      "fares",
+      "offset",
+      "operate",
+      "punctual",
+      "relatively",
+      "remainder",
+      "remote"
+    ],
+    "passage": "Trains are among the best ways to see a lot of a country in a {{1}} BLANK _____ short amount of ime. In addition to the consideration of time, traveling by train allows you to really see the country you are passing through, You need only get to the station on time; after that you can relax and watch from the window. Most trains are on time and run on a {{2}} schedule. Routes, schedules, and {{3}} are listed in a timetable available at a train station, in many travel {{4}} or posted on the World Wide Web. Directories that are {{5}} list all the trains, the cities they serve, the stations they depart from, and the class of services available. A few {{6}} travel destinations are accessible only during the peak tourist season; the train does not {{7}} there the {{8}} of tie year. The fare is based on how far you travel and the quality of your accommodations. The basic fare buys you a seat for the {{9}} of the trip. To be more precise, an unreserved seat guarantees a passenger transportation only; seats are allocated on a first-come, first-served basis. On busy holidays, it is possible frat you could stand for at least some of your trip. For long trips, you will want to reserve a seat. If you are traveling ovemight, the cost of your room accommodation will depend on how {{10}} your room is. Although taking the train is less expensive than flying, the savings may be {{11}} by the cost of booking a sleeping room. Travelers coming to the United States can take advantage of special rates not available in the United States. These passes {{12}} the bearer to unlimited coach travel on trains for a fixed period of days, usually a month.",
+    "answers": {
+      "1": "relatively",
+      "2": "punctual",
+      "3": "fares",
+      "4": "directories",
+      "5": "comprehensive",
+      "6": "remote",
+      "7": "operate",
+      "8": "remainder",
+      "9": "duration",
+      "10": "deluxe",
+      "11": "offset",
+      "12": "entitle"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/38/audio",
+      "photoUrl": "/images/lessons/lesson-38.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What are the speakers discussing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The operator of the train"
+            },
+            {
+              "letter": "B",
+              "text": "The comfort of the train ride"
+            },
+            {
+              "letter": "C",
+              "text": "The directions to the train station"
+            },
+            {
+              "letter": "D",
+              "text": "The time the train leaves"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How long will their train ride be?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Three and a hatf hours"
+            },
+            {
+              "letter": "B",
+              "text": "Five hours"
+            },
+            {
+              "letter": "C",
+              "text": "Ten hours"
+            },
+            {
+              "letter": "D",
+              "text": "Thirty hours"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What will they do now?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Eat some snacks"
+            },
+            {
+              "letter": "B",
+              "text": "Buy their train tickets"
+            },
+            {
+              "letter": "C",
+              "text": "Get on the train"
+            },
+            {
+              "letter": "D",
+              "text": "Buy something to read. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is an advantage of riding a high-speed train?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It is always on time"
+            },
+            {
+              "letter": "B",
+              "text": "It goes to many cities"
+            },
+            {
+              "letter": "C",
+              "text": "You can get off anytime you want"
+            },
+            {
+              "letter": "D",
+              "text": "It is cheaper than a plane"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is true about a high-speed train?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It operates in most cities"
+            },
+            {
+              "letter": "B",
+              "text": "It is almost as slow as a traditional train"
+            },
+            {
+              "letter": "C",
+              "text": "It is almost as fast as a plane in some cases"
+            },
+            {
+              "letter": "D",
+              "text": "It is just as fast as a traditional train"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is included in the cost of a high-speed train ticket?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A comfortable seat"
+            },
+            {
+              "letter": "B",
+              "text": "A movie"
+            },
+            {
+              "letter": "C",
+              "text": "A class"
+            },
+            {
+              "letter": "D",
+              "text": "A free meal"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) They're checking the directory.\n(B) They're paying their fare.\nThey're promptly boarding the train.\n(D) They're using the remainder of their ticket.\nPart 2: Question—Response\nNumber 2.\nWhy is the fare to London so high?\n(A) Because this is a deluxe train.\n(B) The weather in London is unusually fair.\n(C) We already said good-bye.\nNumber 3.\nDo you think the train will be punctual?\n(A) Yes, it's always fun to ride the train.\n(B) No, it will be several minutes late.\n(C) Everything functions well.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI According to the directory, the next train to New\nYork leaves at ten. Do you think it'll leave punctually?\n[M] I think so. The trains have to operate on time or\npeople won't want to ride them. I see here that the ten\no'clock train arrives in New York at 1:30. That's a\nrelatively short trip.\n[VW But it's long enough for me to get hungry. Let's buy\nsome snacks now so we'll have something to eat on the\ntrip.\n[M] There's no time. It's almost ten now, and we have to\nbuy our tickets before we get on the train, or we'll pay a\nhigher fare on board.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nPeople often ask if the higher fares charged on the new\nhigh-speed trains are offset by the savings in time. The\nanswer is yes. In fact, the duration of a high-speed train\ntrip in some cases is not much more than a plane trip,\nand the fare is always cheaper than a plane ticket.\nUnfortunately, these trains operate out of far fewer cities\nthan do planes and the traditional slower trains. On the\nother hand, all tickets on high-speed trains are first\nclass. This means that your fare entitles you to a deluxe\nride in a comfortable seat from which you can enjoy the\nscenery as it moves past your window. Unlike first-class\nplane tickets, however, meals are not usually included\nin the price of your train ticket. You have to pay extra\nfor food."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Do you have a _____ map that shows all the station stops west of the Mississippi?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "comprehension"
+            },
+            {
+              "letter": "B",
+              "text": "comprehensively"
+            },
+            {
+              "letter": "C",
+              "text": "comprehensive"
+            },
+            {
+              "letter": "D",
+              "text": "comprehensiveness"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We got lost in the train station and had to ask for to the gate that our train was leaving from",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "directions"
+            },
+            {
+              "letter": "B",
+              "text": "directed"
+            },
+            {
+              "letter": "C",
+              "text": "directory"
+            },
+            {
+              "letter": "D",
+              "text": "directs"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The train has stopped because of a malfunction, but we expect it to be _____ again within minutes",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "operational"
+            },
+            {
+              "letter": "B",
+              "text": "operate"
+            },
+            {
+              "letter": "C",
+              "text": "operation"
+            },
+            {
+              "letter": "D",
+              "text": "operationally"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "John never arrives _____ so I am always anxious when we travel together for fear of missing a train",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "punctualness"
+            },
+            {
+              "letter": "B",
+              "text": "punctually"
+            },
+            {
+              "letter": "C",
+              "text": "punctual"
+            },
+            {
+              "letter": "D",
+              "text": "punctuality"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Sylvia's family _____ with her in the station until she was ready to board the train",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "remains"
+            },
+            {
+              "letter": "B",
+              "text": "remainder"
+            },
+            {
+              "letter": "C",
+              "text": "remained"
+            },
+            {
+              "letter": "D",
+              "text": "remaining"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "With this traffic, there isn't even a _____ chance that we will get to the train station on time",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "remotely"
+            },
+            {
+              "letter": "B",
+              "text": "remote"
+            },
+            {
+              "letter": "C",
+              "text": "remoteness"
+            },
+            {
+              "letter": "D",
+              "text": "remotest"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Dear Henry,\nI have made your train reservations for you. The tickets are enclosed. Your train leaves Sunday morning at 11 :15. You\nshould arrive at the train station on time since the trains all leave punctually. Ail the first-class tickets were sold out,\nso I wasn't able to get you deluxe accommodations. The tourist-class ticket I got you is considerably cheaper than a\nfirst-class ticket, so I hope the lower ______(16)______ offsets your disappointment in not getting to ride first-class. I think you\nwont notice the difference since the trip is _1_7_ short. I am sure you will be quite comfortable for the la of the\nride. I will be waiting at the station for you when you arrive. I look forward to seeing you.\nEliza",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "far"
+              },
+              {
+                "letter": "B",
+                "text": "fair"
+              },
+              {
+                "letter": "C",
+                "text": "fore"
+              },
+              {
+                "letter": "D",
+                "text": "fare 18"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "relatively"
+              },
+              {
+                "letter": "B",
+                "text": "relation"
+              },
+              {
+                "letter": "C",
+                "text": "relative"
+              },
+              {
+                "letter": "D",
+                "text": "related 19"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "duration"
+              },
+              {
+                "letter": "B",
+                "text": "during"
+              },
+              {
+                "letter": "C",
+                "text": "endure"
+              },
+              {
+                "letter": "D",
+                "text": "endurance"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "242 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following brochure.\nWestern Train Adventure\nThis comprehensive travel package includes round-trip train fare with sleeping car\naccommodations, deluxe hotel accommodations and Ineals at all overnight stops, and\nguided tours of selected cities along the way. In addition, your train ticket entitles you to\nthree meals a day in the dining car or snack car while on board the train. We will travel\nthrough solne remote areas with spectacular scenery. Every morning, a profi•ssional\nguide will provide information about the geology, natural history, and flora and fauna\nnative to the areas we will travel through. You cm spend the remainder of the day relaxing in your seat, chatting with your fellow passengers, or viewing movies. They will be\nshown hvice a day in the lounge car, following lunch and dinner. An optional boat excur-\nSion to Victoria Island will be available at the western end of the trip for an extra fee. This\nspecial excursion is two days in duration and must be reserved and paid for two weeks\nprior to the trip departure date. The following trip departure dates are available:\nJune 7\nJune 28\nJuly 21\nAugust 8\nSee your travel agent for reservations, or visit our web site at www.trainadventures.com."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is this information for?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Travel agents"
+              },
+              {
+                "letter": "B",
+                "text": "Tour guides"
+              },
+              {
+                "letter": "C",
+                "text": "Vacationers"
+              },
+              {
+                "letter": "D",
+                "text": "Business travelers"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Where can passengers watch movies?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "In the dining car"
+              },
+              {
+                "letter": "B",
+                "text": "In the lounge car"
+              },
+              {
+                "letter": "C",
+                "text": "In the sleeping car"
+              },
+              {
+                "letter": "D",
+                "text": "In the snack car"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is not included in the price of the travel package?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Hotel accommodations"
+              },
+              {
+                "letter": "B",
+                "text": "Meals"
+              },
+              {
+                "letter": "C",
+                "text": "Guided tours"
+              },
+              {
+                "letter": "D",
+                "text": "A trip to an island"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word comprehensive in line 2 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "inclusive"
+              },
+              {
+                "letter": "B",
+                "text": "selected"
+              },
+              {
+                "letter": "C",
+                "text": "reserved"
+              },
+              {
+                "letter": "D",
+                "text": "popular"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word entitles in line 4 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "suggest"
+              },
+              {
+                "letter": "B",
+                "text": "reminds"
+              },
+              {
+                "letter": "C",
+                "text": "expects"
+              },
+              {
+                "letter": "D",
+                "text": "qualifies"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

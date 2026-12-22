@@ -1,0 +1,635 @@
+{
+  "lessonId": 32,
+  "title": "Eatlng Out",
+  "audioUrl": "/api/exercises/lessons/32/audio",
+  "photoUrl": "/images/lessons/lesson-32.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "basic",
+      "complete",
+      "excite",
+      "flavor",
+      "forget",
+      "ingredients",
+      "judged",
+      "mix up",
+      "patrons",
+      "predict",
+      "randomfy",
+      "remind"
+    ],
+    "passage": "The key to a happy meal is that everyone should enjoy eating what they ordered. Before the waiter takes your order, you can ask him for a recommendation or you can select {{1}} from the menu. Good service is part of the overall enjoyment of the meal. The waiter should make the {{2}} feel welcome and comfortable. Good waiters can {{3}} what you need, like more water, without having to be asked for it. ft's easy for a waiter to {{4}} something, but you should not have to {{5}} a waiter more than once to bring you something. Nor do you want the waiter to {{6}} the food orders. You should get what you ordered, and your order should be {{7}} The quality of the food is the primary way restaurants are {{8}} The food should taste and look wonderful. Your plate of food should {{9}} all your senses and be fragrant and colorful. Even the most {{10}} or familiar dishes can taste different from restaurant to restaurant. A chef can bring out a distinct {{11}} in a dish, depending on the {{12}} he or she uses.",
+    "answers": {
+      "1": "randomfy",
+      "2": "patrons",
+      "3": "predict",
+      "4": "forget",
+      "5": "remind",
+      "6": "mix up",
+      "7": "complete",
+      "8": "judged",
+      "9": "excite",
+      "10": "basic",
+      "11": "flavor",
+      "12": "ingredients"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/32/audio",
+      "photoUrl": "/images/lessons/lesson-32.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What are the speakers discussing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The flavor of the food"
+            },
+            {
+              "letter": "B",
+              "text": "Their last vacation"
+            },
+            {
+              "letter": "C",
+              "text": "The restaurant décor"
+            },
+            {
+              "letter": "D",
+              "text": "The serving dishes"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man want to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Take a rest"
+            },
+            {
+              "letter": "B",
+              "text": "Return to the restaurant"
+            },
+            {
+              "letter": "C",
+              "text": "Forget about the restaurant"
+            },
+            {
+              "letter": "D",
+              "text": "Get a new set of dishes"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman predict?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The restaurant will close soon"
+            },
+            {
+              "letter": "B",
+              "text": "The flavor of the dishes will improve"
+            },
+            {
+              "letter": "C",
+              "text": "The waiter will be very patient"
+            },
+            {
+              "letter": "D",
+              "text": "The restaurant will become popular. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is speaking?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The kitchen assistant"
+            },
+            {
+              "letter": "B",
+              "text": "The head chef"
+            },
+            {
+              "letter": "C",
+              "text": "A patron"
+            },
+            {
+              "letter": "D",
+              "text": "A waitress"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What does the speaker offer?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To cook the meal"
+            },
+            {
+              "letter": "B",
+              "text": "To take the order"
+            },
+            {
+              "letter": "C",
+              "text": "To bring some free food"
+            },
+            {
+              "letter": "D",
+              "text": "To serve water"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the food be ready?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In 2 minutes"
+            },
+            {
+              "letter": "B",
+              "text": "In 8 minutes"
+            },
+            {
+              "letter": "C",
+              "text": "In 15 minutes"
+            },
+            {
+              "letter": "D",
+              "text": "In 50 minutes"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The chef is adding ingredients to his list.\n(B) The patron is waiting to be served.\n(C) The forecaster is making a prediction.\n(D) The judge is consulting with the lawyers.\nPart 2: Question—Response\nNumber 2.\nWhat kinds of flavors does the chef use?\n(A) i don't like this kind of food.\n(B) She uses a blend of Asian spices.\nYes, the food is very flavorful.\nNumber 3.\nCan you judge a restaurant just by looking at the menu?\n(A) No, the judge didn't like that restaurant.\n(B) No, I haven't looked at the menu yet.\nNo, I think you have to eat there first.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI This restaurant reminds me of the one we visited on\nvacation last year. I think they use many of the same\ningredients in the dishes.\n[W] You're right. The flavor of the dishes is similar. The\nfood here is really quite tasty.\n[M] It's fantastic. Let's not forget where this restaurant is\nso we can come back again and try some more dishes.\n[WI This place just opened up last weekl I think, but the\nfood is so delicious I predict that it will have a lot of\npatrons very soon.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nI'm sorry for the delay. I'm sure you thought I'd forgotten\nyour order. The problem is, we have a new assistant\nchef, and he's mixed up everything in the kitchen. It wili\ntake a while longer for your meal to be ready, but we\nwant to keep ail our patrons happy so I'd be happy to\nbring you some free appetizers while you wait. It won't\nbe too much longer. Your food should be on the table in\nabout fifteen minutes or so. And I predict that when you\nfinally get your meal, you'll judge that our chef's cooking\nis worth the wait."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Would you like to _____ your meal with an after-dinner drink?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "complete"
+            },
+            {
+              "letter": "B",
+              "text": "completed"
+            },
+            {
+              "letter": "C",
+              "text": "completely"
+            },
+            {
+              "letter": "D",
+              "text": "completion"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I've had enough _____ for the day",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "excite"
+            },
+            {
+              "letter": "B",
+              "text": "exciting"
+            },
+            {
+              "letter": "C",
+              "text": "excitement"
+            },
+            {
+              "letter": "D",
+              "text": "excites"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I can't figure out which ingredients the chef used to this dish",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "flavored"
+            },
+            {
+              "letter": "B",
+              "text": "flavorful"
+            },
+            {
+              "letter": "C",
+              "text": "flavors"
+            },
+            {
+              "letter": "D",
+              "text": "flavor"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I've already _____ what the last table of guests ordered",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "forget"
+            },
+            {
+              "letter": "B",
+              "text": "forgetful"
+            },
+            {
+              "letter": "C",
+              "text": "forgotten"
+            },
+            {
+              "letter": "D",
+              "text": "forgetfulness"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Unfortunately, on the day the restaurant opened there was a huge _____ in the kitchen",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "mix-up"
+            },
+            {
+              "letter": "B",
+              "text": "mixed up"
+            },
+            {
+              "letter": "C",
+              "text": "mix up"
+            },
+            {
+              "letter": "D",
+              "text": "mixing up"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "No one could have _____ how successfui the restaurant would become",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "predictive"
+            },
+            {
+              "letter": "B",
+              "text": "predictably"
+            },
+            {
+              "letter": "C",
+              "text": "predictable"
+            },
+            {
+              "letter": "D",
+              "text": "predicted"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "One of the joys of traveling abroad is taking the opportunity to try out different kinds of food. Travelers should always\nmake a point of eating the local dishes. It is exciting to try out dishes made with unfamiliar ingredients and unusual\n—16—. Daring travelers can order _jL_ from the menu. Or, they can look at the dishes that other patrons are\neating and order one that looks appealing. A traveler who doesn't speak the local language well can order by pointing\nto the dishes he wishes to order. That is the easiest way to avoid a mix 18 Finally, dessert should not be\nforgotten. A sweet treat at the end of the meal will complete the experience of enjoying foreign cooking.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "favors"
+              },
+              {
+                "letter": "B",
+                "text": "flavors"
+              },
+              {
+                "letter": "C",
+                "text": "fivers"
+              },
+              {
+                "letter": "D",
+                "text": "fevers"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "random"
+              },
+              {
+                "letter": "B",
+                "text": "randomly"
+              },
+              {
+                "letter": "C",
+                "text": "randomize"
+              },
+              {
+                "letter": "D",
+                "text": "randomness"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "up"
+              },
+              {
+                "letter": "B",
+                "text": "in"
+              },
+              {
+                "letter": "C",
+                "text": "of"
+              },
+              {
+                "letter": "D",
+                "text": "out"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "204 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following advertisement.\nDon't miss the Yorktown Festival of Food. This exciting annual\nevent will take place May 10—16 at the Yorktown Fairgrounds. 0\nOver 100 local restaurants will participate. Which are the best\nrestaurants in town? You be the judge! The price of admission\nincludes:\n— Samples of food from all participating restaurants\n— Cooking demonstrations by local chefs\n— Copies of recipes of some of Yorktown's favorite dishes, including\ningredients lists and preparation instructions\n— A free Festival of Food chers hat and apron\nFifty festival ticket holders will be randomly selected to enjoy a\nmeal especially prepared for the festival by world-renowned chef\nJean Pierre de la Farge, director of the Paris School of Cuisine. You\ncould be one of them! Get your tickets today. An unforgettable\nexperience is guaranteed.\nTickets are avzülable at all participating restaurants and at the\nYorktown Office of Tourism. Ticket prices are $15/day or $50 for\nthe entire week.\n0 Tf rain is predicted, the event will take place in the Yorktown\nSports Arena."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How often does the festival take place?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Once a day"
+              },
+              {
+                "letter": "B",
+                "text": "Once a week"
+              },
+              {
+                "letter": "C",
+                "text": "Once a month"
+              },
+              {
+                "letter": "D",
+                "text": "Once a year"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What can people do at the festival?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Try different kinds of food"
+              },
+              {
+                "letter": "B",
+                "text": "Cook a meal"
+              },
+              {
+                "letter": "C",
+                "text": "Judge a contest"
+              },
+              {
+                "letter": "D",
+                "text": "Buy hats and aprons"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What will 50 people win?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A ticket"
+              },
+              {
+                "letter": "B",
+                "text": "A cooking lesson"
+              },
+              {
+                "letter": "C",
+                "text": "A free meal"
+              },
+              {
+                "letter": "D",
+                "text": "A trip to Paris"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word randomly in line 11 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "quickly"
+              },
+              {
+                "letter": "B",
+                "text": "by chance"
+              },
+              {
+                "letter": "C",
+                "text": "beforehand"
+              },
+              {
+                "letter": "D",
+                "text": "with determination"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word predicted in line 19 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "heavy"
+              },
+              {
+                "letter": "B",
+                "text": "expected"
+              },
+              {
+                "letter": "C",
+                "text": "falling"
+              },
+              {
+                "letter": "D",
+                "text": "problematic"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

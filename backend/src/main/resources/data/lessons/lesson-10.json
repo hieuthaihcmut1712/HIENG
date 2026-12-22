@@ -1,0 +1,635 @@
+{
+  "lessonId": 10,
+  "title": "Correspondence",
+  "audioUrl": "/api/exercises/lessons/10/audio",
+  "photoUrl": "/images/lessons/lesson-10.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "assemble",
+      "beforehand",
+      "complicated",
+      "courier",
+      "express",
+      "folding",
+      "layout",
+      "mention",
+      "petition",
+      "proofed",
+      "registered",
+      "revision"
+    ],
+    "passage": "In small offices, it is often the executive assistant who must manage all of the printed material that the firm produces. The job responsibilities include typing and printing out the correspondence, These letters and memos must all be carefully {{1}} to make sure they are error-free. If not, the errors should be corrected. If the meaning is not clear, the correspondence should be revised. This {{2}} should be done {{3}} not when the fetter is ready to be sent. Before putting correspondence into an envelope, the executive assistant must {{4}} all the various attachments and other documents to be enclosed with the letter. When {{5}} the correspondence, the assistant should make sure that when opening the envelope, the recipient sees the letterhead first. Once prepared, the correspondence must be sent appropriately. Local, urgent mail could be hand-delivered by a {{6}} BLANK service. Long-distance, urgent mail could be sent ovemight or by {{7}} mail. If a record is required, mail can be {{8}} and receipts are given. In addition to transmitting and receiving faxes, the executive assistant must work closely with company officials. When the company executives have to make a presentation, the executive assistant often becomes a graphic designer charged with the {{9}}, or the look of, the graphics and text for the printed materials used during the presentations. Did I {{10}} that these duties generally involve leaming extremely {{11}} design software? It's a wonder that more executive assistants don't {{12}} their bosses for a raise.",
+    "answers": {
+      "1": "proofed",
+      "2": "revision",
+      "3": "beforehand",
+      "4": "assemble",
+      "5": "folding",
+      "6": "courier",
+      "7": "express",
+      "8": "registered",
+      "9": "layout",
+      "10": "mention",
+      "11": "complicated",
+      "12": "petition"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/10/audio",
+      "photoUrl": "/images/lessons/lesson-10.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the meeting take place?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "This afternoon"
+            },
+            {
+              "letter": "B",
+              "text": "Tomorrow"
+            },
+            {
+              "letter": "C",
+              "text": "In two days"
+            },
+            {
+              "letter": "D",
+              "text": "On Tuesday"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why won't the woman help assemble the documents?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She's in a meeting"
+            },
+            {
+              "letter": "B",
+              "text": "She hurt her hand"
+            },
+            {
+              "letter": "C",
+              "text": "She's too busy"
+            },
+            {
+              "letter": "D",
+              "text": "She needs to revise them first"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman suggest that the man do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Finish the work before the afternoon"
+            },
+            {
+              "letter": "B",
+              "text": "Do the work himself"
+            },
+            {
+              "letter": "C",
+              "text": "Ask another person for help"
+            },
+            {
+              "letter": "D",
+              "text": "Remember to fold all the documents. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where would you hear this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A post office"
+            },
+            {
+              "letter": "B",
+              "text": "A grocery store"
+            },
+            {
+              "letter": "C",
+              "text": "A restaurant"
+            },
+            {
+              "letter": "D",
+              "text": "An assembly line"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the purpose of this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To sell merchandise"
+            },
+            {
+              "letter": "B",
+              "text": "To inform customers of a new service"
+            },
+            {
+              "letter": "C",
+              "text": "To warn workers"
+            },
+            {
+              "letter": "D",
+              "text": "To recognize a new employee. choose the best response"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What time does the Courier Center close?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "2:00 P.M"
+            },
+            {
+              "letter": "B",
+              "text": "4:00 P.M"
+            },
+            {
+              "letter": "C",
+              "text": "6:00 P.M"
+            },
+            {
+              "letter": "D",
+              "text": "8:00 P.M"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) He's assembling a car.\n(B) He's folding the newspaper in half.\n(C) He's reviewing his correspondence.\n(D) He's petitioning for a raise.\nPart 2: Question—Response\nNumber 2.\nDid you send the letter by registered mail?\n(A) Registration fees are paid in advance.\n(B) Yes, and I sent it express.\n(C) Nobody revised it.\nNumber 3.\nHave you ever worked in assembly before?\n(A) The workers assembled outside.\n(B) I worked in layout and design.\n(C) I used to assemble electronic cards.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI I have the documents for tomorrow's meeting all\nready. I proofed them last night and copied them this\nmoming. Now all I need is your help in assembling\nthem.\nIWI You should have asked me beforehand. I'm too\nbusy to do it now.\n[MJ I mentioned to you that I would need your help\ntoday. These have to be finished before the end of the\naftemoon.\n[W] I'm sorry, but I don't remember your mentioning it.\nWhy dont you ask my assistant to help you with the\nfolding and stapling?\nPan 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nTired of waiting in line? Try our new express, selfservice Courier Center. You can purchase stamps,\nweigh parcels, look up ZIP codes, even send registered\nmail. The Courier Center is located in the lobby at the\nFourth Street entrance. It's open from six A.M. until eight\nP.M. daily. Closed Sunday. Postal staff are always on\nhand to show you how to use the services. Mention this\nannouncement to them and receive a free city-wide ZIP\ncode directory."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I dont want to _____ matters, but have you considered using color to make your brochure stand out?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "complicate"
+            },
+            {
+              "letter": "B",
+              "text": "complication"
+            },
+            {
+              "letter": "C",
+              "text": "complicated"
+            },
+            {
+              "letter": "D",
+              "text": "complicating"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It's worth _____ in the memo that we've finished the draft of the proposal",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "mentionable"
+            },
+            {
+              "letter": "B",
+              "text": "mentioning"
+            },
+            {
+              "letter": "C",
+              "text": "mentions"
+            },
+            {
+              "letter": "D",
+              "text": "mentioned"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The signatures on the _____ weren't all legible because rain had caused the ink to run",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "petition"
+            },
+            {
+              "letter": "B",
+              "text": "petitioning"
+            },
+            {
+              "letter": "C",
+              "text": "petitioners"
+            },
+            {
+              "letter": "D",
+              "text": "petitioned"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "To send out business letters without _____ them is unprofessional",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "proofing"
+            },
+            {
+              "letter": "B",
+              "text": "proof"
+            },
+            {
+              "letter": "C",
+              "text": "proofreader"
+            },
+            {
+              "letter": "D",
+              "text": "proofread"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The mail room is rarely asked to send letters by mail",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "registers"
+            },
+            {
+              "letter": "B",
+              "text": "registered"
+            },
+            {
+              "letter": "C",
+              "text": "register"
+            },
+            {
+              "letter": "D",
+              "text": "registration"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After each _____ , you need to reread what you've written and note your suggestions for changes",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "revise"
+            },
+            {
+              "letter": "B",
+              "text": "revised"
+            },
+            {
+              "letter": "C",
+              "text": "revision"
+            },
+            {
+              "letter": "D",
+              "text": "will revise"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: Production Staff\nFrom: George Jones\nDocument Preparation\nIn order to avoid extra work and waste of supplies, please observe the following guidelines when preparing documents\nfor reproduction and distribution. The goal is to keep things simple and avoid _lß—.\n• When you work on the final revision of a document, pay special attention to the layout. The presentation of material\nis as important as the content itself.\n• Don't rush to the copier as soon as the final revision is complete. ______(17)______ each document carefully beforehand.\n• We have technology to help with the assembly of documents. The large copier on the second floor can\n18 paper in addition to stapling. This will help you complete tasks efficiently.\n• If a document needs to be delivered the same day it is finished, please use a courier service.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "complicate"
+              },
+              {
+                "letter": "B",
+                "text": "complicates"
+              },
+              {
+                "letter": "C",
+                "text": "complicated"
+              },
+              {
+                "letter": "D",
+                "text": "complications"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Proof"
+              },
+              {
+                "letter": "B",
+                "text": "Proofs"
+              },
+              {
+                "letter": "C",
+                "text": "To proof"
+              },
+              {
+                "letter": "D",
+                "text": "Proofing"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "folder"
+              },
+              {
+                "letter": "B",
+                "text": "folded"
+              },
+              {
+                "letter": "C",
+                "text": "folds"
+              },
+              {
+                "letter": "D",
+                "text": "fold"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "62 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following advertisement.\nDo you nm a small business? If so, you likely don't have a large enough staff to deal with developing, reproducing, and\nmailing all your documents and correspondence. Why not let Office Systems, Inc., take care of this work for you? We\nprovide the following services:\nEditing\nDon't send out your documents until you are sure they are absolutely perfect. We provide revision and proofreading\nservices on all documents, large or small.\nDesign and Production\nOur professional graphic designers work 'Mth you to develop the best format and layout for your documents. We also\nprovide copying and assembling services, including folding, stapling, and packaging.\nDelivery\nWe can connect you with several different delivery services, including the postal system and private courier companies. Is\nyour correspondence urgent? Our express delivery service gets it to the recipient within 24 hours or less, guaranteed.\nVisit any one of our branches to open up an account with us today. You can download an application from our web site and\nfill it out beforehand to make the process go more smoothly. Don't let the details of correspondence and document\ndevelopment complicate your life. Let Office Systems, Inc., handle it all for you.\nVisit www.offcesys.com to find the branch nearest you."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is the audience for this advertisement?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Editors"
+              },
+              {
+                "letter": "B",
+                "text": "Couriers"
+              },
+              {
+                "letter": "C",
+                "text": "Corporate directors"
+              },
+              {
+                "letter": "D",
+                "text": "Small business owners"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Which of the following is a service offered by Office Systems, Inc.?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Accounting"
+              },
+              {
+                "letter": "B",
+                "text": "Web site development"
+              },
+              {
+                "letter": "C",
+                "text": "Assembling documents"
+              },
+              {
+                "letter": "D",
+                "text": "Reading letters"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How can a customer open an account with Office Systems, Inc.?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "By visiting a company branch"
+              },
+              {
+                "letter": "B",
+                "text": "By sending an e-mail"
+              },
+              {
+                "letter": "C",
+                "text": "By completing an online questionnaire"
+              },
+              {
+                "letter": "D",
+                "text": "By writing a letter"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word revision in line 5 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "copying"
+              },
+              {
+                "letter": "B",
+                "text": "rewriting"
+              },
+              {
+                "letter": "C",
+                "text": "delivery"
+              },
+              {
+                "letter": "D",
+                "text": "development"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word beforehand in line 14 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "by hand"
+              },
+              {
+                "letter": "B",
+                "text": "thoroughly"
+              },
+              {
+                "letter": "C",
+                "text": "in advance"
+              },
+              {
+                "letter": "D",
+                "text": "in person"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

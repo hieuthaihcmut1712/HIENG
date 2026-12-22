@@ -1,0 +1,635 @@
+{
+  "lessonId": 36,
+  "title": "General Travel",
+  "audioUrl": "/api/exercises/lessons/36/audio",
+  "photoUrl": "/images/lessons/lesson-36.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "agent",
+      "announcements",
+      "beverage",
+      "blanket",
+      "board",
+      "claims",
+      "delayed",
+      "depart",
+      "embarkation",
+      "itinerary",
+      "prohibited",
+      "valid"
+    ],
+    "passage": "When Ms. Tan has to go on business travel, she calls her favorite travel {{1}} He reminds her to make sure that she takes a {{2}} passport on her trip. Once her reservations have been made and confirmed, the travel agent will issue a ticket and an {{3}} Before leaving for the airport, she calls the airline to check if the flight is on time and has not been {{4}} At the airport, after checking in her suitcase at the check-in counter, since she is {{5}} from taking more than one piece of carry-on luggage onto the plane, Ms. Tan receives her {{6}} card. She will present this at the gate when it is time to {{7}} her flight. She is told to be at the gate 15 minutes before the flight is to {{8}} During the flight, the attendant may offer her a {{9}}, and she can even request a {{10}} if she is cold. The captain will make {{11}} during the flight to let the passengers know at what altitude they are flying, and when they may expect to arrive at their destination. Once the flight has landed, Ms. Tan disembarks and must go through customs after she {{12}} her baggage. After this, she will take a cab to the hotel where she is staying, so she can rest and prepare for her meeting the next day. She will also reconfirm her return flight a day or two before she leaves to return home.",
+    "answers": {
+      "1": "agent",
+      "2": "valid",
+      "3": "itinerary",
+      "4": "delayed",
+      "5": "prohibited",
+      "6": "embarkation",
+      "7": "board",
+      "8": "depart",
+      "9": "beverage",
+      "10": "blanket",
+      "11": "announcements",
+      "12": "claims"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/36/audio",
+      "photoUrl": "/images/lessons/lesson-36.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who is the man speaking with?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A pilot"
+            },
+            {
+              "letter": "B",
+              "text": "A waitress"
+            },
+            {
+              "letter": "C",
+              "text": "A travel agent"
+            },
+            {
+              "letter": "D",
+              "text": "A flight attendant"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman offer the man?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Something to eat"
+            },
+            {
+              "letter": "B",
+              "text": "Something to read"
+            },
+            {
+              "letter": "C",
+              "text": "Something to drink"
+            },
+            {
+              "letter": "D",
+              "text": "Something to listen to"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will they arrive?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In one hour"
+            },
+            {
+              "letter": "B",
+              "text": "in two hours"
+            },
+            {
+              "letter": "C",
+              "text": "In three hours"
+            },
+            {
+              "letter": "D",
+              "text": "In four hours. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What do passengers have to show the flight attendant?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "An embarkation card"
+            },
+            {
+              "letter": "B",
+              "text": "A passport"
+            },
+            {
+              "letter": "C",
+              "text": "A trip itinerary"
+            },
+            {
+              "letter": "D",
+              "text": "A boarding pass"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the flight leave?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "At 1:15"
+            },
+            {
+              "letter": "B",
+              "text": "In twenty minutes"
+            },
+            {
+              "letter": "C",
+              "text": "At nine o'clock"
+            },
+            {
+              "letter": "D",
+              "text": "In five minutes"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is not allowed before takeoff?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Talking on the phone"
+            },
+            {
+              "letter": "B",
+              "text": "Selling things"
+            },
+            {
+              "letter": "C",
+              "text": "Drinking"
+            },
+            {
+              "letter": "D",
+              "text": "Dining"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The passengers are waiting for an\nannouncement.\n(B) The travel agents are issuing the tickets.\n(C) The travelers are claiming their bags.\n(D) The flight crew is boarding the plane.\nPart 2: Question—Response\nNumber 2.\nWhen does the train depart?\nIn fifteen minutes.\n(B) From Gate fifteen.\n(C) In another part of the station.\nNumber 3.\nWill a meal be served during the flight?\n(A) Yes, I reserved your flight.\n(3) No, just beverages and a snack.\n(C) Their service is all right.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI Would you care for another beverage?\n[Mj Is there time? According to my itinerary, we should\nbe landing soon.\n[WI You must have missed the announcement. We've\nbeen delayed and won't be landing for another hour.\n[M] An hour? But I was supposed to be ready to board\nmy connecting flight by three o'clock. I'll never make it\non time. Now I'll have to change my whole itinerary.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWelcome to flight one fifteen. We will begin embarkation\nin five minutes. Please have a valid passport and ticket\nready to show the flight attendant as you board. The\nitinerary for our trip today includes a thirty-minute stop in\nChicago before we continue on to Los Angeles. We are\nscheduled for takeoff in twenty minutes, and since the\ncaptain has announced that he expects no delays in our\ntrip, we should be departing on time. Please remember\nthat once you are on board the plane, use of cell\nphones is prohibited until after we have taken off. We\nwill begin our beverage service soon after takeoff, and\nlunch will be served later on. Have a pleasant flight."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The desk clerk _____ the change in gate numbers at least an hour ago",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "announcement"
+            },
+            {
+              "letter": "B",
+              "text": "announcing"
+            },
+            {
+              "letter": "C",
+              "text": "announcer"
+            },
+            {
+              "letter": "D",
+              "text": "announced"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "When it's time to _____ the flight, an announcement will be made",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "boarded"
+            },
+            {
+              "letter": "B",
+              "text": "boarding"
+            },
+            {
+              "letter": "C",
+              "text": "board"
+            },
+            {
+              "letter": "D",
+              "text": "boarder"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "As soon as John _____ his luggage, he went outside to look for a taxi",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "claim"
+            },
+            {
+              "letter": "B",
+              "text": "claimed"
+            },
+            {
+              "letter": "C",
+              "text": "claimant"
+            },
+            {
+              "letter": "D",
+              "text": "claims"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The man had to _____ his travel plans because an emergency came up at work",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "delay"
+            },
+            {
+              "letter": "B",
+              "text": "delaying"
+            },
+            {
+              "letter": "C",
+              "text": "delayed"
+            },
+            {
+              "letter": "D",
+              "text": "delays"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The train's _____ was delayed because of a problem on the track",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "departed"
+            },
+            {
+              "letter": "B",
+              "text": "departure"
+            },
+            {
+              "letter": "C",
+              "text": "departs"
+            },
+            {
+              "letter": "D",
+              "text": "depart"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The airport applied a blanket rule that all passengers must be in possession of tickets in order to enter the waiting area",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "valid"
+            },
+            {
+              "letter": "B",
+              "text": "validity"
+            },
+            {
+              "letter": "C",
+              "text": "validate"
+            },
+            {
+              "letter": "D",
+              "text": "validation"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Information for Travelers\n* We make every effort to leave on time. To avoid 16 please pian to arrive at least one hour before your\nscheduled departure time. This is especially important because all passengers must pass through security control.\n* Scissors, nail clippers, and other sharp instruments _I_L on board. Leave these items at home or surrender them\nto the security officer in charge.\n* Each passenger is altowed two small carry-on bags. Check your excess luggage with the attendant. You can claim\nit at the end of your trip.\n* We request that passengers remain in the waiting area until the attendant _1_8_ the embarkation time. Please\ndon't attempt to board ahead of time.\n* Your comfort is our priority. Snack service is available on board. Please ask the attendant for pillows and blankets if\nyou require them.\nThank you for traveling with us. Have a safe and happy trip.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "delays"
+              },
+              {
+                "letter": "B",
+                "text": "delights"
+              },
+              {
+                "letter": "C",
+                "text": "deliveries"
+              },
+              {
+                "letter": "D",
+                "text": "delusions"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "prohibit"
+              },
+              {
+                "letter": "B",
+                "text": "prohibits"
+              },
+              {
+                "letter": "C",
+                "text": "are prohibited"
+              },
+              {
+                "letter": "D",
+                "text": "are prohibiting"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "announce"
+              },
+              {
+                "letter": "B",
+                "text": "announces"
+              },
+              {
+                "letter": "C",
+                "text": "will announce"
+              },
+              {
+                "letter": "D",
+                "text": "does announce"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "230 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following travel itinerary.\nBreezeway Travel Agency\nItinerary for: Edward Rochester\nApril 15 Depart New York City — P.M.\n•Solar Airlines flight 133\nArrive Seattle, WA — 12:15 P.M.\nHotel: Puget Inn\n1764 Capital Street\nSeattle, WA\nApril 18 Depart Seattle — 8:05 A.M.\nOOTrain # 10\n00 •Arrive Vancouver, Canada 1 1:20 A.M.\nHotel: Cas Town Hotel\n375 Alaska Avenue\nVancouver, Canada\nApril 20 Depart Vancouver . —11:30 P.M.\n•Solar Airlines flight 136\nApril 21 Arrive New York City — 5:10 A.M.\n0 Please arrive at airport at least one hour ahead of scheduled departure thne.\nPlane will begin boarding 2() minutes ahead of scheduled departure time.\nIt is prohibited to bring firearms, explosive devices, or sharp instruments on board any Solar Airlines flight.\nThere is no meal service on l)oard any Solar Airlines flight. Beverages will be available för sale.\nPlease arrive at train station 3() minutes before scheduled departure tirne.\nA passport is required for entry into Canada."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How many nights will Mr. Rochester stay at the Puget Inn?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "One"
+              },
+              {
+                "letter": "B",
+                "text": "Two"
+              },
+              {
+                "letter": "C",
+                "text": "Three"
+              },
+              {
+                "letter": "D",
+                "text": "Four"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What time can he get on the return flight to New York City?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "10:30"
+              },
+              {
+                "letter": "B",
+                "text": "11:10"
+              },
+              {
+                "letter": "C",
+                "text": "11:30"
+              },
+              {
+                "letter": "D",
+                "text": "5:10"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What can he buy during the flight?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A meal"
+              },
+              {
+                "letter": "B",
+                "text": "A drink"
+              },
+              {
+                "letter": "C",
+                "text": "A passport"
+              },
+              {
+                "letter": "D",
+                "text": "A train ticket"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word itinerary in line 2 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "bill"
+              },
+              {
+                "letter": "B",
+                "text": "ticket"
+              },
+              {
+                "letter": "C",
+                "text": "advice"
+              },
+              {
+                "letter": "D",
+                "text": "schedule"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word prohibited in line 20 is ctosest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "not encouraged"
+              },
+              {
+                "letter": "B",
+                "text": "uncommon"
+              },
+              {
+                "letter": "C",
+                "text": "permitted"
+              },
+              {
+                "letter": "D",
+                "text": "not allowed"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

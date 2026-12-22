@@ -1,0 +1,635 @@
+{
+  "lessonId": 3,
+  "title": "Warranties",
+  "audioUrl": "/api/exercises/lessons/3/audio",
+  "photoUrl": "/images/lessons/lesson-3.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "characteristics",
+      "consequences",
+      "consider",
+      "coverage",
+      "expire",
+      "frequently",
+      "implies",
+      "promise",
+      "protect",
+      "reputations",
+      "required",
+      "vary"
+    ],
+    "passage": "Warranties are a seller's {{1}} to stand behind its products. Most major purchases like computers or cars come with a warranty, as do smaller purchases, like stereos or other electronic housewares. Warranties are not {{2}} by law, but are {{3}} found on most products. If you are making a purchase, you should {{4}} the individual {{5}} of a warranty, as each can {{6}} in the amount of {{7}} it provides. At the minimum, warranties are required to promise that the product will do what it {{8}} that it will do; for example, that a blender will blend or a hair dryer wili dry hair. Most warranties are good for a fixed time, then they {{9}} You can {{10}} yourself by buying products from companies with good {{11}} and taking good care of your new purchase. There are {{12}} to not taking care of a product, as most warranties require that you use the product in a certain manner.",
+    "answers": {
+      "1": "promise",
+      "2": "required",
+      "3": "frequently",
+      "4": "consider",
+      "5": "characteristics",
+      "6": "vary",
+      "7": "coverage",
+      "8": "implies",
+      "9": "expire",
+      "10": "protect",
+      "11": "reputations",
+      "12": "consequences"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/3/audio",
+      "photoUrl": "/images/lessons/lesson-3.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How long is the basic warranty effective?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Thirty days"
+            },
+            {
+              "letter": "B",
+              "text": "Sixty days"
+            },
+            {
+              "letter": "C",
+              "text": "One year"
+            },
+            {
+              "letter": "D",
+              "text": "Two years"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What will happen if the woman uses an unapproved mechanic?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "There are no consequences"
+            },
+            {
+              "letter": "B",
+              "text": "The warranty is no longer effective"
+            },
+            {
+              "letter": "C",
+              "text": "Protection is decreased by 50%"
+            },
+            {
+              "letter": "D",
+              "text": "She will have full coverage"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman decide to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Take her car to an approved mechanic"
+            },
+            {
+              "letter": "B",
+              "text": "Buy the extended warranty"
+            },
+            {
+              "letter": "C",
+              "text": "Refuse the basic warranty"
+            },
+            {
+              "letter": "D",
+              "text": "Buy a different car. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the point of the talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Items under warranty must be fixed"
+            },
+            {
+              "letter": "B",
+              "text": "If an item is misused, the warranty may be invalidated"
+            },
+            {
+              "letter": "C",
+              "text": "Machines with unusual wear are difficult to repair"
+            },
+            {
+              "letter": "D",
+              "text": "Customers often don't understand warranties"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the audience for this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A factory repairperson"
+            },
+            {
+              "letter": "B",
+              "text": "A customer"
+            },
+            {
+              "letter": "C",
+              "text": "Someone who rents machines"
+            },
+            {
+              "letter": "D",
+              "text": "Buyers. the best response"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How can a customer receive money back for a defective product?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Follow the directions on the package"
+            },
+            {
+              "letter": "B",
+              "text": "Return it to the place of purchase"
+            },
+            {
+              "letter": "C",
+              "text": "Repackage it carefully"
+            },
+            {
+              "letter": "D",
+              "text": "Return it within 30 days"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) They're considering purchasing the bag.\n(B) They're protecting their dog.\n(C) They're covering the carpet.\n(D) They're checking the expiration date.\nPart 2: Question—Response\nNumber 2.\nWhen does the warranty expire?\n(A) I always check the warranty.\n(B) Three years from date of purchase\n(C) That's the implication.\nNumber 3.\nWhat are the consequences of not registering your\npurchase?\n(A) If you don't register, you won't receive any\nrecall notices.\n(B) Consequently, we quit the company.\n(C) Our company purchased more this year than\nlast.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI Your car comes with a basic one-year, thirtythousand-mile warranty, but you might want to consider\npurchasing a two-year, sixty-thousand-mile extended\nwarranty. Both guarantee full protection as long as you\nhave the car serviced by an approved mechanic.\n[WI What are the consequences if I choose not to use\nan approved mechanic?\n[MI The terms of the warranty require you to choose a\nmechanic from our approved list in order to be covered.\n[WI Then I'll use an approved mechanic for now, but I\nwont purchase the extended warranty. Then I can use\nmy own mechanic when the basic warranty expires.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWe frequently receive items that are still under warranty,\nbut we don't automatically repair them. Don't forget: a\nwarranty is only valid if the product has been used\naccording to the manufacturer's directions. Oftentimes a\nbuyer will drop a machine or use it for something other\nthan what it's intended for. Consequently, they're not\ncovered. A common characteristic of this type of retum\nis that it's cracked or smashed, or shows an unusual\npattem of wear. Remember, we promise our customers\nthat all our products will operate smoothly every time\nwhen handled according to the directions enclosed in\neach package. All defective products retumed within\nthirty days of purchase will get a complete refund.\nProducts returned after that time are sent to us for\nrepair."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The timing belt _____ shows signs of wear after about 180,000 miles",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "character"
+            },
+            {
+              "letter": "B",
+              "text": "characteristic"
+            },
+            {
+              "letter": "C",
+              "text": "characterize"
+            },
+            {
+              "letter": "D",
+              "text": "characteristically"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Jacques and Louisa will only _____ purchasing appliances that come with a money-back guarantee",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "consideration"
+            },
+            {
+              "letter": "B",
+              "text": "consider"
+            },
+            {
+              "letter": "C",
+              "text": "considering"
+            },
+            {
+              "letter": "D",
+              "text": "considerable"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If there is any _____ of the director's involvement, we need to follow up swiftly and thoroughly",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "imply"
+            },
+            {
+              "letter": "B",
+              "text": "implicit"
+            },
+            {
+              "letter": "C",
+              "text": "implicated"
+            },
+            {
+              "letter": "D",
+              "text": "implication"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The level of _____ implied by the warranty was misleading",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "protect"
+            },
+            {
+              "letter": "B",
+              "text": "protective"
+            },
+            {
+              "letter": "C",
+              "text": "protection"
+            },
+            {
+              "letter": "D",
+              "text": "protector"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It can be very helpful to consider the _____ of the manufacturer and the merchant when making a major purchase",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "reputation"
+            },
+            {
+              "letter": "B",
+              "text": "reputable"
+            },
+            {
+              "letter": "C",
+              "text": "reputing"
+            },
+            {
+              "letter": "D",
+              "text": "reputed"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If the appliance breaks down within two years of purchase, the manufacturer is _____ to send you a replacement at no charge",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "requiring"
+            },
+            {
+              "letter": "B",
+              "text": "requisite"
+            },
+            {
+              "letter": "C",
+              "text": "requirement"
+            },
+            {
+              "letter": "D",
+              "text": "required"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "One-Year Limited Warranty\nThis warranty _1@_ the purchaser from all malfunctions of the product due to defects in materials or workmanship.\nOnly the original purchaser of the product is covered. Resale of the product automatically invalidates this warranty.\nThis warranty 17 the manufacturer to repair any defective product or to refund the full purchase price to the purchaser, at the manufacturer's discretion. The manufacturer's liability does not exceed the purchase price of the product. This warranty does not imply that the purchaser has any rights in the case of a defective product beyond those\nstated herein. This warranty 18 one year from the date of purchase. A receipt or other proof of purchase is\nrequired in order to make claims under the terms of this warranty.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "protects"
+              },
+              {
+                "letter": "B",
+                "text": "protectors"
+              },
+              {
+                "letter": "C",
+                "text": "protection"
+              },
+              {
+                "letter": "D",
+                "text": "protective"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "require"
+              },
+              {
+                "letter": "B",
+                "text": "requires"
+              },
+              {
+                "letter": "C",
+                "text": "is requiring"
+              },
+              {
+                "letter": "D",
+                "text": "has required"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "should expire"
+              },
+              {
+                "letter": "B",
+                "text": "might expire"
+              },
+              {
+                "letter": "C",
+                "text": "will expire"
+              },
+              {
+                "letter": "D",
+                "text": "can expire"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "18 600 ESSENTIAL WORDS FOR THE TOE-IC TEST\nQuestions 19—23 refer to the following two letters.\nKitchen Electronics, Inc. November 1, 20—\nOctober 12, 20— Matthew Bodine\nCustomer Service Manager\nMrs. Sophie Bordeaux Kitchen Electronics, Inc.\n118 Montrose Street 194294 Honeywell Boulevard\nStoneybrook MI Victoria Springs, AL\nDear Mrs. Bordeaux, Dear Mr. Bodine,\nWe received the defective toaster which you returned I have received your letter offering to send me a\nto us asking for a full refund under the terms of the refurbished toaster in place of my defective one. I had\none-year warranty. Unfortunately, the warranty.' on the not realized that my warranty had already expired.\ntoaster expired a month ago. The terms of the war- After considering the matter, I have decided to accept\nranty do not cover your product once it has expired. the refurbished toaster. Your company has a good rep-\nConsequently, we will not be able to send you a utation, and I frequently use your products. In fact,\nrefund However, we will be able to send you a refurthis is the first time I have ever had a problem with\nbished toaster of the same model in exchange for the anything I have purchased from you. nrerefore, I am\ndefective one if you desire. Please let us how if such sure that the refurbished toaster will work as well as a\nan arrangement would be satisfactory to you. brand new one. However, I would like to be assured\nthat the refurbished toaster will be protected by a\nPlease don't hesitate to contact me if you have any warranty the same as a new toaster would be. If this is\nquestions. We appreciate your business. the case, then please send me the toaster as soon as\npossible. Thank you.\nSincerely,\nSincerely,\nMatthew Bodine gudeau\nChlstomer Service Manager Sophie Bordeaux"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did the customer return the toaster?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It doesn't work"
+              },
+              {
+                "letter": "B",
+                "text": "It was too expensive"
+              },
+              {
+                "letter": "C",
+                "text": "She wants a brand new one"
+              },
+              {
+                "letter": "D",
+                "text": "She prefers a different model"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When did she purchase the toaster?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A month ago"
+              },
+              {
+                "letter": "B",
+                "text": "Last October"
+              },
+              {
+                "letter": "C",
+                "text": "Exactly one year ago"
+              },
+              {
+                "letter": "D",
+                "text": "A little over a year ago"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What will she get in place of the returned toaster?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Nothing"
+              },
+              {
+                "letter": "B",
+                "text": "A refund"
+              },
+              {
+                "letter": "C",
+                "text": "A brand new toaster"
+              },
+              {
+                "letter": "D",
+                "text": "A different, repaired toaster"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word considering in line 4 of the second letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "reading about"
+              },
+              {
+                "letter": "B",
+                "text": "thinking about"
+              },
+              {
+                "letter": "C",
+                "text": "talking about"
+              },
+              {
+                "letter": "D",
+                "text": "worrying about"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word frequently in line 6 of the second letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "often"
+              },
+              {
+                "letter": "B",
+                "text": "rarely"
+              },
+              {
+                "letter": "C",
+                "text": "never"
+              },
+              {
+                "letter": "D",
+                "text": "occasionally"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "lessonId": 50,
+  "title": "Pharmacy",
+  "audioUrl": "/api/exercises/lessons/50/audio",
+  "photoUrl": "/images/lessons/lesson-50.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "consulting",
+      "control",
+      "convenient",
+      "detection",
+      "factors",
+      "interactions",
+      "limit",
+      "monitor",
+      "potential",
+      "samples",
+      "sense",
+      "volunteers"
+    ],
+    "passage": "Yoko is having trouble with seasonal allergies this fall. After {{1}} with her doctor, they decide she should take medication on a regular basis to {{2}} her symptoms. Her doctor recommends the medication he thinks will work best and offers her a handful of {{3}} at no charge. For her long-term needs, Yoko will need to have a prescription filled. Her doctor {{4}} to call the pharmacy Yoko uses to order a supply, which will {{5}} the time she spends waiting for the prescription to be filled. Yoko is new in town and does not know which pharmacy she wants to use. She knows that there is a drugstore near her apartment and one near where she works, but does not remember the operating hours for either. Yoko knows that {{6}} hours and location are important {{7}} in selecting a pharmacy. Although she can fill different prescriptions at different drugstores, it makes more {{8}} to Yoko to fill all of her medications at one location. Occasionally, some drugs will have harmful {{9}} Usually, your doctor will prevent a drug interaction problem before it starts. But, if you see more than one doctor, it is hard to {{10}} BLANK the various medications you are taking. Having all your prescriptions filled at one location increases the chances that the pharmacist will detect a {{11}} drug interaction problem. This timely {{12}} can save your life.",
+    "answers": {
+      "1": "consulting",
+      "2": "control",
+      "3": "samples",
+      "4": "volunteers",
+      "5": "limit",
+      "6": "convenient",
+      "7": "factors",
+      "8": "sense",
+      "9": "interactions",
+      "10": "monitor",
+      "11": "potential",
+      "12": "detection"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/50/audio",
+      "photoUrl": "/images/lessons/lesson-50.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who is the man talking to?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A doctor"
+            },
+            {
+              "letter": "B",
+              "text": "A pharmacist"
+            },
+            {
+              "letter": "C",
+              "text": "His wife"
+            },
+            {
+              "letter": "D",
+              "text": "His friend"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the man's problem?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Headache"
+            },
+            {
+              "letter": "B",
+              "text": "Backache"
+            },
+            {
+              "letter": "C",
+              "text": "Broken hand"
+            },
+            {
+              "letter": "D",
+              "text": "Broken nose"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the man fill the prescription?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Today"
+            },
+            {
+              "letter": "B",
+              "text": "Within two days"
+            },
+            {
+              "letter": "C",
+              "text": "On the way to work"
+            },
+            {
+              "letter": "D",
+              "text": "After trying the samples. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is a possible side effect of the medication?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Sleepiness"
+            },
+            {
+              "letter": "B",
+              "text": "Stomachaches"
+            },
+            {
+              "letter": "C",
+              "text": "Fatigue"
+            },
+            {
+              "letter": "D",
+              "text": "Headaches"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How often should the patient take the medication?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Once a day"
+            },
+            {
+              "letter": "B",
+              "text": "Two times a day"
+            },
+            {
+              "letter": "C",
+              "text": "Three times a day"
+            },
+            {
+              "letter": "D",
+              "text": "Four times a day"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Why should the patient call the doctor in a few days?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To request more days off work"
+            },
+            {
+              "letter": "B",
+              "text": "To report how the medication is working"
+            },
+            {
+              "letter": "C",
+              "text": "To get pills for his headaches"
+            },
+            {
+              "letter": "D",
+              "text": "To ask for more samples"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The consultant is greeting the doctor.\n(B) The volunteers are cleaning the shelves.\nThe pharmacist is checking the samples.\n(D) The patient is limiting his activity.\nPart 2: Question—Response\nNumber 2.\nIs there a limited number of refills I can have on this\nprescription?\n(A) Yes, I can fill it before three o'clock.\n(B) Yes, you can have this prescription.\n(C) Yes, you only get two.\nNumber 3.\nWhat are the potential side effects of this medication?\n(A) It's one of the most effective medications I Ve\nseen.\n(B) It can cause sleepiness in some people.\n(C) No, it isn't essential.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI These pills should control your backache. You\nshould detect improvement within two days.\n[M] But my wife used a different medication for her back\npain, and it really worked for her.\n[WI Just because a certain pill worked for a relative or\nfriend doesn't mean it'll work for you. Everybody is\ndifferent, and there are different factors that determine\nhow a medication will work. I can't just hand out the\nsame pills to everyone.\n[M] No, I guess that wouldn't make sense. 0K, I'll try\nthese samples, and if they work, I'll go ahead and fill the\nprescription you wrote.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThe medication I'd like to prescribe for you is one of the\nmost effective drugs for controlling sleeping problems\nand should also help alleviate your headaches. It's very\nconvenient to use. You just take it once a day, about\nthirty minutes before you go to bed. I'll give you a few\nfree samples to try out. Call me in four or five days to let\nme know how it's working. But I'm sure you'll be happy\nwith it and want to fill the prescription. The only potential\nside effect it has is stomachaches, and it shouldn't have\nany interactions with your other medications. There's\nalso no limit to the length of time you can use it. You\ncan just keep on taking it as tong as you feel a need."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Would you please schedule the patient for a medical _____ tomorrow afternoon?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "consult"
+            },
+            {
+              "letter": "B",
+              "text": "consultation"
+            },
+            {
+              "letter": "C",
+              "text": "consulting"
+            },
+            {
+              "letter": "D",
+              "text": "consultative"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Your prescription will be ready in an hour, if that's for you",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "conveniences"
+            },
+            {
+              "letter": "B",
+              "text": "conveniently"
+            },
+            {
+              "letter": "C",
+              "text": "convenience"
+            },
+            {
+              "letter": "D",
+              "text": "convenient"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The procedure _____ a slight problem, but the doctor assured us not to be alarmed",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "detected"
+            },
+            {
+              "letter": "B",
+              "text": "detect"
+            },
+            {
+              "letter": "C",
+              "text": "detection"
+            },
+            {
+              "letter": "D",
+              "text": "detectable"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "My doctor has decided to _____ the amount of medication I am taking",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "limit"
+            },
+            {
+              "letter": "B",
+              "text": "limited"
+            },
+            {
+              "letter": "C",
+              "text": "limiting"
+            },
+            {
+              "letter": "D",
+              "text": "limits"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Inform the pharmacist of any other medications you are taking to avoid any _____ drug interactions",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "potentially"
+            },
+            {
+              "letter": "B",
+              "text": "potential"
+            },
+            {
+              "letter": "C",
+              "text": "potentiality"
+            },
+            {
+              "letter": "D",
+              "text": "potency"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We desperately need _____ to help at the free clinic next month",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "voluntary"
+            },
+            {
+              "letter": "B",
+              "text": "volunteer"
+            },
+            {
+              "letter": "C",
+              "text": "volunteers"
+            },
+            {
+              "letter": "D",
+              "text": "volunteerism"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Cloverdale Pharmacy\nThe neighborhood pharmacy that you can rely onl\nCloverdale is open 24 hours a day, seven days a week. Unlike other pharmacies with limited schedules, we're open\nall the time. You can rely on us in an emergency at any time of day. And, our schedule makes it _lß— for busy\nworking people to fill prescriptions after work or on weekends.\nYou're always safe with us! When you fill a prescription at Cloverdale, we keep a careful record. This way, we can\neasily —1.7— the medications you are taking and inform you of any potentially harmful interactions.\nDo you need help selecting over-the-counter medications? Our pharmacists are available to 18 with you and help\nyou choose the medications that suit your needs.\nCloverdale Pharmacy. We're here to serve you.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "convenient"
+              },
+              {
+                "letter": "B",
+                "text": "convenience"
+              },
+              {
+                "letter": "C",
+                "text": "conveniently"
+              },
+              {
+                "letter": "D",
+                "text": "convention"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "are monitored"
+              },
+              {
+                "letter": "B",
+                "text": "be monitored"
+              },
+              {
+                "letter": "C",
+                "text": "to monitor"
+              },
+              {
+                "letter": "D",
+                "text": "monitor"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "conduct"
+              },
+              {
+                "letter": "B",
+                "text": "consult"
+              },
+              {
+                "letter": "C",
+                "text": "construct"
+              },
+              {
+                "letter": "D",
+                "text": "conjunct"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "318 600 ESSENTIAL WORDS FOR THE TOEiC TEST\nQuestions 19—23 refer to the following article.\nMany people don't realize that their pharmacist is an important member of\ntheir health care team. If you always fill you prescriptions at the same pharmacy, then you will have a pharmacist who is familiar with your medical\nissues and can detect any possible problems with your medications. In fact,\nit is a good idea to volunteer information about medications you are already\ntaking when you visit a new pharmacist. Then, she can add this information\nto your records and have a complete file of information. She can monitor the\ndrugs you are taking and let you know of any potential interactions or harmful side effects.\nIf cost is an issue for you, your pharmacist can help. Ask her if there are any\nless expensive brands of your medication available. Or, you can request that\nshe fill only half the prescription, to gve you a chance to ty out the medicaüon before paying for the entire amount. You can also ask your doctor for\na few free samples. Once you have ascertained that the prescribed medication is working for you, you can go ahead and ask your pharmacist to fill the\nprescription for you, When you pick up your prescription, don't forget to ask\nthe pharrnacist to explain to you how to take it if you have any doubts. She\ncan also supply you with written instructions.\nYour pharmacist can provide you with important support, but there is a limit\nto what she can do. If you suspect that you have a problem that requires\nmedical attention, you should always consult your doctor right away."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the purpose of this article?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "To explain the role of a pharmacist"
+              },
+              {
+                "letter": "B",
+                "text": "To help select medications"
+              },
+              {
+                "letter": "C",
+                "text": "To give instructions on taking medications"
+              },
+              {
+                "letter": "D",
+                "text": "To advertise a particular pharmacy"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What can you ask your pharmacist to do?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Recommend a good doctor"
+              },
+              {
+                "letter": "B",
+                "text": "Suggest different brands"
+              },
+              {
+                "letter": "C",
+                "text": "Write a prescription"
+              },
+              {
+                "letter": "D",
+                "text": "Give you medical attention"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What should you ask for when you pick up your prescription?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A cheaper brand"
+              },
+              {
+                "letter": "B",
+                "text": "Some free samples"
+              },
+              {
+                "letter": "C",
+                "text": "Instructions"
+              },
+              {
+                "letter": "D",
+                "text": "A discount"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word detect in line 4 is ctosest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "repair"
+              },
+              {
+                "letter": "B",
+                "text": "create"
+              },
+              {
+                "letter": "C",
+                "text": "inform"
+              },
+              {
+                "letter": "D",
+                "text": "discover"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word potential in line 8 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "common"
+              },
+              {
+                "letter": "B",
+                "text": "interesting"
+              },
+              {
+                "letter": "C",
+                "text": "dangerous"
+              },
+              {
+                "letter": "D",
+                "text": "possible"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

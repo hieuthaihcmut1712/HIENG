@@ -1,0 +1,635 @@
+{
+  "lessonId": 12,
+  "title": "Applying and Interviewing",
+  "audioUrl": "/api/exercises/lessons/12/audio",
+  "photoUrl": "/images/lessons/lesson-12.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "abilities",
+      "apply",
+      "are ready for",
+      "backgrounds",
+      "called in",
+      "confidence",
+      "constantly",
+      "experts",
+      "follow up",
+      "hesitant",
+      "present",
+      "weaknesses"
+    ],
+    "passage": "are ready for confidence follow up weaknesses\n\nHow many times in your life will you search for a new job? The {{1}} say probably more times than you think! Some people find the job search time-consuming and hard on their self- {{2}}. The best job hunters are those who never stop looking and dont dwell on their {{3}} They network {{4}} at meetings, at social gatherings, and with people they meet on the street. They {{5}} periodically with contacts and acquaintances to keep up with new developments. Good job hunters assess their {{6}} all the time. Before they even {{7}} for a position, they have researched the field and the specific companies they are interested in. They Imow where they could fit into the company and they tailor their résumés for each position. They try to show how their {{8}} match the job opening. Therefore, when they are {{9}} for an interview, they're prepared. They {{10}} anything} At the interview, these job hunters know that they must {{11}} themselves in the best way possible. This is their opportunity to shine. It is also their opportunity to see if this is truly the job that they want. If either party is {{12}} at the interview, it may be a sign that it isnt a good fit.",
+    "answers": {
+      "1": "experts",
+      "2": "confidence",
+      "3": "weaknesses",
+      "4": "constantly",
+      "5": "follow up",
+      "6": "abilities",
+      "7": "apply",
+      "8": "backgrounds",
+      "9": "called in",
+      "10": "are ready for",
+      "11": "present",
+      "12": "hesitant"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/12/audio",
+      "photoUrl": "/images/lessons/lesson-12.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What do people think about the woman now?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She has no confidence"
+            },
+            {
+              "letter": "B",
+              "text": "She is an expert"
+            },
+            {
+              "letter": "C",
+              "text": "She is a beginner at networking"
+            },
+            {
+              "letter": "D",
+              "text": "Her computer skills are weak"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What was the woman hesitant to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Apply for a job"
+            },
+            {
+              "letter": "B",
+              "text": "Use a computer"
+            },
+            {
+              "letter": "C",
+              "text": "Give a presentation"
+            },
+            {
+              "letter": "D",
+              "text": "Go to a job interview"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man want the woman to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Help him with a workshop"
+            },
+            {
+              "letter": "B",
+              "text": "Speak at a conference"
+            },
+            {
+              "letter": "C",
+              "text": "Give him some change"
+            },
+            {
+              "letter": "D",
+              "text": "Hire him. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who would call in to this hotline?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "An expert in Salvo's product line"
+            },
+            {
+              "letter": "B",
+              "text": "An employer"
+            },
+            {
+              "letter": "C",
+              "text": "A human resources presenter"
+            },
+            {
+              "letter": "D",
+              "text": "A job seeker"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the purpose of this recording?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To inform callers about Salvo"
+            },
+            {
+              "letter": "B",
+              "text": "To explain to callers what they can do"
+            },
+            {
+              "letter": "C",
+              "text": "To present the company's philosophy"
+            },
+            {
+              "letter": "D",
+              "text": "To give background information about a product problem"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What kind of people is Salvo currently looking for?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Fashion designers"
+            },
+            {
+              "letter": "B",
+              "text": "Foreign language speakers"
+            },
+            {
+              "letter": "C",
+              "text": "Human resource experts"
+            },
+            {
+              "letter": "D",
+              "text": "Software users"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked Number 1 .\nThe applicant is called in for an interview.\n(B) The expert is putting on his coat.\n(C) The sick cat is hiding its weakness.\n(D) The room is ready for a party.\nPart 2: Question—Response\nNumber 2.\nCan I mail in this application?\n(A) Yes, the address is on the last page.\n(B) It's not applicable.\n(C) It doesn't apply here.\nNumber 3.\nAre you ready for the written test?\n(A) The test is administered by computer.\n(B) My score was sent in the mail.\n(C) Not quite, I don't have a pencil.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI Do you remember the first time I applied for a job? I\nhad absolutely no confidence in myself.\n[MI And look where you are now—a widely respected\nexpert in the field of computer networks.\n[WI Isn't it interesting how we change and grow. I was\nhesitant to go on my first job interview because I didnt\nthink I could present myself well. I was sure no one\nwould hire me.\n[MI And now you're asked to speak at conferences all\nover the country. In fact, I'd like to ask you.to help me\nout with planning a workshop I have to give next week.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThank you for calling .the Salvo Human Resources\nDepartment Job Hotline.\nSalvo is currently looking to hire people with a\nbackground in Asian Languages as well as software\ndesign. To hear about this special opportunity, press\none. To listen to job descriptions for all of our current job\nopenings, press two. To request an application, press\nthree. To follow up on your application status, press four.\nTo learn the location of a Salvo Employment\nPresentation in a city near you, press five. Please have\na pen and paper by the phone and be ready to record\nthe relevant information."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "So many well-qualified people _____ for the position that we won't be able to make a decision for several weeks",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "appty"
+            },
+            {
+              "letter": "B",
+              "text": "application"
+            },
+            {
+              "letter": "C",
+              "text": "applicant"
+            },
+            {
+              "letter": "D",
+              "text": "applied"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "As the interview continued, the applicant's began to decline",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "confidently"
+            },
+            {
+              "letter": "B",
+              "text": "confident"
+            },
+            {
+              "letter": "C",
+              "text": "confidence"
+            },
+            {
+              "letter": "D",
+              "text": "confidential"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The applicant's unique _____ enabled her to have almost any job that she wanted",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "expertise"
+            },
+            {
+              "letter": "B",
+              "text": "experts"
+            },
+            {
+              "letter": "C",
+              "text": "expertly"
+            },
+            {
+              "letter": "D",
+              "text": "expert"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "She spoke without _____ expressing selfconfidence and projecting that she had a firm handle on the information",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "hesitant"
+            },
+            {
+              "letter": "B",
+              "text": "hesitate"
+            },
+            {
+              "letter": "C",
+              "text": "hesitatingly"
+            },
+            {
+              "letter": "D",
+              "text": "hesitation"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "During an interview, it is important to your weaknesses in a way that shows you are working to improve them",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "presentation"
+            },
+            {
+              "letter": "B",
+              "text": "present"
+            },
+            {
+              "letter": "C",
+              "text": "presentable"
+            },
+            {
+              "letter": "D",
+              "text": "presenting"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Her handshake had always felt like a dead fish and it was taken as a sign of a _____ character",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "weak"
+            },
+            {
+              "letter": "B",
+              "text": "weakly"
+            },
+            {
+              "letter": "C",
+              "text": "weakness"
+            },
+            {
+              "letter": "D",
+              "text": "weakening"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "When you go on a job interview, the most important thing to remember is to present yourself well. Before you go,\nprepare yourself by dressing neatly and professionally. When you arrive, enter the interview room —16—. Look the\ninterviewer in the eye when you shake hands. When you talk about yourself, do not be shy about your abilities. You\nare there to prove that you can do the job. Explain your work and educational background briefly and discuss the skills\nyou have developed through experience. _1Z_to point out areas in which you have expertise. The worst thing you\ncan do is discuss your experience weakly. Remember, if you believe in yourself, other people will, too. Don't forget to\n—IL the interview with a thank-you note before a week has passed.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "confident"
+              },
+              {
+                "letter": "B",
+                "text": "confidently"
+              },
+              {
+                "letter": "C",
+                "text": "confide"
+              },
+              {
+                "letter": "D",
+                "text": "confidence"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "No hesitation"
+              },
+              {
+                "letter": "B",
+                "text": "Not hesitating"
+              },
+              {
+                "letter": "C",
+                "text": "Don't hesitate"
+              },
+              {
+                "letter": "D",
+                "text": "Doesn't hesitate"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "call in"
+              },
+              {
+                "letter": "B",
+                "text": "apply to"
+              },
+              {
+                "letter": "C",
+                "text": "be ready for"
+              },
+              {
+                "letter": "D",
+                "text": "follow up"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "76 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following letter.\nMadlda Moreno,\nHuman Resources Director\nMilestone Marketing, Inc.\n1476 Honeycutt Avenue\nRiverdale\nDear Ms. Moreno,\nI am writing in response to your ad in last Sundays newspaper. I am interested in applying for\nthe marketing research assistant position. I have the background and abilities you are looking\nfor. I have recently graduated from a four-year university program with a degree in Marketing.\nMy work experience includes three months working as an intern for a local marketing firm,\nso I have on-the-job marketing in addiåon to my university training. I have also\nworked for the past two years as a part-time office manager while going to school. My experience at this job allowed me to develop important managerial and organizational sldlls.\nI currently live in Deerfield but am interested in relocating to Riverdale. I will be visiting\nRiverdale during the first week of next month and am ready to come in for an interview any\ntime during that week\nI am enclosing my résumé and three letters of reference. Please don't hesitate to contact me\nif you have any questions or need further information. I believe I am a good match for your\ncompany, and I am confident that I can do the job. I look forward to hearing from you.\nSincerely,\nSamuel Rutherford"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What kind of job is Mr. Rutherford looking for?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Office manager"
+              },
+              {
+                "letter": "B",
+                "text": "Human resources director"
+              },
+              {
+                "letter": "C",
+                "text": "Marketing research assistant"
+              },
+              {
+                "letter": "D",
+                "text": "Newspaper reporter"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When does he want to have an interview?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Sunday"
+              },
+              {
+                "letter": "B",
+                "text": "Next week"
+              },
+              {
+                "letter": "C",
+                "text": "Next month"
+              },
+              {
+                "letter": "D",
+                "text": "In three months"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does he include with this letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A copy of his university degree"
+              },
+              {
+                "letter": "B",
+                "text": "Three reference books"
+              },
+              {
+                "letter": "C",
+                "text": "A job description"
+              },
+              {
+                "letter": "D",
+                "text": "His résumé"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word background in tine 2 is closest jn meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "experience"
+              },
+              {
+                "letter": "B",
+                "text": "location"
+              },
+              {
+                "letter": "C",
+                "text": "position"
+              },
+              {
+                "letter": "D",
+                "text": "age"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word confident in line 13 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "afraid"
+              },
+              {
+                "letter": "B",
+                "text": "lucky"
+              },
+              {
+                "letter": "C",
+                "text": "glad"
+              },
+              {
+                "letter": "D",
+                "text": "sure"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

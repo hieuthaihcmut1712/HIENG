@@ -1,0 +1,635 @@
+{
+  "lessonId": 43,
+  "title": "Music",
+  "audioUrl": "/api/exercises/lessons/43/audio",
+  "photoUrl": "/images/lessons/lesson-43.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "available",
+      "broad",
+      "category",
+      "disparate",
+      "divided",
+      "favorite",
+      "instinctive",
+      "prefer",
+      "reason",
+      "relax",
+      "taste",
+      "urge"
+    ],
+    "passage": "Everyone loves music, it seems. And there's little {{1}} to wonder why. There is so much music {{2}} from which to choose, and there is a {{3}} of music to appeal to every {{4}} The major groups of music are {{5}} broadly into classical, popular, and jazz. Within these {{6}} groups are many other subcategories. For example, such {{7}} types of music as movie sound tracks, rhythm and blues, rock, and rap all fit within the category of popular music. The {{8}} to make and enjoy music may be {{9}} Even small children will {{10}} certain kinds of music. Another reason that music is so popular is the variety of settings in which one can enjoy his or her {{11}} kind of music. You can go to a church to hear great religious music, or to a concert hall to hear a well-known classical symphony. On another night, you might go to a small club to listen to an up-and-coming jazz group while you enjoy a drink. A few nights later, you might go with some friends to join thousands of other people in a stadium to hear your favorite rock band play in your city on a world tour. And, back at your house or apartment, you can {{12}} while you put in a tape or CD and listen to your favorite artists again and again in your own home.",
+    "answers": {
+      "1": "reason",
+      "2": "available",
+      "3": "category",
+      "4": "taste",
+      "5": "divided",
+      "6": "broad",
+      "7": "disparate",
+      "8": "urge",
+      "9": "instinctive",
+      "10": "prefer",
+      "11": "favorite",
+      "12": "relax"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/43/audio",
+      "photoUrl": "/images/lessons/lesson-43.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man say about the music at the store?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It matches his tastes"
+            },
+            {
+              "letter": "B",
+              "text": "It is boring"
+            },
+            {
+              "letter": "C",
+              "text": "It sounds pretty"
+            },
+            {
+              "letter": "D",
+              "text": "It is interesting"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why does the man want to buy a CD?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "For relaxation"
+            },
+            {
+              "letter": "B",
+              "text": "For school"
+            },
+            {
+              "letter": "C",
+              "text": "For a present"
+            },
+            {
+              "letter": "D",
+              "text": "For a dance party"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman suggest that the man do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Go to another store"
+            },
+            {
+              "letter": "B",
+              "text": "Take a music class"
+            },
+            {
+              "letter": "C",
+              "text": "Listen to the radio"
+            },
+            {
+              "letter": "D",
+              "text": "Improve his taste. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the class about?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The history of music"
+            },
+            {
+              "letter": "B",
+              "text": "Playing musical instruments"
+            },
+            {
+              "letter": "C",
+              "text": "Music appreciation"
+            },
+            {
+              "letter": "D",
+              "text": "Reading music"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What does the speaker urge the listeners to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Buy the text right away"
+            },
+            {
+              "letter": "B",
+              "text": "Try a musical instrument"
+            },
+            {
+              "letter": "C",
+              "text": "Take a test"
+            },
+            {
+              "letter": "D",
+              "text": "Start listening to music every day"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How much will students pay for concert tickets?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "$3"
+            },
+            {
+              "letter": "B",
+              "text": "$13"
+            },
+            {
+              "letter": "C",
+              "text": "$25"
+            },
+            {
+              "letter": "D",
+              "text": "$30"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The critic is tasting the new dish.\n(B) The fans are urging the team to win.\n(C) The nurse is recommending relaxation.\n(D) The orchestra is playing the conductor's\nfavorite music.\nPart 2: Question—Response\nNumber 2.\nIs there a reason that you don't like opera?\n(A) Yes, I find it really boring.\n(B) The opera season begins in December.\n(C) No, I dont.\nNumber 3.\nWhat are your musical preferences?\n(A) The musical instruments are in the next room.\n(B) The library has a good reference collection.\n(C) I like jazz and classical music.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] I looked for the music I favor at the store, but they\nwere out of stock. Everything available was pretty\nuninteresting. With all the disparate music out there, I\ncan't believe that all they had was the same old boring\nstuff.\n[W] I guess your tastes just don't match those of the\nmajority of the people. That must be why you never\nlisten to the radio.\n[M] You're right. But, look, I really need to get a CD\ntoday. It's for a birthday present for a classmate and the\nparty's tonight.\n[W] Relax. I know another music store downtown that\nyou can go to. They have a broad range of music there.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWelcome to the Music Appreciation class. i know you\nare all here to broaden your tastes in music and to\ndiscover which types of music you prefer most. We'll do\nthat by looking at several categories of music and\ndisparate composers' styles. We'll also look at the\ndevelopment of musical instruments .throughout history.\nThe textbook for this class is available at the college\nbookstore, and I urge you to buy it and start reading it\nright away. At the end of the semester, we'll have the\nopportunity to attend a concert of the City Symphony\nOrchestra. Unfortunately, I am not able to obtain free\ntickets for you, but I can get them at a twenty-five\npercent discount so you'll only have to pay thirty dollars\neach. Please let me know before you leave class today\nwhether or not you are interested in this opportunity."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "My friends have urged me to _____ my tastes to include more classical music",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "broad"
+            },
+            {
+              "letter": "B",
+              "text": "broadly"
+            },
+            {
+              "letter": "C",
+              "text": "broaden"
+            },
+            {
+              "letter": "D",
+              "text": "broadened"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I don't know how to _____ my taste in music",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "categorize"
+            },
+            {
+              "letter": "B",
+              "text": "categories"
+            },
+            {
+              "letter": "C",
+              "text": "categorical"
+            },
+            {
+              "letter": "D",
+              "text": "categorically"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The string quartet received a _____ comparison to the best of the genre",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "favor"
+            },
+            {
+              "letter": "B",
+              "text": "favoritism"
+            },
+            {
+              "letter": "C",
+              "text": "favorably"
+            },
+            {
+              "letter": "D",
+              "text": "favorable"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The symphony members _____ to travel abroad only once a year",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "prefer"
+            },
+            {
+              "letter": "B",
+              "text": "preferable"
+            },
+            {
+              "letter": "C",
+              "text": "preference"
+            },
+            {
+              "letter": "D",
+              "text": "preferential"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After a hard day at work, we like to _____ to soothing music",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "relaxation"
+            },
+            {
+              "letter": "B",
+              "text": "relaxes"
+            },
+            {
+              "letter": "C",
+              "text": "relaxing"
+            },
+            {
+              "letter": "D",
+              "text": "relax"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Sometimes I get an _____ to team how to play a musical instrument",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "urgent"
+            },
+            {
+              "letter": "B",
+              "text": "urge"
+            },
+            {
+              "letter": "C",
+              "text": "urges"
+            },
+            {
+              "letter": "D",
+              "text": "urgently"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Music Library\nUser's Guide\nThe library's music collection is ______(16)______ into the following categories: classical, jazz, musicals, rock, folk, and\ninternational. The map below shows where each category is located. To find out if a particular CD is currently\n17 , please use the computers up front to check the catalog. If you remove a CD from the shelf, we 18 you\nnot to attempt to replace it yourself. Please give it to a librarian who will reshelf it properly. CDs can be enjoyed in the\nadjacent listening room. Patrons who prefer to enjoy the CDs at home may use their library card to check out up to\nfive CDs at a time for a period of two weeks. If you need help for any reason, please ask the librarian on duty.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "divide"
+              },
+              {
+                "letter": "B",
+                "text": "divides"
+              },
+              {
+                "letter": "C",
+                "text": "divided"
+              },
+              {
+                "letter": "D",
+                "text": "dividing"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "avowal"
+              },
+              {
+                "letter": "B",
+                "text": "avuncular"
+              },
+              {
+                "letter": "C",
+                "text": "avoidable"
+              },
+              {
+                "letter": "D",
+                "text": "available"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "urge"
+              },
+              {
+                "letter": "B",
+                "text": "urgent"
+              },
+              {
+                "letter": "C",
+                "text": "unguent"
+              },
+              {
+                "letter": "D",
+                "text": "urgently"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "274 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following review and e-mail message.\nPolly Andrews\nWe were fortunate to have internationally\nFrom: Gus Hall\nacclaimed violinist Maria Rogoff play at\nSubject: Concert\nSynphony Ilall last Saturday night. Ms. Rogoff\nappears to have been born with a musical instinct.\nHi Polly,\nShe plaved her violin quite naturally. •as if it were\nan old friend. 'l'he selection of pieces she played\nDid you see the review of Maria Rogoff's concert in the\nwas superb. She favored lively, interesting pieces\nSunday paper? Can you believe they gave her such a good\nthat kept the audience during the\nreview? I didn't agree at all with what the reviewer said\nentire perfbrmance. All in all, it was a thoroughly\nabout her selection of pieces. In fact, I thought quite the\nenjoyable and relaxing evening. Music lovers\nopposite. And she Inade several mistakes in her playing, Did\neverywhere are urged to hear Ms. Rogoff play\nyou notice? Oh, well. I prefer cello music anyhow. It is\nanytilne there is an opportunity.\nrnuch Inore to my taste. Maybe thaé; the real reason I (lidenjoy the concert. By the way, there is another concert\nthis Friday. A pianist will be playing at Symphony Hall. Do\nyou want to go? I ani pretty sure there are still tickets available. I think there is a performance on Thursday, too, but I\nhave a meeting that night. Let know if you can make it,\nand I'll order the tickets.\nGus"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When was Maria Rogoff's concert?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Thursday"
+              },
+              {
+                "letter": "B",
+                "text": "Friday"
+              },
+              {
+                "letter": "C",
+                "text": "Saturday"
+              },
+              {
+                "letter": "D",
+                "text": "Sunday"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is Gus's opinion of the music at the concert?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It was lively"
+              },
+              {
+                "letter": "B",
+                "text": "It was boring"
+              },
+              {
+                "letter": "C",
+                "text": "tt was relaxing"
+              },
+              {
+                "letter": "D",
+                "text": "It was enthralling"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What instrument does Gus prefer?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Viola"
+              },
+              {
+                "letter": "B",
+                "text": "Cello"
+              },
+              {
+                "letter": "C",
+                "text": "Violin"
+              },
+              {
+                "letter": "D",
+                "text": "Piano"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word instinct in line 4 of the review is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "preference"
+              },
+              {
+                "letter": "B",
+                "text": "knowledge"
+              },
+              {
+                "letter": "C",
+                "text": "parentage"
+              },
+              {
+                "letter": "D",
+                "text": "nature"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word relaxing in line 10 of the review is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "fun"
+              },
+              {
+                "letter": "B",
+                "text": "exciting"
+              },
+              {
+                "letter": "C",
+                "text": "peaceful"
+              },
+              {
+                "letter": "D",
+                "text": "educational"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

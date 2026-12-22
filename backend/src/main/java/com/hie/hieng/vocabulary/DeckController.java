@@ -1,5 +1,6 @@
 package com.hie.hieng.vocabulary;
 
+import com.hie.hieng.auth.AuthService;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -32,15 +33,18 @@ public class DeckController {
 	private final DeckRepository deckRepository;
 	private final WordRepository wordRepository;
 	private final JdbcTemplate jdbcTemplate;
+	private final AuthService authService;
 
 	public DeckController(
 		DeckRepository deckRepository,
 		WordRepository wordRepository,
-		JdbcTemplate jdbcTemplate
+		JdbcTemplate jdbcTemplate,
+		AuthService authService
 	) {
 		this.deckRepository = deckRepository;
 		this.wordRepository = wordRepository;
 		this.jdbcTemplate = jdbcTemplate;
+		this.authService = authService;
 	}
 
 	public record ModeProgress(
@@ -236,15 +240,16 @@ public class DeckController {
 	}
 
 	@GetMapping
-	public List<DeckSummary> getAllDecks(@RequestParam(defaultValue = "hieu") String profile) {
+	public List<DeckSummary> getAllDecks(@RequestParam(defaultValue = "hieng") String profile) {
+		String effectiveProfile = authService.resolveProfile(profile);
 		List<Deck> decks = deckRepository.findAllByOrderByIdAsc();
 		Map<Long, List<Word>> wordsByDeck = wordRepository.findAllByOrderByDeckIdAscIdAsc()
 			.stream()
 			.collect(Collectors.groupingBy(Word::getDeckId));
 
-		Map<Long, int[]> quizCounts = loadProgressCounts("word_progress", 5, profile);
-		Map<Long, int[]> reverseCounts = loadProgressCounts("reverse_word_progress", 5, profile);
-		Map<Long, int[]> listeningCounts = loadProgressCounts("listening_progress", 3, profile);
+		Map<Long, int[]> quizCounts = loadProgressCounts("word_progress", 5, effectiveProfile);
+		Map<Long, int[]> reverseCounts = loadProgressCounts("reverse_word_progress", 5, effectiveProfile);
+		Map<Long, int[]> listeningCounts = loadProgressCounts("listening_progress", 3, effectiveProfile);
 
 		return decks.stream()
 			.map(deck -> {
@@ -275,14 +280,15 @@ public class DeckController {
 	@GetMapping("/{deckId}/words")
 	public List<WordItem> getDeckWords(
 		@PathVariable Long deckId,
-		@RequestParam(defaultValue = "hieu") String profile
+		@RequestParam(defaultValue = "hieng") String profile
 	) {
 		if (!deckRepository.existsById(deckId)) {
 			throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Deck not found");
 		}
-		Map<Long, Integer> quizWeights = loadWordWeights("word_progress", deckId, profile);
-		Map<Long, Integer> reverseWeights = loadWordWeights("reverse_word_progress", deckId, profile);
-		Map<Long, Integer> listeningWeights = loadWordWeights("listening_progress", deckId, profile);
+		String effectiveProfile = authService.resolveProfile(profile);
+		Map<Long, Integer> quizWeights = loadWordWeights("word_progress", deckId, effectiveProfile);
+		Map<Long, Integer> reverseWeights = loadWordWeights("reverse_word_progress", deckId, effectiveProfile);
+		Map<Long, Integer> listeningWeights = loadWordWeights("listening_progress", deckId, effectiveProfile);
 
 		return wordRepository.findByDeckIdOrderByIdAsc(deckId)
 			.stream()
@@ -309,9 +315,7 @@ public class DeckController {
 			throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "wordId is required");
 		}
 		ModeConfig config = resolveModeConfig(request.mode());
-		String profile = (request.profile() == null || request.profile().isBlank())
-			? "hieu"
-			: request.profile().trim();
+		String profile = authService.resolveProfile(request.profile());
 
 		Integer matchCount = jdbcTemplate.queryForObject(
 			"SELECT COUNT(*) FROM words WHERE id = ? AND deck_id = ?",

@@ -1,0 +1,636 @@
+{
+  "lessonId": 49,
+  "title": "Hospitals",
+  "audioUrl": "/api/exercises/lessons/49/audio",
+  "photoUrl": "/images/lessons/lesson-49.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "admitting",
+      "authorization",
+      "designated",
+      "escort",
+      "identification",
+      "mission",
+      "permitted",
+      "pertinent",
+      "procedures",
+      "results",
+      "statement",
+      "usually"
+    ],
+    "passage": "Hospitals have a {{1}} to provide patients with high-quality medical care. Everyone on staff will make sure that you get the best possible treatment for your condition. When you arrive at the hospital, you should have with you atl the {{2}} information needed to be admitted, like your insurance information and copies of X-rays and other test {{3}} even if they were taken at another facility. Bring your insurance card and any referral or {{4}} form from your doctor. You should also have some form of {{5}} with a photo. You will also need to sign an agreement regarding treatment consent. Once you arrive, there is usually a concierge who will assist you with the {{6}} process. Many elective surgeries and other {{7}} are {{8}} done on the same day. Usually a hospital staff member will {{9}} you to the exit and make sure you get into the car safely. After you leave the hospital, you will receive a {{10}} from the hospital for the charges your insurer does not cover. Your insurance policy will outline any amount for which you may be responsible. You will find that smoking is not {{11}} in any hospital building. Often, hospitals have {{12}} smoking areas outside for patients, families, and staff who wish to smoke.",
+    "answers": {
+      "1": "mission",
+      "2": "pertinent",
+      "3": "results",
+      "4": "authorization",
+      "5": "identification",
+      "6": "admitting",
+      "7": "procedures",
+      "8": "usually",
+      "9": "escort",
+      "10": "statement",
+      "11": "permitted",
+      "12": "designated"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/49/audio",
+      "photoUrl": "/images/lessons/lesson-49.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the woman's complaint?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The records weren't delivered on time"
+            },
+            {
+              "letter": "B",
+              "text": "Her husband didn't get an identification card"
+            },
+            {
+              "letter": "C",
+              "text": "The computer system broke down"
+            },
+            {
+              "letter": "D",
+              "text": "Her husband's records got mixed up"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who is the man?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A hospital administrator"
+            },
+            {
+              "letter": "B",
+              "text": "A hospital patient"
+            },
+            {
+              "letter": "C",
+              "text": "A doctor"
+            },
+            {
+              "letter": "D",
+              "text": "A nurse"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why was the woman's husband in the hospital?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "For a surgical procedure"
+            },
+            {
+              "letter": "B",
+              "text": "To change his medications"
+            },
+            {
+              "letter": "C",
+              "text": "For tests"
+            },
+            {
+              "letter": "D",
+              "text": "To visit a friend. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the speaker?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A doctor"
+            },
+            {
+              "letter": "B",
+              "text": "A lab technician"
+            },
+            {
+              "letter": "C",
+              "text": "A nurse"
+            },
+            {
+              "letter": "D",
+              "text": "An insurance agent"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the surgery take place?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In eight days"
+            },
+            {
+              "letter": "B",
+              "text": "In a week"
+            },
+            {
+              "letter": "C",
+              "text": "In ten days"
+            },
+            {
+              "letter": "D",
+              "text": "In 23 days"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What will the listener do with the paperwork?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Prepare it"
+            },
+            {
+              "letter": "B",
+              "text": "Give it to the nurse"
+            },
+            {
+              "letter": "C",
+              "text": "Take it to the lab"
+            },
+            {
+              "letter": "D",
+              "text": "Submit it to the insurance company"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The escort's leading the group.\n(B) The guard's authorizing the visitors.\n(C) The musician's following the procedures.\n(D) The physician's identifying the medicine.\nPart 2: Question—Response\nNumber 2.\nWhen will I be permitted to go home?\n(A) Because you're in good health now.\n(B) You'll be admitted to the hospital next week.\n(C) You can leave tomorrow morning.\nNumber 3.\nWhen will I find out my test results?\n(A) Some time next week.\n(B) They look very good.\n(C) I found them in the drawer.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI I'm not at all happy with the care my husband\nreceived here. Is there someone designated to handle\ncomplaints?\n[M] Our mission is to deliver complete satisfaction.\nWhat is your problem?\n[W] The hospital identified my husband incorrectly in\nthe computer system, and now all his records are mixed\nup. They almost gave him the wrong medication twice,\nand now they want to charge us for surgery when he\nonly came in for some tests.\n[MI If you will permit me to take a look at your\nstatement.... Yes, I think I see what the problem is.\nExactly how is your husband's name spelled?\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nI've gotten the lab results from the tests we did last\nweek and, as I expected, you'll have to be admitted to\nthe hospital for surgery. I've already sent the form to\nthe insurance company. It's not unusual for it to take\nseven or eight days to receive their authorization, so I'd\nlike to schedule the procedure for ten days from now.\nYou should expect a hospital stay of•two or three days.\nI'll prepare the pertinent paperwork for you to give to the\nadmitting nurse."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Before my father was _____ to the hospital, he had to undergo a series of tests",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "admit"
+            },
+            {
+              "letter": "B",
+              "text": "admitted"
+            },
+            {
+              "letter": "C",
+              "text": "admittance"
+            },
+            {
+              "letter": "D",
+              "text": "admissions"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Will your insurance company _____ a visit to a specialist?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "authorize"
+            },
+            {
+              "letter": "B",
+              "text": "authorization"
+            },
+            {
+              "letter": "C",
+              "text": "authority"
+            },
+            {
+              "letter": "D",
+              "text": "authorizing"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "As a precaution, it's wise to _____ someone in your family to make health care decisions for you in case there is a time that you cannot",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "designation"
+            },
+            {
+              "letter": "B",
+              "text": "designate"
+            },
+            {
+              "letter": "C",
+              "text": "designator"
+            },
+            {
+              "letter": "D",
+              "text": "designated"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Your X-rays will have your name and social security number printed on them, so we can easily them as yours",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "identifiably"
+            },
+            {
+              "letter": "B",
+              "text": "identification"
+            },
+            {
+              "letter": "C",
+              "text": "identifiable"
+            },
+            {
+              "letter": "D",
+              "text": "identify"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Before we can begin the surgery, we will need your signed _____ authorizing us to perform the procedure",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "permit"
+            },
+            {
+              "letter": "B",
+              "text": "permissive"
+            },
+            {
+              "letter": "C",
+              "text": "permission"
+            },
+            {
+              "letter": "D",
+              "text": "permissible"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Is it _____ for a doctor to order so many tests?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "usual"
+            },
+            {
+              "letter": "B",
+              "text": "usually"
+            },
+            {
+              "letter": "C",
+              "text": "unusually"
+            },
+            {
+              "letter": "D",
+              "text": "used"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "City Hospital\nAdmissions Procedures\n— When you arrive, check in with the nurse on duty at the front desk.\n— All patients must have signed 16 from a doctor before entering the hospital. Please give the signed form to\nthe nurse.\n— The nurse will also need to see a form of identification and proof of insurance. We cannot —I-Z— anyone to the\nhospital without these. There will be no exceptions.\n— The nurse will complete the pertinent paperwork and assign you to a room.\n— Please wait in the designated area. A hospital staff member 18 you to your room.\n— Family members are not permitted to accompany patients to their rooms. They must wait until the usual visiting\nhours to see their loved ones. A schedule of visiting hours is posted in the main lobby.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "author"
+              },
+              {
+                "letter": "B",
+                "text": "authorize"
+              },
+              {
+                "letter": "C",
+                "text": "authority"
+              },
+              {
+                "letter": "D",
+                "text": "authorization"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "submit"
+              },
+              {
+                "letter": "B",
+                "text": "admit"
+              },
+              {
+                "letter": "C",
+                "text": "remit"
+              },
+              {
+                "letter": "D",
+                "text": "omit"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "escorts"
+              },
+              {
+                "letter": "B",
+                "text": "will escort"
+              },
+              {
+                "letter": "C",
+                "text": "is escorting"
+              },
+              {
+                "letter": "D",
+                "text": "has escorted"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "312 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two e-mail messages.\nAnnabelle Pope\nFrom: Henry Rice\nSubject: Surgery'\nHi Annabelle,\nI was wondering if you could help me out with something. My doctor has recommended that I get knee\nreplacement surgery. I am trying to identifr the best\nhospital for this sort of procedure. My doctor says she\nusually recommends City Hospital, but I have heard\nthat Upstate Hospital specializes in this Rnd of\nsurgery. You had a similar procedure last year, didn't\nyou? I think you broke your Imee, or was it your\nelbow? Which hospital did you go top Were you saäsfied with the results of your treatinent, and were you\nwell cared for by staff I would appreciate the\nbenefit of your advice. I need to make a decision soon\nsince my doctor thinks this should be done before\nanother month goes by. Thanks.\nHenry",
+          "Hemy Rice\nFrom: Annabelle Pope\nSubject: Re: Surgery\nHi Henry,\nI am sorry you need surgery, but I æn sure you will\nfeel it is worth it. I had my procedure done at Upstate\nHospital, and I would recommend that place to anyone, The procedure I had was similar to yours, except\nit was my hip, not my knee. My surgeon was excellent,\nand I received good care from all the staff. The\nInission of the hospital is to provide the hi*lest level\nof care possible, and the entire staff works hard to fulfill that mission. I was oriénally told that I would need\nto be in ffe hospital for a week, but when it became\nclear that I wouldn't be recovered enough by that\ntime, the doctor didn't hesitate to keep me there for\nan extra three days. They wouldn't permit me to go\nhome unål they were sure I was ready. I really think\nUpstate is the best hospital for your surgery, Let me\nhow when it is scheduled, and I will visit you there.\nAnnabelle"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does Henry ask Annabelle to do?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Recommend a hospital"
+              },
+              {
+                "letter": "B",
+                "text": "Perform surgery"
+              },
+              {
+                "letter": "C",
+                "text": "Visit him in the hospital"
+              },
+              {
+                "letter": "D",
+                "text": "Talk to his doctor"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why was Annabelle in the hospital last year?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "For a broken knee"
+              },
+              {
+                "letter": "B",
+                "text": "For a broken elbow"
+              },
+              {
+                "letter": "C",
+                "text": "For a hip replacement"
+              },
+              {
+                "letter": "D",
+                "text": "For a knee replacement"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How long was Annabelle in the hospital?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Three days"
+              },
+              {
+                "letter": "B",
+                "text": "A week"
+              },
+              {
+                "letter": "C",
+                "text": "Ten days"
+              },
+              {
+                "letter": "D",
+                "text": "A month"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word results in the first e-mail, line IO is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "outcome"
+              },
+              {
+                "letter": "B",
+                "text": "process"
+              },
+              {
+                "letter": "C",
+                "text": "nature"
+              },
+              {
+                "letter": "D",
+                "text": "price"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word mission in the second e-mail, line 7 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "rule"
+              },
+              {
+                "letter": "B",
+                "text": "goal"
+              },
+              {
+                "letter": "C",
+                "text": "demand"
+              },
+              {
+                "letter": "D",
+                "text": "requirement"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

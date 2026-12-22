@@ -1,0 +1,635 @@
+{
+  "lessonId": 7,
+  "title": "Office Technology",
+  "audioUrl": "/api/exercises/lessons/7/audio",
+  "photoUrl": "/images/lessons/lesson-7.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "affordable",
+      "as needed",
+      "capacity",
+      "durable",
+      "initiates",
+      "is in charge of",
+      "physical",
+      "provider",
+      "recurring",
+      "reduce",
+      "stays on top of",
+      "stock"
+    ],
+    "passage": "as needed is in charge of {{1}} provider _____ stays on top of capacity _____ initiates _____ recurring _____ stock\n\nMany companies have one person or a department that _____ BLANK _____ running the office. [f you have ever worked for a company that doesn't have an office manager, you very quickly learn to appreciate the importance of the job. Who is in charge of placing orders? Who services the fax machine or printer? Who makes sure that the office is presentable for customers? Are the new conference tables and shelves {{2}} as well as {{3}} It is the office manager's responsibility to maintain an efficient and smooth-running office. He or she looks for ways to {{4}} costs and minimize interruptions in the day-to-day operations. Whereas functional managers know the {{5}} of their employees, the office manager knows the {{6}} capacity of the office and the supplies and machines that are in the office. The office manager {{7}} the ordering of fumiture and supplies, and {{8}} changing office technology. Over time, he or she may notice {{9}} problems that require changing a service {{10}} Furniture and large items are ordered on an {{11}} basis. Other frequently used materials, such as paper, folders, and mailing materials, are on an automatic ordering schedule and a {{12}} of those supplies is on hand at the office.",
+    "answers": {
+      "1": "is in charge of",
+      "2": "durable",
+      "3": "affordable",
+      "4": "reduce",
+      "5": "capacity",
+      "6": "physical",
+      "7": "initiates",
+      "8": "stays on top of",
+      "9": "recurring",
+      "10": "provider",
+      "11": "as needed",
+      "12": "stock"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/7/audio",
+      "photoUrl": "/images/lessons/lesson-7.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is required for all new purchases?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A receipt"
+            },
+            {
+              "letter": "B",
+              "text": "A charge card"
+            },
+            {
+              "letter": "C",
+              "text": "Up-front payment"
+            },
+            {
+              "letter": "D",
+              "text": "Approval"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the purpose of this requirement?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To avoid delays"
+            },
+            {
+              "letter": "B",
+              "text": "To help save money"
+            },
+            {
+              "letter": "C",
+              "text": "To make purchasing a top priority"
+            },
+            {
+              "letter": "D",
+              "text": "To reduce steps in the ordering process"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the woman's opinion of this requirement?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It's annoying"
+            },
+            {
+              "letter": "B",
+              "text": "It's enjoyable"
+            },
+            {
+              "letter": "C",
+              "text": "It's a good idea"
+            },
+            {
+              "letter": "D",
+              "text": "It's boring. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Why don't they order units on an as-needed basis?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "They're more expensive"
+            },
+            {
+              "letter": "B",
+              "text": "The provider won't take individual orders"
+            },
+            {
+              "letter": "C",
+              "text": "Delivery time is too long"
+            },
+            {
+              "letter": "D",
+              "text": "Nobody takes the initiative to place the order"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What kind of provider could help them?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A less pushy provider"
+            },
+            {
+              "letter": "B",
+              "text": "A more aggressive provider"
+            },
+            {
+              "letter": "C",
+              "text": "One with better prices"
+            },
+            {
+              "letter": "D",
+              "text": "One with a web site. the best response"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What does the speaker like about the suggested company's products?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The durability"
+            },
+            {
+              "letter": "B",
+              "text": "The quality"
+            },
+            {
+              "letter": "C",
+              "text": "The price"
+            },
+            {
+              "letter": "D",
+              "text": "The size"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) He's using the computer keyboard.\n(B) He's reducing the size of his office.\n(C) He's stocking the supplies.\n(D) He's signing his initials on his desk.\nPart 2: Question—Response\nNumber 2.\nDo you think we can afford the additional support?\n(A) Office morale seems fine.\n(B) It's already in the budget.\n(C) They're in stock.\nNumber 3.\nWho's in charge of the fax machine?\n(A) It has twice the capacity.\n(B) The warranty has expired.\n(C) The office manager stays on top of it.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI As part of the company's cost-saving initiative, we\nmust have approval on all new purchases.\n[WI Who will be in charge of approvals?\n[M] Each of the department heads has been asked to\nstay on top of purchases. All purchase orders will have\nto be signed by one of them.\n[WI Well, that's annoying. I just cant see it as a good\nidea. It adds one more step to the ordering process and\ncould cause delays.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWe have had a few problems with ordering these units\non an as-needed basis. The first problem is that nobody\nseems to take the initiative to place the order with the\nprovider. That's because when they're ordering just one\nrecorder, they feel it isn't worth their time. So even\nthough their need is recurring, they dont feel that the\neffort is justified. Here's where a more aggressive\nprovider could help us out, by anticipating our needs\nand staying on top of them. In fact, I have looked into\nthe matter and discovered a provider that could meet\nthis need. It's the John Able and Sons Company. I don't\nknow if any of you are familiar with them. Their products\nare quite affordable. I suggest we look into making our\norders from this company in the future."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "_____ is stilt a major concern for inner-city schools that want to install computers",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Afford"
+            },
+            {
+              "letter": "B",
+              "text": "Affording"
+            },
+            {
+              "letter": "C",
+              "text": "Affordable"
+            },
+            {
+              "letter": "D",
+              "text": "Affordability"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Hoping to repeat the success of the previous year's sales _____ the vice president held a meeting of all the managers",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "initiated"
+            },
+            {
+              "letter": "B",
+              "text": "initiating"
+            },
+            {
+              "letter": "C",
+              "text": "initiative"
+            },
+            {
+              "letter": "D",
+              "text": "initiation"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The athlete's extraordinary _____ distracted customers from the auto itself",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "physique"
+            },
+            {
+              "letter": "B",
+              "text": "physicality"
+            },
+            {
+              "letter": "C",
+              "text": "physical"
+            },
+            {
+              "letter": "D",
+              "text": "physically"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "As promised in our last meeting, this contract you with the best prices",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "provide"
+            },
+            {
+              "letter": "B",
+              "text": "provides"
+            },
+            {
+              "letter": "C",
+              "text": "provision"
+            },
+            {
+              "letter": "D",
+              "text": "provider"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "When a problem _____ frequently, it is time to reexamine the process",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "recur"
+            },
+            {
+              "letter": "B",
+              "text": "recurrence"
+            },
+            {
+              "letter": "C",
+              "text": "recurring"
+            },
+            {
+              "letter": "D",
+              "text": "recurs"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The employee preferred to have a _____ in salary than to have to continue working with her outdated computer",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "reducing"
+            },
+            {
+              "letter": "B",
+              "text": "reduction"
+            },
+            {
+              "letter": "C",
+              "text": "reduce"
+            },
+            {
+              "letter": "D",
+              "text": "reduces"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: Miriam Ketonen, Office Manager\nFrom: Jason Roberts, Assistant Office Manager\nPhotocopier\nThere have been recurring problems with the office photocopier, particularly with paper jams. I believe the problem is\nwith the type of machine we have. A machine of this size simply does not have the capacity to handle the amount of\ncopying we normally do. Obviously we can't ______(16)______ the number of copies we make. I suggest that it's time to order\na larger and —I-Z— machine. I have looked through the catalogs and discovered several that I think would suit our\nneeds. I have selected the most __l_a_ ones, as I know we have a limited amount of money to spend. I have attached\ntheir descriptions. Since you are in charge of making large purchases like this, I will need your approval before go\nahead and piace the order. Let me know which of the machines you think is best, and I will fill out the purchase order.\nThanks.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "reduce"
+              },
+              {
+                "letter": "B",
+                "text": "reducing"
+              },
+              {
+                "letter": "C",
+                "text": "reducible"
+              },
+              {
+                "letter": "D",
+                "text": "reduction"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "durable"
+              },
+              {
+                "letter": "B",
+                "text": "durables"
+              },
+              {
+                "letter": "C",
+                "text": "more durable"
+              },
+              {
+                "letter": "D",
+                "text": "most durable"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "costly"
+              },
+              {
+                "letter": "B",
+                "text": "physical"
+              },
+              {
+                "letter": "C",
+                "text": "attractive"
+              },
+              {
+                "letter": "D",
+                "text": "affordable"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "44 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two letters.\nKitchens, Inc. Johnson ReseaN'h Afiliates\nApril 19, PO APHI 26, 20—\nDear Mr. Conner, Dear Ms. Baker,\nI un writing to follow up on our conversaäon Of last Thank you for the inforrnation on the 300X Office\nMonday. You said you were looking for a new provider Coffeemaker. I think it will meet our needs for largefor kitchen supplies for your omce, and that your parcapaci9' coffeemakers at an affordable pice. Our\nücular need at this time was for a large-capacity cofome is large, so I would like to order two at this time.\nfeemaker. I have looked through the coffeemakers we I don't think we will need the regular deliveries of cofhave available, and believe I have found the best one fee and tea. Our need for these varies so much from\nto suit your needs. The primary advantage of the 300X week to week that it is better to order them on an as-\nOffice Coffeemaker is that it reduces mess. The cofneeded basis. My assistant is good at staying on top of\nfeemaker is filled with water daily. Then, to make a these th.ings, so we dont have to wony about running\ncup of coffee, the user simply inserts a out. Currently we don't have a need for ovens or\npackage of coffee into the machine and presses the refrigerators although we may in the near future. I\n\"on\" button. The coffee is ready in one minute. There will keep you informed. Meanwhile, we will send you\nare no pots to clean or filters to change. The machine a purchase order for the coffeemakers. Thank you for\ncan make tea and other hot drinks as well. The 300X your help.\nis also the most durable machine on the market.\nSincerely,\nI am enclosing a description of the machine and price\ninformation. We can also deliver refills of coffee and Matthew Conner\ntea to you on a weekly or monthly basis. In addition, Office Manager\nwe stock other kitchen appliances such as microwave\novens and office-sized refrigerators. Please let me\nknow if you are interested in pumhasi.ng such items.\nSincerely,\nLaura Baker\nSales Manager"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What will Mr. Conner buy now?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Coffeemakers"
+              },
+              {
+                "letter": "B",
+                "text": "Ovens"
+              },
+              {
+                "letter": "C",
+                "text": "Microcomputers"
+              },
+              {
+                "letter": "D",
+                "text": "Refrigerators"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does he say that he likes about the product he has selected?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It reduces mess"
+              },
+              {
+                "letter": "B",
+                "text": "It is durable"
+              },
+              {
+                "letter": "C",
+                "text": "It has a good price"
+              },
+              {
+                "letter": "D",
+                "text": "It will be delivered regularly"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How often will he order refills?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Once a day"
+              },
+              {
+                "letter": "B",
+                "text": "Once a week"
+              },
+              {
+                "letter": "C",
+                "text": "Every month"
+              },
+              {
+                "letter": "D",
+                "text": "When he needs them"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word provider in line 2 of the first letter, is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "consumer"
+              },
+              {
+                "letter": "B",
+                "text": "supplier"
+              },
+              {
+                "letter": "C",
+                "text": "maker"
+              },
+              {
+                "letter": "D",
+                "text": "designer"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word stock in line 19 of the first letter, is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "have"
+              },
+              {
+                "letter": "B",
+                "text": "repair"
+              },
+              {
+                "letter": "C",
+                "text": "buy"
+              },
+              {
+                "letter": "D",
+                "text": "use"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

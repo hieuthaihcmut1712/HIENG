@@ -1,0 +1,635 @@
+{
+  "lessonId": 15,
+  "title": "Promotions, Pensions, and Awards",
+  "audioUrl": "/api/exercises/lessons/15/audio",
+  "photoUrl": "/images/lessons/lesson-15.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "achievements/merits",
+      "contributions",
+      "dedicate",
+      "look forward",
+      "look to",
+      "loyalty",
+      "merits/achievements",
+      "obvious",
+      "productivity",
+      "promotions",
+      "recognizes",
+      "value"
+    ],
+    "passage": "Congratulations. You have been chosen by your colleagues to receive the Keeler Award of Excellence. This prestigious award {{1}} BLANK _____ employees who have made extraordinary {{2}} to the corporation over the years. Your coworkers gave several reasons for selecting you. First, they mentioned your {{3}} in the marketing department. In the past four years, you have had four {{4}} in this department, all based on the many {{5}} of your work in developing our image in new markets. In addition, your {{6}} to the department is {{7}} to all. Many of your coworkers mention that they {{8}} you for advice. Your supervisor praised your high {{9}} The Keeler Award acknowledges an employee's {{10}} with a $1,000 bonus. We {{11}} to the opportunity to {{12}} a rosebush in the company garden in each recipient's name. The awards ceremony will be held on August 7 on the front lawn at 10:30 a.m. Again, congratulations.",
+    "answers": {
+      "1": "recognizes",
+      "2": "contributions",
+      "3": "achievements/merits",
+      "4": "promotions",
+      "5": "merits/achievements",
+      "6": "loyalty",
+      "7": "obvious",
+      "8": "look to",
+      "9": "productivity",
+      "10": "value",
+      "11": "look forward",
+      "12": "dedicate"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/15/audio",
+      "photoUrl": "/images/lessons/lesson-15.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why will the ceremony be held?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To honor Darrell"
+            },
+            {
+              "letter": "B",
+              "text": "To boast about production figures"
+            },
+            {
+              "letter": "C",
+              "text": "To celebrate the opening of a new office"
+            },
+            {
+              "letter": "D",
+              "text": "To present awards"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the ceremony be held?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Today"
+            },
+            {
+              "letter": "B",
+              "text": "Tuesday"
+            },
+            {
+              "letter": "C",
+              "text": "Tonight"
+            },
+            {
+              "letter": "D",
+              "text": "Tomorrow"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the speaker's opinion of Darrell?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "He is loyal"
+            },
+            {
+              "letter": "B",
+              "text": "He is not productive"
+            },
+            {
+              "letter": "C",
+              "text": "He is unimpressive"
+            },
+            {
+              "letter": "D",
+              "text": "He is not a hard worker. best answer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is talking?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two employees"
+            },
+            {
+              "letter": "B",
+              "text": "An award presenter"
+            },
+            {
+              "letter": "C",
+              "text": "Community volunteers"
+            },
+            {
+              "letter": "D",
+              "text": "A professor"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the audience?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Students"
+            },
+            {
+              "letter": "B",
+              "text": "Customers"
+            },
+            {
+              "letter": "C",
+              "text": "Employees"
+            },
+            {
+              "letter": "D",
+              "text": "Citizens. the best response"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When did the company open?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "1965"
+            },
+            {
+              "letter": "B",
+              "text": "1975"
+            },
+            {
+              "letter": "C",
+              "text": "1985"
+            },
+            {
+              "letter": "D",
+              "text": "1995"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The librarian is dedicating her novel to her\nboss.\n(B) The promoter is putting away a book.\n(C) The employee is receiving a book as an\naward.\n(D) The manager is recognizing his old workers.\nPart 2: Question—Response\nNumber 2.\nHas she proven her loyalty?\n(A) She's been with us for forty-seven years.\n(B) Loyalty deserves praise.\n(C) No, she hasn't completed it.\nNumber 3.\nWhere is the dedication ceremony going to be held?\n(A) The ceremony was full of fanfare.\n(B) Nobody questions her dedication.\n(C) At the flag pole, in the parking lot.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MI I'm looking forward to the awards ceremony tonight.\n[IMI So am l. I hope Darrell finally gets some recognition\nfor all the work that he has done.\n[MI He certainly has been very productive in the last\nfew months.\nIWI He has always been a hard worker. His dedication\nto his job is impressive, and he is certainly one of the\ncompany's most loyal employees.\nPan 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nEveryone enjoys receiving recognition for the work that\nthey do. Today, we will honor two employees who have\nbeen working for the company ever since we opened\nour doors in 1985. Their loyalty to the company is an\nhonor for us. No value can be placed on these\nemployees; they are priceless to us. Since they began\nworking with us, they have been promoted to ever\nhigher positions, not because of their connections or\ndegrees, but because of the contributions they have\nmade to the company. In other words, they have been\npromoted for their merit. These high achievers are a\ncredit to our company, and I am very pleased to be able\nto honor them here tonight. Mr. Louis Boitano and Ms.\nGina Minot, please come up to the front to receive your\nawards."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "When he thought about his long career, he realized that his biggest _____ was in developing the new leaders of the company",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "achiever"
+            },
+            {
+              "letter": "B",
+              "text": "achieved"
+            },
+            {
+              "letter": "C",
+              "text": "achievement"
+            },
+            {
+              "letter": "D",
+              "text": "achieves"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "She has _____ so much time and energy to the project that her name should appear on the award",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "contributes"
+            },
+            {
+              "letter": "B",
+              "text": "contribution"
+            },
+            {
+              "letter": "C",
+              "text": "contributed"
+            },
+            {
+              "letter": "D",
+              "text": "contributor"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Hard work and _____ will help you move up the corporate ladder",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "dedicated"
+            },
+            {
+              "letter": "B",
+              "text": "dedicates"
+            },
+            {
+              "letter": "C",
+              "text": "dedication"
+            },
+            {
+              "letter": "D",
+              "text": "dedicated"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "There is no reason to question her _____ to our company",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "loyal"
+            },
+            {
+              "letter": "B",
+              "text": "loyally"
+            },
+            {
+              "letter": "C",
+              "text": "loyalty"
+            },
+            {
+              "letter": "D",
+              "text": "laurels"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "These microchips are _____ faster and more cheaply in Asia",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "produce"
+            },
+            {
+              "letter": "B",
+              "text": "produced"
+            },
+            {
+              "letter": "C",
+              "text": "product"
+            },
+            {
+              "letter": "D",
+              "text": "production"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Because you are a valued and dedicated employee, we are _____ you to director of the department",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "promoting"
+            },
+            {
+              "letter": "B",
+              "text": "promote"
+            },
+            {
+              "letter": "C",
+              "text": "promotion"
+            },
+            {
+              "letter": "D",
+              "text": "promoter"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Dear Harry,\nWe are pleased to inform you of your promotion within our company. Starting the first of next month, you will begin in\nyour new position as manager of the Fulfillment Department. During your years as a member of the Fulfillment\nDepartment staff, you have made many ______(16)______ to the productivity and smooth operation of the department. We have\nalways valued your dedication to your job, and now we are pleased to be able _I_Z_ your hard work and fine skills\nwith this promotion. We know you will do a wonderful job. The Personnel Department will contact you soon regarding\nthe changes in your salary and benefits. We _l.a_ welcoming you to your new position next month.\nSincerely,\nMadeline Kovacs\nPresident",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "contribute"
+              },
+              {
+                "letter": "B",
+                "text": "contributes"
+              },
+              {
+                "letter": "C",
+                "text": "contributors"
+              },
+              {
+                "letter": "D",
+                "text": "contributions"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "recognize"
+              },
+              {
+                "letter": "B",
+                "text": "to recognize"
+              },
+              {
+                "letter": "C",
+                "text": "recognizing"
+              },
+              {
+                "letter": "D",
+                "text": "will recognize"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "look forward to"
+              },
+              {
+                "letter": "B",
+                "text": "look in on"
+              },
+              {
+                "letter": "C",
+                "text": "look for"
+              },
+              {
+                "letter": "D",
+                "text": "look to"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "94 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following memo and e-mail message.\nTo: All company staff claude dubois@starco.com\nFrom: Claude Dubois, Personnel Manager From: marilyn_freeland@starco.com\nRe: Æmua] Awards Ceremony Subject: nomination\nIt is time to start getting ready for the companys Hi Claude,\nannual awards ceremony. It will take place at the\nMerrimack Hotel on Friday, November 10. Up to 15 I would like to nominate my coworker, Janet McGhee,\nstaff members will receive awards from the company assistant manager of the research department, for an\npresident that evening. We look to you, our company award. Her dedication to her job is far above average.\nstaff, to help us select deserving award recipients. She always works long hours to make sure she gets her\nPlease send in your nominations for colleagues who job done. If she is working on an important project,\nyou think merit the recognition of an award. she will come into the omce on weekends if she thinks\nObviously, we would like to see names of people who it's necessary to completing her job on time. The rest\nhave confributed more than average to the company. of us in the department always look to Janet as an\nSend me your nominations by e-mail before October example of how to get a job done right. If anyone\n15 so that we can have åe list finalized before deserves the recognition of an award for loyalty and\nNovember 5. Thank you. dedication, it's Janet. I hope you will consider her as\nan award recipient.\nThank you,\nMarilyn"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When will the awards ceremony be held?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "October 15"
+              },
+              {
+                "letter": "B",
+                "text": "November 5"
+              },
+              {
+                "letter": "C",
+                "text": "November 10"
+              },
+              {
+                "letter": "D",
+                "text": "November 15"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who will suggest award recipients?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The personnel manager"
+              },
+              {
+                "letter": "B",
+                "text": "The company president"
+              },
+              {
+                "letter": "C",
+                "text": "The assistant manager"
+              },
+              {
+                "letter": "D",
+                "text": "The company staff members"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why does Marilyn Freeland think Janet McGhee deserves an award?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "She works on important projects"
+              },
+              {
+                "letter": "B",
+                "text": "She always works long hours"
+              },
+              {
+                "letter": "C",
+                "text": "She looks to others as an example"
+              },
+              {
+                "letter": "D",
+                "text": "She manages the research department"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word Obviously in line 9 of the first e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "clearly"
+              },
+              {
+                "letter": "B",
+                "text": "quickly"
+              },
+              {
+                "letter": "C",
+                "text": "usualty"
+              },
+              {
+                "letter": "D",
+                "text": "importantly"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word dedication in line 3 of the second e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "ability"
+              },
+              {
+                "letter": "B",
+                "text": "commitment"
+              },
+              {
+                "letter": "C",
+                "text": "knowledge"
+              },
+              {
+                "letter": "D",
+                "text": "attendance"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

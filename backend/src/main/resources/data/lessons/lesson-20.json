@@ -1,0 +1,635 @@
+{
+  "lessonId": 20,
+  "title": "Inventory",
+  "audioUrl": "/api/exercises/lessons/20/audio",
+  "photoUrl": "/images/lessons/lesson-20.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "adjusted",
+      "automatically",
+      "crucial",
+      "discrepancies",
+      "disturbances",
+      "liability",
+      "reflect",
+      "running",
+      "scanning",
+      "subtracts",
+      "tedious",
+      "verifies"
+    ],
+    "passage": "tn a retail business, inventory has multiple meanings. Inventory means all the goods that a company has on hand or available to it in a warehouse. Inventory also means the process by which the business {{1}} the number of goods. An accurate account of the inventory available is {{2}} The amount of stock is a {{3}} because it is already owned by the business. Taking an inventory is a physical count of the inventory holdings. Today, almost every business keeps a {{4}} inventory count by having its sales records tied by computer to its inventory. When a customer makes a purchase, the computer system tied to the register {{5}} the purchase from the inventory records. If a customer makes a return or an exchange, the inventory numbers will be {{6}} by the computer {{7}} That's often why {{8}} the bar code is so important in stores. If merchandise is broken or damaged in the stockroom or on the sales floor, the manager will ask the sales and stock help to change the stock holdings to {{9}} the loss. As good as the computer records may be, they are just an estimate. At least once a year, most businesses do an actual physical count of the inventory. This process can be {{10}} but it is necessary as there are always {{11}} between what the computer says you own and what your physical count says. Often stores close for a day, or at least close early, so that staff can perform the inventory without {{12}}",
+    "answers": {
+      "1": "verifies",
+      "2": "crucial",
+      "3": "liability",
+      "4": "running",
+      "5": "subtracts",
+      "6": "adjusted",
+      "7": "automatically",
+      "8": "scanning",
+      "9": "reflect",
+      "10": "tedious",
+      "11": "discrepancies",
+      "12": "disturbances"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/20/audio",
+      "photoUrl": "/images/lessons/lesson-20.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What information does the man want to verify?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The size of the bedspreads"
+            },
+            {
+              "letter": "B",
+              "text": "The number of bedspreads on hand"
+            },
+            {
+              "letter": "C",
+              "text": "The reason for the discrepancy"
+            },
+            {
+              "letter": "D",
+              "text": "The number of bedspreads the customer needs"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "According to the computer, how many bedspreads are there?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Three"
+            },
+            {
+              "letter": "B",
+              "text": "Five"
+            },
+            {
+              "letter": "C",
+              "text": "Seven"
+            },
+            {
+              "letter": "D",
+              "text": "Eleven"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Where are the bedspreads?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In a box"
+            },
+            {
+              "letter": "B",
+              "text": "On a shelf"
+            },
+            {
+              "letter": "C",
+              "text": "On the bed"
+            },
+            {
+              "letter": "D",
+              "text": "In the stockroom. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What happens every year in January?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "They adjust the file drawers"
+            },
+            {
+              "letter": "B",
+              "text": "They record the audio portion"
+            },
+            {
+              "letter": "C",
+              "text": "They delete unnecessary computer files"
+            },
+            {
+              "letter": "D",
+              "text": "They do a physical count"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is one problem with their work?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It consumes too much time"
+            },
+            {
+              "letter": "B",
+              "text": "Nobody appreciates it"
+            },
+            {
+              "letter": "C",
+              "text": "The hourly rate is low"
+            },
+            {
+              "letter": "D",
+              "text": "It's boring. the best response"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How many days does it take to complete the work?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two"
+            },
+            {
+              "letter": "B",
+              "text": "Three"
+            },
+            {
+              "letter": "C",
+              "text": "Four"
+            },
+            {
+              "letter": "D",
+              "text": "Eight"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) He's verifying the number of items in stock.\n(B) He's adjusting the height of the ladder.\nHe's disturbing the order of the shelves.\n(D) He's scanning the goods by computer.\nPart 2: Question—Response\nNumber 2.\nShall we set it to be done automatically, or shall we\ndo them all by hand?\n(A) Automatically.\n(B) They were hand delivered.\n(C) Set it on the counter, please.\nNumber 3.\nWould you be able to verify these facts?\n(A) It's a fair price.\n(B) No, the fax was only three pages.\n(C) I got them all from the newspaper article.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] Even though the computer says we have five of\nthese bedspreads left, I'd like you to go to the\nstockroom and verify that for me.\n[WI If the computer says we have five, why would there\nbe any discrepancy?\n[MI Sometimes there are adjustments to the inventory. I\ndont want to tell this customer that we have a\nbedspread if we are out of stock.\n[W] All right. I'll check the stockroom myself and let you\nknow right away.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWe verify the computer's count with a physical inventory\nevery year in January. It's a tedious process, but it's\ncrucial to keeping our records straight. Even the\nphysical counting leaves us with some discrepancies,\nbut we feel that it more closely reflects our numbers.\nThe physical count also puts us two steps closer to\nfiguring out any huge discrepancies. Remember, in the\nlong run any discrepancy is a liability. So, although we\nhave to close everything down and stop running the\nbusiness for the three days that it takes to complete the\ninventory, it is well worth the effort that it takes."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The computer's inventory figures will be considered inaccurate until the store manager enters the data from the physical count and _____ the figures",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "adjustment"
+            },
+            {
+              "letter": "B",
+              "text": "adjusts"
+            },
+            {
+              "letter": "C",
+              "text": "adjustable"
+            },
+            {
+              "letter": "D",
+              "text": "adjusted"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Inventory control cannot be performed _____ but must be done by physically counting the merchandise",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "automatically"
+            },
+            {
+              "letter": "B",
+              "text": "automatic"
+            },
+            {
+              "letter": "C",
+              "text": "automation"
+            },
+            {
+              "letter": "D",
+              "text": "automated"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Do not _____ the staff when they are counting the items; they need to concentrate",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "disturb"
+            },
+            {
+              "letter": "B",
+              "text": "disturbance"
+            },
+            {
+              "letter": "C",
+              "text": "disturbing"
+            },
+            {
+              "letter": "D",
+              "text": "disturbingly"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Having an accurate inventory count is a good on a competent store manager",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "reflectively"
+            },
+            {
+              "letter": "B",
+              "text": "reflective"
+            },
+            {
+              "letter": "C",
+              "text": "reflect"
+            },
+            {
+              "letter": "D",
+              "text": "reflection"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "In order to scan the bar code, you need to sweep the bar code directly in front of the",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "scan"
+            },
+            {
+              "letter": "B",
+              "text": "scanned"
+            },
+            {
+              "letter": "C",
+              "text": "scanning"
+            },
+            {
+              "letter": "D",
+              "text": "scanner"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If we _____ the damaged merchandise from the inventory, our figures will accurately reflect what we have on hand",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "subtract"
+            },
+            {
+              "letter": "B",
+              "text": "subtracting"
+            },
+            {
+              "letter": "C",
+              "text": "subtracted"
+            },
+            {
+              "letter": "D",
+              "text": "subtraction"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Notice\nOur new cash registers will be installed over the weekend so that we can start using them next week. The main reason\nwe have bought these new machines is that they will make it easier to keep track of our inventory. When you\n-—16— customer's purchase into the machine, it will automatically record the purchase in the inventory files of our\ncomputer. This will help us track sales and reorder items promptly. ft will save us the _I_Z_ work of manually entering\ndata into the computer and ensure that our numbers are accurate. All staff members are required to attend a training\nsession on Friday afternoon during which you will learn how _IR__ the new cash registers. See you there.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "scan"
+              },
+              {
+                "letter": "B",
+                "text": "will scan"
+              },
+              {
+                "letter": "C",
+                "text": "scanned"
+              },
+              {
+                "letter": "D",
+                "text": "are going to scan"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "tedious"
+              },
+              {
+                "letter": "B",
+                "text": "tedium"
+              },
+              {
+                "letter": "C",
+                "text": "tenacity"
+              },
+              {
+                "letter": "D",
+                "text": "tenacious"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "running"
+              },
+              {
+                "letter": "B",
+                "text": "to run"
+              },
+              {
+                "letter": "C",
+                "text": "runs"
+              },
+              {
+                "letter": "D",
+                "text": "run"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "126 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19-23 refer to the following memo.\nTo: All store staff\nFrom: Bill Jones, manager\nRe: Next week\nThis is a reminder that we will be closing the store for two days\nat the end of next week, Friday and Saturday, for inventory. This\nis a long and tedious job, and we Mill need the assistance of each\nand every one of you to get it done. Therefore, no vacation days\nwill be granted during that time. During the inventory process,\nwe will veri$' the numbers in our computer files, clear up any\ndiscrepancies we may find, and adjust our records as necessary.\nWe need to make sure that our records accurately reflect the\nstock that we actually have on hand. When you report to work on\nThursday, your supervisor will give you your assignment, Some\nof you will be required to work in the stockroom taking a physical count, and others will be asked to work in the office entering\ndata on the computers. We won't reopen the store until the following Tuesday since Monday is a national holiday. I hope that\n'Will give you a chance to rest up a bit after the big job. Thank you\nin advance for your assistance with this crucial work."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why will the store close next week?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Everyone will be on vacation"
+              },
+              {
+                "letter": "B",
+                "text": "They need to count their stock"
+              },
+              {
+                "letter": "C",
+                "text": "The staff members need a rest"
+              },
+              {
+                "letter": "D",
+                "text": "There will be a computer training session"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who wilt give the assignments?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The manager"
+              },
+              {
+                "letter": "B",
+                "text": "The assistants"
+              },
+              {
+                "letter": "C",
+                "text": "The supervisors"
+              },
+              {
+                "letter": "D",
+                "text": "The record keeper"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When wilf the store open again?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Monday"
+              },
+              {
+                "letter": "B",
+                "text": "Tuesday"
+              },
+              {
+                "letter": "C",
+                "text": "Thursday"
+              },
+              {
+                "letter": "D",
+                "text": "Friday"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word adjust in line 7 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "enter"
+              },
+              {
+                "letter": "B",
+                "text": "write"
+              },
+              {
+                "letter": "C",
+                "text": "change"
+              },
+              {
+                "letter": "D",
+                "text": "create"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word crucial in line 16 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "important"
+              },
+              {
+                "letter": "B",
+                "text": "boring"
+              },
+              {
+                "letter": "C",
+                "text": "difficult"
+              },
+              {
+                "letter": "D",
+                "text": "lengthy"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -167,6 +167,11 @@ export function computeModeProgress(weightsMap, totalWords, rememberingThreshold
   return { mastered, remembering, learning, percent }
 }
 
+export function getLessonWords(deckWords, subIndex) {
+  const start = subIndex * 12
+  return deckWords.slice(start, start + 12)
+}
+
 export function speakEnglish(text, rate = 0.95) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     return false

@@ -1,0 +1,635 @@
+{
+  "lessonId": 16,
+  "title": "Shopping",
+  "audioUrl": "/api/exercises/lessons/16/audio",
+  "photoUrl": "/images/lessons/lesson-16.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "bargains",
+      "bear",
+      "behavior",
+      "checkout",
+      "comforting",
+      "expand",
+      "exploring",
+      "items",
+      "mandatory",
+      "merchandise",
+      "strictly",
+      "trend"
+    ],
+    "passage": "Some people love to shop. Others cant {{1}} shopping and only go when their clothes are completely worn-out. No one can get away from shopping—unless you can do without eating! Consumption and consumer {{2}} affects every— thing we do. Some purchases are absolutely {{3}} Everyone needs to eat, wear clothing, and sit on furniture. Other purchases are {{4}} for luxury {{5}} The vast majority of what most of us buy is somewhere in between essential items and frivolous items. Most people shop by visiting stores on the weekend. It's fun to {{6}} the number of places you shop in by {{7}} new stores—even if you don't make a purchase. It's also {{8}} to return to stores you know well, where you know what the {{9}} selection is likely to be. Most shoppers are looking for {{10}} Some people even check out all the aisles looking to see if the items they normally use have been marked down. Everyone loves finding that their favorite items are discounted to a lower price. A sale makes going to the {{11}} counter a happier event. A steadily growing {{12}} is shopping from the comfort of home. Many people like to shop by catalogs and over the Intemet. You can get almost everything, from books to apparel, by mail, without having to leave your home.",
+    "answers": {
+      "1": "bear",
+      "2": "behavior",
+      "3": "mandatory",
+      "4": "strictly",
+      "5": "items",
+      "6": "expand",
+      "7": "exploring",
+      "8": "comforting",
+      "9": "merchandise",
+      "10": "bargains",
+      "11": "checkout",
+      "12": "trend"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/16/audio",
+      "photoUrl": "/images/lessons/lesson-16.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What class is the man taking?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Psychology"
+            },
+            {
+              "letter": "B",
+              "text": "Sociology"
+            },
+            {
+              "letter": "C",
+              "text": "Economics"
+            },
+            {
+              "letter": "D",
+              "text": "Marketing"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How much time did he spend watching consumers?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two weeks"
+            },
+            {
+              "letter": "B",
+              "text": "Three weeks"
+            },
+            {
+              "letter": "C",
+              "text": "Four weeks"
+            },
+            {
+              "letter": "D",
+              "text": "Five weeks"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What did he learn about consumers' shopping habits?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "They hunt for bargains"
+            },
+            {
+              "letter": "B",
+              "text": "They buy more during sales"
+            },
+            {
+              "letter": "C",
+              "text": "Color is a key motivator in clothing selections"
+            },
+            {
+              "letter": "D",
+              "text": "They feel comfortable with the brands they know. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What items are reduced in price?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Scarves"
+            },
+            {
+              "letter": "B",
+              "text": "Boots"
+            },
+            {
+              "letter": "C",
+              "text": "Hats"
+            },
+            {
+              "letter": "D",
+              "text": "Coats"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What kind of merchandise does the store carry?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Winter sports equipment"
+            },
+            {
+              "letter": "B",
+              "text": "Gift items"
+            },
+            {
+              "letter": "C",
+              "text": "Clothing"
+            },
+            {
+              "letter": "D",
+              "text": "Work uniforms. the best response"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How many store visits are required to get a gift?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Three"
+            },
+            {
+              "letter": "B",
+              "text": "Four"
+            },
+            {
+              "letter": "C",
+              "text": "Nine"
+            },
+            {
+              "letter": "D",
+              "text": "Ten"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) They're putting the merchandise on the\nshelves.\n(B) They're pushing their cart to the check-out.\n(C) They're examining the items for sale.\n(D) They're behaving in an unusual way.\nPart 2: Question—Response\nNumber 2.\nI'll go wait in the checkout line.\n(A) Check this out, it's really fancy.\n(B) I'll be there in a minute.\n(C) You always find good bargains.\nNumber 3.\nWhich items are you retuming?\n(A) The computer itemizes them.\n(B) All of them.\n(C) I'll come back.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n1M] In my psychology class we're studying consumer\nbehavior. I've just spent three weeks watching what\npeople buy.\n[WJ I'm sure you found that people hunt for bargains to\nsave money. Economics is what drives people.\n[M] Actually, shoppers report that they buy the brands\nthey know best and feel most comfortable with,\nregardless of price.\nIWI Well, now, that's interesting. I suppose all that\nmarketing of brand names is really worthwhile for the\nmanufacturers.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nAttention shoppers. If you're looking for a true bargain,\nvisit aisle seven for our sale on winter boots. All\nfootwear is marked ten to forty percent off, this week\nonly. At these prices, items wont last long, so hurry and\nsave now. While you're at it, why not explore our other\nwinter merchandise? We have coats scarves, hats, and\nlots of other items to keep you toasty warm and\ncomfortable during the chilly winter weather. When\nyou're in the checkout aisle, don't forget to ask for a\nfrequent shopper card. Every time you visit the store\nand make a purchase, your card is marked. After ten\nvisits, you will be eligible for a free gift! This is our way\nof saying, \"Thank you for shopping with us.\""
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "it's hard to tell if these shoes will be because the leather is so stiff",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "comfort"
+            },
+            {
+              "letter": "B",
+              "text": "comfortably"
+            },
+            {
+              "letter": "C",
+              "text": "comfortable"
+            },
+            {
+              "letter": "D",
+              "text": "comforting"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Due to the store's success, the owners began to plan an _____ into a larger location",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "expansion"
+            },
+            {
+              "letter": "B",
+              "text": "expand"
+            },
+            {
+              "letter": "C",
+              "text": "expanse"
+            },
+            {
+              "letter": "D",
+              "text": "expanded"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I'd like to _____ this issue with you, but I don't have time today",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "exploratory"
+            },
+            {
+              "letter": "B",
+              "text": "exploration"
+            },
+            {
+              "letter": "C",
+              "text": "explorer"
+            },
+            {
+              "letter": "D",
+              "text": "explore"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Our company policy used to _____ that male employees keep their hair short, but that policy was considered sexist",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "mandate"
+            },
+            {
+              "letter": "B",
+              "text": "mandates"
+            },
+            {
+              "letter": "C",
+              "text": "mandated"
+            },
+            {
+              "letter": "D",
+              "text": "mandatory"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "When you select _____ for the display windows, be sure to include seasonal gifts and clothing",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "merchant"
+            },
+            {
+              "letter": "B",
+              "text": "merchants"
+            },
+            {
+              "letter": "C",
+              "text": "merchandise"
+            },
+            {
+              "letter": "D",
+              "text": "merchandising"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We _____ adhere to the store's policy of only specially ordering products that have been paid for in advance",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "strictness"
+            },
+            {
+              "letter": "B",
+              "text": "strict"
+            },
+            {
+              "letter": "C",
+              "text": "strictly"
+            },
+            {
+              "letter": "D",
+              "text": "strictest"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Attention Bargain Hunters!\nGreene's Department Store is having its biggest sale ever. Every single item in the store is on sale at unbelievable\nprices. That's right—all merchandise, including clothes, shoes, toys, sports equipment, home furnishing, music, and\nmusic equipment, is 25 to 75 percent off the usual price.\n* Have you always wanted —16— the underwater world? We have diving equipment on sale at 50 percent off.\n* Would you like to sleep in a more ______(17)______ bed? The prices of beds, mattresses, and bedroom furniture have been\nreduced by 35 percent.\nDO you dream Of —I-a_ your CD collection? Now you can, at a more than affordable price. All CDs, including\nclassical, jazz, rock, and pop, are on sale at three for the price of one.\nVisit Greene's for the bargains of a lifetime. Sale ends Sunday.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "explore"
+              },
+              {
+                "letter": "B",
+                "text": "explores"
+              },
+              {
+                "letter": "C",
+                "text": "to explore"
+              },
+              {
+                "letter": "D",
+                "text": "exploring"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "comfort"
+              },
+              {
+                "letter": "B",
+                "text": "comforter"
+              },
+              {
+                "letter": "C",
+                "text": "comfortable"
+              },
+              {
+                "letter": "D",
+                "text": "comfortably"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "will expand"
+              },
+              {
+                "letter": "B",
+                "text": "can expand"
+              },
+              {
+                "letter": "C",
+                "text": "expansion"
+              },
+              {
+                "letter": "D",
+                "text": "expanding"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "102 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following article.\nDesigning retail space takes careful planning. Attention should be paid to what research tells us about consumer\nbehavior. Stores must be designed with the comfort of shoppers in mind. The aisles should be wide enough to allow\nshoppers to move through them comfortably. Items should be placed where they be easily seen by shoppers.\nNothing should be put on high shelves where it cannot be reached. Pleasant lighting and music also contribute to the\ncomfort and good feeling of shoppers. Shoppers who feel happy and relaxed will make more purchases.\nWhen organizing the merchandise in a store, the trends of each season should be kept in mind. Picnic and beach equipment should be prominently displayed in the summer, for example, while warm clothing should be featured in the winter. Then, shoppers will return to the store because they will see it as a place that provides what they need.\nThere should be plenty of checkout aisles so that long lines are avoided. Many people cannot bear long waits, and long\ncheckout lines scare shoppers away from stores. Many stores are now using self-service checkout aisles, although they\nhave not yet been completely accepted by shoppers. They are often confusing to use, and many shoppers find them\nimpersonal. The old-fashioned human cashier is SHII popular in most retail outlets. Therefore, it is still considered\nmandatory for stores to have at least some full-service checkout lines manned by cashiers.\nWhen a store is properly designed, shoppers have a pleasant experience and will want to return. This helps ffe bottom\nline of the store owner which is, of course, increased sales."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "According to the article, which shoppers buy more?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Those who have more money"
+              },
+              {
+                "letter": "B",
+                "text": "Those who can reach high shelves"
+              },
+              {
+                "letter": "C",
+                "text": "Those who feel comfortable in the store"
+              },
+              {
+                "letter": "D",
+                "text": "Those who shop in the summer"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does the article say about self-service checkout aisles?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "They are popular everywhere"
+              },
+              {
+                "letter": "B",
+                "text": "They aren't always easy to use"
+              },
+              {
+                "letter": "C",
+                "text": "They are personal"
+              },
+              {
+                "letter": "D",
+                "text": "They are mandatory"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "According to the article, what is the most important thing for a store owner?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "More"
+              },
+              {
+                "letter": "B",
+                "text": "Lighting and music"
+              },
+              {
+                "letter": "C",
+                "text": "Pleasant cashiers"
+              },
+              {
+                "letter": "D",
+                "text": "Wide aisles"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word behavior in line 2 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "questions"
+              },
+              {
+                "letter": "B",
+                "text": "desires"
+              },
+              {
+                "letter": "C",
+                "text": "interests"
+              },
+              {
+                "letter": "D",
+                "text": "actions"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word bear in line 9 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "tolerate"
+              },
+              {
+                "letter": "B",
+                "text": "understand"
+              },
+              {
+                "letter": "C",
+                "text": "refuse"
+              },
+              {
+                "letter": "D",
+                "text": "decrease"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

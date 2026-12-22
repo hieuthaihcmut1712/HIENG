@@ -1,0 +1,635 @@
+{
+  "lessonId": 47,
+  "title": "Dentist's Office",
+  "audioUrl": "/api/exercises/lessons/47/audio",
+  "photoUrl": "/images/lessons/lesson-47.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "aware",
+      "catch up",
+      "distraction",
+      "encourage",
+      "evident",
+      "habit",
+      "illuminates",
+      "irritates",
+      "overview",
+      "position",
+      "regularly",
+      "restores"
+    ],
+    "passage": "At least twice a year, Toshiro makes an appointment with his dentist. He's {{1}} that taking good care of his teeth and seeing a dentist can help prevent the buildup of tartar and plaque that could cause serious problems later. The dentist starts the appointment by looking over Toshiro's chart, which details all the work that has been done on his teeth, as a way to {{2}} on Toshiro's dental health. Toshiro brushes {{3}} but is not so regular about daily flossing. His dentist is trying to {{4}} a better flossing {{5}} by demonstrating some easy-to-use techniques. When the dentist is ready to look into Toshiro's mouth, she adjusts the height and {{6}} of the chair to make sure she can see all of Toshiro's teeth. A bright light {{7}} Toshiro's eyes, but {{8}} the dark places in the back of his mouth. The dentist does a quick {{9}} of Toshiro's mouth, looking for any obvious problems, such as a cavity or a broken tooth. The dentist asks if Toshiro has been having any problems, like tooth pain, bleeding, or soreness. Sometimes, problems in the mouth are quite {{10}} and can be seen by the dentist's trained eye. But other times, the dentist will take X-rays to make certain there are no problems in areas she cannot see, such as under the gum line or inside a tooth. The dentist then goes to work, repairing any damage. She then {{11}} the natural color to his teeth with a thorough cleaning. The noise of the drills and cleaners can upset some patients, so Toshiro's dentist is kind enough to supply earphones to provide a {{12}}",
+    "answers": {
+      "1": "aware",
+      "2": "catch up",
+      "3": "regularly",
+      "4": "encourage",
+      "5": "habit",
+      "6": "position",
+      "7": "irritates",
+      "8": "illuminates",
+      "9": "overview",
+      "10": "evident",
+      "11": "restores",
+      "12": "distraction"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/47/audio",
+      "photoUrl": "/images/lessons/lesson-47.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the dentist recommend that the patient do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Visit her office more regularly"
+            },
+            {
+              "letter": "B",
+              "text": "Shop at a certain store"
+            },
+            {
+              "letter": "C",
+              "text": "Review his records"
+            },
+            {
+              "letter": "D",
+              "text": "Talk about his concerns"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the patient want?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Shinier teeth"
+            },
+            {
+              "letter": "B",
+              "text": "A cup of coffee"
+            },
+            {
+              "letter": "C",
+              "text": "A copy of his records"
+            },
+            {
+              "letter": "D",
+              "text": "Fillings in his cavities"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When does the patient want an appointment?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "This afternoon"
+            },
+            {
+              "letter": "B",
+              "text": "Tonight"
+            },
+            {
+              "letter": "C",
+              "text": "Next week"
+            },
+            {
+              "letter": "D",
+              "text": "Next month. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What product is advertised?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "False teeth"
+            },
+            {
+              "letter": "B",
+              "text": "A tooth whitener"
+            },
+            {
+              "letter": "C",
+              "text": "Chewing gum"
+            },
+            {
+              "letter": "D",
+              "text": "A toothbrush"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What are the customers asked to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Use the product for just two days"
+            },
+            {
+              "letter": "B",
+              "text": "Change their cleaning habits"
+            },
+            {
+              "letter": "C",
+              "text": "Use the product every night"
+            },
+            {
+              "letter": "D",
+              "text": "Visit the dentist"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where can the product be bought?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "At a store"
+            },
+            {
+              "letter": "B",
+              "text": "At the dentist's office"
+            },
+            {
+              "letter": "C",
+              "text": "From a sales representative"
+            },
+            {
+              "letter": "D",
+              "text": "Online"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) The neighbors are catching up on the news.\n(B) The dental technician is restoring the\nwhiteness to his teeth.\n(C) The plumber checks the drains regularly.\n(D) The dietician is encouraging good eating\nhabits.\nPart 2: Question—Response\nNumber 2.\nCan you restore my broken tooth?\n(A) Yes, I'll remove it.\n(B) Yes, the store is open tonight.\n(C) Yes, I can fix it.\nNumber 3.\nCan you adjust the position of the chair?\nI can change it if you're uncomfortable.\n(B) The chair belongs to me.\n(C) I think the air feels fine.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[W] A quick overview of your dental records shows that\nthere is cause for concern. You need to make more\nregular dental appointments if you want to have a\nhealthy mouth.\n[M] I don't care about cavities. I just want you to restore\nthe shine to my teeth.\nIWI Then I encourage you to kick the habits of smoking\nand drinking coffee. They both dull the teeth. We can\nalso schedule an appointment for a special cleaning to\nwhiten your teeth.\n[M] That's a good idea. I'd like to do it as soon as\npossible. Can we do it next week?\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nWould you like to illuminate the room with your smile? It\ncan be done. Most people aren't aware of how easy and\ninexpensive it is to restore the whiteness to your teeth.\nOur product can be used at home without the need to\nvisit the dentist. Just apply the product to your teeth\nevery night after your regular tooth brushing. It's that\nsimple. Maintain your usual cleaning habits, and after\njust a few days, your teeth will start to look whiter.\nUnlike similar products, ours is guaranteed not to irritate\nsensitive gums. Why wait? Visit our web site at\nwww.whiterteeth.com and order your supply today. You'll\nsee why our company has the highest sales of all dental\nproduct companies in the nation."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I don't want to _____ you, but there is a phone call waiting for you at the front desk",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "distractedly"
+            },
+            {
+              "letter": "B",
+              "text": "distractible"
+            },
+            {
+              "letter": "C",
+              "text": "distraction"
+            },
+            {
+              "letter": "D",
+              "text": "distract"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "My dentist always _____ me to floss more regularly",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "encouraging"
+            },
+            {
+              "letter": "B",
+              "text": "encouragement"
+            },
+            {
+              "letter": "C",
+              "text": "encourages"
+            },
+            {
+              "letter": "D",
+              "text": "encourage"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It was _____ from the X-rays that I needed dental work",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "evident"
+            },
+            {
+              "letter": "B",
+              "text": "evidently"
+            },
+            {
+              "letter": "C",
+              "text": "evidence"
+            },
+            {
+              "letter": "D",
+              "text": "evidential"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Knowing his _____ tidiness, I'm not surprised to learn that David flosses three times a day",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "habit"
+            },
+            {
+              "letter": "B",
+              "text": "habitual"
+            },
+            {
+              "letter": "C",
+              "text": "habitually"
+            },
+            {
+              "letter": "D",
+              "text": "habitualness"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "An _____ at the gum line can be nothing serious or the symptom of a larger problem",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "irritate"
+            },
+            {
+              "letter": "B",
+              "text": "irritable"
+            },
+            {
+              "letter": "C",
+              "text": "irritation"
+            },
+            {
+              "letter": "D",
+              "text": "irritability"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "_____ visits to the dentist are necessary for maintaining good dental health",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Regularly"
+            },
+            {
+              "letter": "B",
+              "text": "Regular"
+            },
+            {
+              "letter": "C",
+              "text": "Regulate"
+            },
+            {
+              "letter": "D",
+              "text": "Regulates"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "The state of dental health in our nation is a cause for concern according to Dr. James Hibbard, president of the\nNational Society of Dentists. Dr. Hibbard expressed his concerns in an article appearing this week in Our Dental\nHealth magazine, which is distributed among dentists and other health care workers throughout the country. \"Most\npeople don't have good dental ______(16)______,\" he says. When people aren't careful about keeping their teeth clean, Dr.\nHibbard warns, the result is _I_Z_ gums, cavities, and even tooth loss. \"Dentists should be firmer about _l_a_ their\npatients to maintain their dental health. Dentists need to do more education with their patients, and patients need to\nfollow their dentists' advice,\" recommends Dr. Hibbard.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "habit"
+              },
+              {
+                "letter": "B",
+                "text": "habits"
+              },
+              {
+                "letter": "C",
+                "text": "habitual"
+              },
+              {
+                "letter": "D",
+                "text": "habitually"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "irritate"
+              },
+              {
+                "letter": "B",
+                "text": "irritant"
+              },
+              {
+                "letter": "C",
+                "text": "irritated"
+              },
+              {
+                "letter": "D",
+                "text": "irritation"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "encourage"
+              },
+              {
+                "letter": "B",
+                "text": "encourages"
+              },
+              {
+                "letter": "C",
+                "text": "encouraging"
+              },
+              {
+                "letter": "D",
+                "text": "to encourage"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "300 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following advertisement and e-mail message.\nAttention dentists! pdaly@dentaloffice.com\nFrom: drbarb@dentalomce.com\nYou know how important it is to have the best equipment Subject: omce equipment\nfor your office. So why settle for less? Evidence shows that attach: Acme Dental Supply\noutdated, under-funcåoning equipment can reduce a dentist's emciency by 50 percent or more. The Acme Dental Peter,\nSupply Company offers state-of-the-art dental equipment at\naffordable rates. Take a look at ffe attached ad. I think we should order\na few things. I like the lighted mirrors and probably\n— Our special lighted dental mirrors illuminate all tooth\ncould use five or six sets, but maybe it's better to\nsurfaces better than any other light on the market. These\nspend no more than $300 on them for now, so I can\nmirrors are on sale this week at just $150 per set of three.\nsee how well they work first. We probably need the\nThat's 25 percent off the usual price.\nupgrade for the record keeping software, too. It will\n— Our automated patient chairs automatically adjust their help you stay caught up with the patient records. I\npositions so that you can always work comfortably, withthink we could do without those CDs, though, don't\nout back or shoulder strain. Available in several models Y'ouP We do better with the radio. You might as well\nand colors. go ahead and order paper, envelopes, and anything\nelse you need for the front omce at the same Hine.\n— Our Dental Office Systems computer software streamlines record keeping so that you will never fall behind\nThanks,\nwith your paperwork. Full version at $500.\nUpgrade is $175.\nBarbara\nOur special edition Dental (he CD set provides hours of\nsoothing music that will keep your patients relaxed You Barbara Hendricks, DDS\ncan focus on your work without being distracted by patient\nanxiety. Choose from String Quartet, Contemporary Jam,\nor Soumds of Nature. $35 per boxed set."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is Peter Daly?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A dentist"
+              },
+              {
+                "letter": "B",
+                "text": "A dental equipment salesman"
+              },
+              {
+                "letter": "C",
+                "text": "A dental patient"
+              },
+              {
+                "letter": "D",
+                "text": "A dentist's office manager"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How many sets of mirrors does Dr. Hendricks want to order?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Two"
+              },
+              {
+                "letter": "B",
+                "text": "Three"
+              },
+              {
+                "letter": "C",
+                "text": "Five"
+              },
+              {
+                "letter": "D",
+                "text": "Six"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Which Acme product is sold to relax patients?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Computer games"
+              },
+              {
+                "letter": "B",
+                "text": "Automated chairs"
+              },
+              {
+                "letter": "C",
+                "text": "Special lights"
+              },
+              {
+                "letter": "D",
+                "text": "CD sets"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word illuminate in the first letter, second paragraph, line 1 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "smooth"
+              },
+              {
+                "letter": "B",
+                "text": "light"
+              },
+              {
+                "letter": "C",
+                "text": "clean"
+              },
+              {
+                "letter": "D",
+                "text": "repair"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word distracted in the first letter, fifth paragraph, line 3 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "interested"
+              },
+              {
+                "letter": "B",
+                "text": "entertained"
+              },
+              {
+                "letter": "C",
+                "text": "bothered"
+              },
+              {
+                "letter": "D",
+                "text": "introduced"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

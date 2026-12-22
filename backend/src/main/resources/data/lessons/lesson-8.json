@@ -1,0 +1,635 @@
+{
+  "lessonId": 8,
+  "title": "Office Procedures",
+  "audioUrl": "/api/exercises/lessons/8/audio",
+  "photoUrl": "/images/lessons/lesson-8.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "appreciation",
+      "been exposed to",
+      "brought in",
+      "casually",
+      "code",
+      "glimpse",
+      "made of",
+      "out of",
+      "outdated",
+      "practices",
+      "reinforced",
+      "verbalize"
+    ],
+    "passage": "How many employees show any {{1}} for their corporate culture? How many executives appreciate what their corporate culture is and what it is {{2}}? It is often {{3}} by the office procedures and routines that have been established over the years. A manager made her mark twenty years ago by dressing {{4}} thereby forever changing the dress {{5}} A director bought from the competition when he ran {{6}} stock and the practice soon became standard. These examples add to a com- Pany's culture. Good employees know what the standard procedures are. This is an important element in recruiting new employees, as well as training workers. When training workers, it is often important to have them read the procedures, write their reactions, and {{7}} their opinions to these practices. This promotes a sense of cooperation between those who establish the {{8}} and those who must follow them. Employees who have been with a company for many years may not be able to identify {{9}} practices because they haven't {{10}} anything else. What happens when a department needs an extra hand? Is a 'temp\" {{11}} or is someone borrowed from another department? The new recruits often ask the questions that allow more senior employees to get a {{12}} of the corporate culture.",
+    "answers": {
+      "1": "appreciation",
+      "2": "made of",
+      "3": "reinforced",
+      "4": "casually",
+      "5": "code",
+      "6": "out of",
+      "7": "verbalize",
+      "8": "practices",
+      "9": "outdated",
+      "10": "been exposed to",
+      "11": "brought in",
+      "12": "glimpse"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/8/audio",
+      "photoUrl": "/images/lessons/lesson-8.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What will the woman tell the man about?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Hiring policies"
+            },
+            {
+              "letter": "B",
+              "text": "Company practices"
+            },
+            {
+              "letter": "C",
+              "text": "How to make a schedule"
+            },
+            {
+              "letter": "D",
+              "text": "The employee's communication problems"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What problem has the man had?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "No one can explain things to him clearly"
+            },
+            {
+              "letter": "B",
+              "text": "He never has time for anything"
+            },
+            {
+              "letter": "C",
+              "text": "No one has time to talk to him"
+            },
+            {
+              "letter": "D",
+              "text": "He isn't familiar with his coworkers"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How does the woman suggest he reinforce their discussion?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By talking to other employees"
+            },
+            {
+              "letter": "B",
+              "text": "By practicing what he hears"
+            },
+            {
+              "letter": "C",
+              "text": "By reviewing the schedule"
+            },
+            {
+              "letter": "D",
+              "text": "By looking at the handbook. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the speaker?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A software trainer"
+            },
+            {
+              "letter": "B",
+              "text": "A hardware salesman"
+            },
+            {
+              "letter": "C",
+              "text": "A new computer owner"
+            },
+            {
+              "letter": "D",
+              "text": "A scientist from R&D"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What will they do today?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Choose new software"
+            },
+            {
+              "letter": "B",
+              "text": "Review their computer skitls"
+            },
+            {
+              "letter": "C",
+              "text": "Hire a specialist"
+            },
+            {
+              "letter": "D",
+              "text": "Take apart the CPU. the best response"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What will they do after the speaker finishes?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Spend a lot of time practicing"
+            },
+            {
+              "letter": "B",
+              "text": "Watch a television program"
+            },
+            {
+              "letter": "C",
+              "text": "Have lunch"
+            },
+            {
+              "letter": "D",
+              "text": "Attend a board meeting"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The crew is cleaning the glass.\n(B) The workers are not dressed casually.\n(C) The golfers are practicing their game.\n(D) The waiters are bringing in food.\nPart 2: Question—Response\nNumber 2.\nCan young workers really appreciate what it meant to\npublish a book before computers were around?\n(A) They are thankful.\n(B) Our youngest employee is a published author.\n(C) Of course they can't.\nNumber 3.\nWhat is silicon made of?\n(A) The sale is still on.\n(B) We're out of intercoms.\n(C) Sand.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[MJ I appreciate the fact that you have taken time out of\nyour schedule to come and talk to me.\n[W] I want to make sure that you understand the\npractices of the company.\n[MI It seems difficult for other employees to give me a\nverbal explanation of the practices, although they\ndefinitely are familiar with them.\n[W] Everything is outlined in writing in the Employee\nHandbook. You can look through that later to reinforce\nwhat we will talk about today.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThis training is designed to reinforce and strengthen\nyour current computer skills. We realty don't have the\ntime to introduce these programs from the start, and\nwe'll only have limited time for practice today. What we\nwant to do is verbally cover the main functions of the\nprogram and make sure that you're all exposed to some\nof the features of the newer version. So, at least you'll\nget a glimpse of what the newer version of the program\nhas to offer. 0K, let's get started. I promised to finish\nbefore noon, when lunch will be served for everyone in\nthe board room."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Ms. Handa was unable to express her for all that her colleagues had done for her",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "appreciation"
+            },
+            {
+              "letter": "B",
+              "text": "appreciated"
+            },
+            {
+              "letter": "C",
+              "text": "appreciating"
+            },
+            {
+              "letter": "D",
+              "text": "appreciates"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The programmer is _____ the message so that it's not accessible to everyone",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "code"
+            },
+            {
+              "letter": "B",
+              "text": "coding"
+            },
+            {
+              "letter": "C",
+              "text": "coded"
+            },
+            {
+              "letter": "D",
+              "text": "coder"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It looks like this disk was _____ to intense heat, because it's warped and pocked",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "expose"
+            },
+            {
+              "letter": "B",
+              "text": "exposed"
+            },
+            {
+              "letter": "C",
+              "text": "exposing"
+            },
+            {
+              "letter": "D",
+              "text": "exposure"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ of answering each telephone call on the third ring requires a dedicated receptionist",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "practices"
+            },
+            {
+              "letter": "B",
+              "text": "practical"
+            },
+            {
+              "letter": "C",
+              "text": "practiced"
+            },
+            {
+              "letter": "D",
+              "text": "practice"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Human Resources tries to employees' understanding by offering workshops twice a year",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "reinforce"
+            },
+            {
+              "letter": "B",
+              "text": "reinforcing"
+            },
+            {
+              "letter": "C",
+              "text": "reinforced"
+            },
+            {
+              "letter": "D",
+              "text": "reinforcement"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Senior employees are often asked to office procedures",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "verbally"
+            },
+            {
+              "letter": "B",
+              "text": "verbalize"
+            },
+            {
+              "letter": "C",
+              "text": "verbal"
+            },
+            {
+              "letter": "D",
+              "text": "verbalizing"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Notice—Casual Fridays\nA number of staff members have expressed an interest in Casual Friday. I realize that this custom 16 in many\noffices nowadays. I appreciate the fact that many of you have discussed this matter with me ______(17)______, and pointed out\nthat our strict dress code is outdated. Because so many people have expressed an interest in dressing casually once\na week, we will have Casual Friday in this office starting next week. While we want to be relaxed, we do not want\n_1.8— our coworkers to styles of dress that may make them feel uncomfortable. So, while the dress code will be\nrelaxed, it does not mean that you can wear anything you want. Shoes and shirts are required, and beach and gym\nattire are unacceptable.\nAmanda Jones, Director",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "practices"
+              },
+              {
+                "letter": "B",
+                "text": "practiced"
+              },
+              {
+                "letter": "C",
+                "text": "is practiced"
+              },
+              {
+                "letter": "D",
+                "text": "is practicing"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "verb"
+              },
+              {
+                "letter": "B",
+                "text": "verbal"
+              },
+              {
+                "letter": "C",
+                "text": "verbally"
+              },
+              {
+                "letter": "D",
+                "text": "verbalize"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "expose"
+              },
+              {
+                "letter": "B",
+                "text": "to expose"
+              },
+              {
+                "letter": "C",
+                "text": "exposing"
+              },
+              {
+                "letter": "D",
+                "text": "have exposed"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "50 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following article.\nWhen you bring in a new employee, it is important\nto make sure that he or she understands the usual\nomce procedures as well as the codes of behavior.\nThese things should be outlined clearly in the\nemployee handbook. New employees should\nunderstand that they are expected to do more than\njust glimpse at the handbook and then hide it in a\ndrawer. A thorough reading of it will help them\nunderstand many things they need to know about\nthe workplace culture. Employees also appreciate\nverbal reinforcement. Supervisors should let them\nImow when they have completed a job well, or if\nthey are bending the rules too far. More experienced coworkers can be asked to support new\nemployees while they are getting used to their new\npositions and explain procedures to them, but ultimately it is the supervisor's responsibility to make\nsure that the normal office practices are carried\nout. When everyone understands what is expected,\nthen the office procedures run more smoothly In\nfact, it is not a bad idea to review the codes and\nprocedures with the entire staff from time to time.\nThis can be done on a regular basis at staff meetings, or it can be part of a fraining session."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What should new employees do with the handbook?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Read it quickly"
+              },
+              {
+                "letter": "B",
+                "text": "Study it completely"
+              },
+              {
+                "letter": "C",
+                "text": "Hide it in a drawer"
+              },
+              {
+                "letter": "D",
+                "text": "Share it with coworkers"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What should the supervisor do when an employee breaks a rule?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Punish her"
+              },
+              {
+                "letter": "B",
+                "text": "Fire her"
+              },
+              {
+                "letter": "C",
+                "text": "Tell her"
+              },
+              {
+                "letter": "D",
+                "text": "Retrain her"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How can experienced coworkers help new employees?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "By writing a new handbook"
+              },
+              {
+                "letter": "B",
+                "text": "By explaining office procedures"
+              },
+              {
+                "letter": "C",
+                "text": "By inviting them to staff meetings"
+              },
+              {
+                "letter": "D",
+                "text": "By telling the supervisor when a rule has been broken"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The words bring in in line 1, are closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "invite"
+              },
+              {
+                "letter": "B",
+                "text": "train"
+              },
+              {
+                "letter": "C",
+                "text": "hire"
+              },
+              {
+                "letter": "D",
+                "text": "meet"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word codes in line 3, is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "rules"
+              },
+              {
+                "letter": "B",
+                "text": "lessons"
+              },
+              {
+                "letter": "C",
+                "text": "mistakes"
+              },
+              {
+                "letter": "D",
+                "text": "types"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

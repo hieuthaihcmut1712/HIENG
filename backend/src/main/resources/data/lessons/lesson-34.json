@@ -1,0 +1,635 @@
+{
+  "lessonId": 34,
+  "title": "Cooking as a Career",
+  "audioUrl": "/api/exercises/lessons/34/audio",
+  "photoUrl": "/images/lessons/lesson-34.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "accustomed",
+      "apprenticeship",
+      "culinary",
+      "demanding",
+      "drawn",
+      "incorporate",
+      "influx",
+      "methods",
+      "outlet",
+      "profession",
+      "relinquish",
+      "themes"
+    ],
+    "passage": "When people start thinking about careers, they may be looking for an {{1}} for their creativity. Many people are {{2}} to cooking as a career and see it as a {{3}} not merely a trade. The restaurant business is {{4}} and needs a constant {{5}} of new talent. Chefs {{6}} ingredients and {{7}} of cooking from around the world into successful menus. Most chefs offer meals that are variations on standard {{8}} They will try to stretch their patrons' range of food tastes by takng food that is still recognized as traditional and infusing it with something new, like a rare spice or seasoning. People {{9}} to certain tastes and textures arent going to {{10}} their preferences immediately. Chefs attend {{11}} school or train in restaurants with experienced chefs, in an {{12}} For those of you who like hands-on creativity, being a chef might be a good choice.",
+    "answers": {
+      "1": "outlet",
+      "2": "drawn",
+      "3": "profession",
+      "4": "demanding",
+      "5": "influx",
+      "6": "incorporate",
+      "7": "methods",
+      "8": "themes",
+      "9": "accustomed",
+      "10": "relinquish",
+      "11": "culinary",
+      "12": "apprenticeship"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/34/audio",
+      "photoUrl": "/images/lessons/lesson-34.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "According to the conversation, what do good chefs do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Demand a lot from their assistants"
+            },
+            {
+              "letter": "B",
+              "text": "Manage their restaurants well"
+            },
+            {
+              "letter": "C",
+              "text": "Attract customers"
+            },
+            {
+              "letter": "D",
+              "text": "Influence new chefs"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman think of cooking as a career?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It pays well"
+            },
+            {
+              "letter": "B",
+              "text": "It's hard to manage"
+            },
+            {
+              "letter": "C",
+              "text": "It's not worth the effort"
+            },
+            {
+              "letter": "D",
+              "text": "It's very demanding"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man plan to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Take more rests"
+            },
+            {
+              "letter": "B",
+              "text": "Eat at restaurants more often"
+            },
+            {
+              "letter": "C",
+              "text": "Become a chef"
+            },
+            {
+              "letter": "D",
+              "text": "Practice cooking best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is this talk for?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Cooking instructors"
+            },
+            {
+              "letter": "B",
+              "text": "People who work in the culinary arts"
+            },
+            {
+              "letter": "C",
+              "text": "People looking for a profession"
+            },
+            {
+              "letter": "D",
+              "text": "Career counselors"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What kind of people are attracted to the cooking profession?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Bored"
+            },
+            {
+              "letter": "B",
+              "text": "Demanding"
+            },
+            {
+              "letter": "C",
+              "text": "Exciting"
+            },
+            {
+              "letter": "D",
+              "text": "Creative"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What does the speaker recommend to become a professional chef?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Becoming an apprentice"
+            },
+            {
+              "letter": "B",
+              "text": "Reading cookbooks"
+            },
+            {
+              "letter": "C",
+              "text": "Visiting restaurants around the world"
+            },
+            {
+              "letter": "D",
+              "text": "Attending a culinary school"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1\nThe chef is instructing the apprentices.\n(B) The professionals are chopping the food.\n(C) The customers are demanding menus.\n(D) The designers are incorporating fish motifs\ninto the décor.\nPart 2: Question—Response\nNumber 2.\nHow did you decide to enter the cooking profession?\n(A) Yes, I'm still looking for a profession.\n(B) The kitchen door is to your right.\n(C) I've always wanted to work in a restaurant.\nNumber 3.\nHow do you plan to draw new customers to the\nrestaurant?\n(A) Yes, I'm accustomed to eating here.\n(B) We will expand the menu and offer new\nspecials.\n(C) We saw several new customers there.\nPart 3; Conversation\nNumbers 4 through 6 relate to the following\nconversation-\n[W] There's been a iarge influx of new chefs recently.\nAnd they're all demanding high salaries.\n[M] Good chefs manage to draw customers into\nrestaurants, so they're worth the salaries they're paid.\n[W] Yes, the good ones are. For a skilled, professional\nchef, cooking can be quite a profitable career.\n[M] I suppose you're right, though I can't see becoming\na chef myself. I have no interest in practicing the\nculinary arts. But I do enjoy the results of a good chef's\nwork. Let's plan to eat out more often.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nAre you trying to decide on a profession? Don't forget to\nconsider a career in the culinary arts. Many people find\nprofessional cooking to be an excellent outlet for their\ncreativity. It's a demanding but exciting career with\nnumerous opportunities. It is important to become welltrained in this profession. Don't be fooled into thinking\nthat an apprenticeship is enough. People who plan to\nbecome chefs should enroll in an accredited culinary\nschool. There they will learn the methods used by the\nbest restaurants all around the world. Graduates of\nculinary schools become chefs, caterers, cooking\ninstructors, and more. Join the many creative people\nwho have been drawn to the cooking profession. You'll\nnever be bored!"
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Susannah is having a hard time becoming to the long hours of her job at the restaurant",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "custom"
+            },
+            {
+              "letter": "B",
+              "text": "customs"
+            },
+            {
+              "letter": "C",
+              "text": "accustoms to"
+            },
+            {
+              "letter": "D",
+              "text": "accustomed to"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The student accepted a six-month _____ with a famous chef",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "apprentice"
+            },
+            {
+              "letter": "B",
+              "text": "apprenticed"
+            },
+            {
+              "letter": "C",
+              "text": "apprenticing"
+            },
+            {
+              "letter": "D",
+              "text": "apprenticeship"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The patrons at this restaurant are often but they usually tip well",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "demands"
+            },
+            {
+              "letter": "B",
+              "text": "demanded"
+            },
+            {
+              "letter": "C",
+              "text": "demanding"
+            },
+            {
+              "letter": "D",
+              "text": "demand"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I love this chef's cooking style, which _____ so many different tastes,",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "incorporation"
+            },
+            {
+              "letter": "B",
+              "text": "incorporates"
+            },
+            {
+              "letter": "C",
+              "text": "incorporating"
+            },
+            {
+              "letter": "D",
+              "text": "incorporator"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The experienced chef was _____ about the way he prepared his award-winning dish",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "method"
+            },
+            {
+              "letter": "B",
+              "text": "methodical"
+            },
+            {
+              "letter": "C",
+              "text": "methodically"
+            },
+            {
+              "letter": "D",
+              "text": "methodology"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ attitude of the staff is one of the keys to a restaurant's success",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "professional"
+            },
+            {
+              "letter": "B",
+              "text": "professionalism"
+            },
+            {
+              "letter": "C",
+              "text": "profession"
+            },
+            {
+              "letter": "D",
+              "text": "professionally"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "More and more people are choosing to become professional chefs. The number of students enrolled in culinary\nschools is growing every year. People choose this career for different reasons. Some _1_6_ to a cooking career\nbecause of a love of food. Others find that cooking is the perfect ______(17)______ for their creativity. People traditionally think\nof Paris as the city where professional chefs are trained. However, fine culinary schools can be found all over the\nworld. The ______(18)______ of a cooking career are great, but there are also many rewards.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "draw"
+              },
+              {
+                "letter": "B",
+                "text": "are drawn"
+              },
+              {
+                "letter": "C",
+                "text": "have drawn"
+              },
+              {
+                "letter": "D",
+                "text": "are drawing"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "outlay"
+              },
+              {
+                "letter": "B",
+                "text": "output"
+              },
+              {
+                "letter": "C",
+                "text": "outage"
+              },
+              {
+                "letter": "D",
+                "text": "outlet"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "demand"
+              },
+              {
+                "letter": "B",
+                "text": "demands"
+              },
+              {
+                "letter": "C",
+                "text": "demanders"
+              },
+              {
+                "letter": "D",
+                "text": "demanding"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "216 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following article.\nWelcome to the National Institute of the Culinary\nArts, You have chosen to enter a highly rewarding\nprofession. People are drawn to this career for\nmany different reasons, but you all have scnnething\nin common—an appreciation of fine food. At the\ninstitute you will have the opportunity to study\nwith some of the most highly skilled chefs in the\nworld. In order to take the best advantage of this\nopportunity, you need to approach it with an open\nmind. Be ready to relinquish your old ideas about\ncooking and take in new ideas about the most artistic methods of preparing food. While at the institute, you will become accustomed to long hours,\nhard work, and also wonderful results. By the time\nyou have finished with your coursework and are\nready to start your apprenticeship, you will feel that\nyou have accomplished much more than you ever\nexpected to here at the institllte. Please take the\ntime to look over the following pages carefully as\nthey contain all the information you need about\ncourse requirements, textbooks, apprenticeship\nopportunities, and the instructors at the institute."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is the audience for this article?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Students"
+              },
+              {
+                "letter": "B",
+                "text": "Instructors"
+              },
+              {
+                "letter": "C",
+                "text": "Working chefs"
+              },
+              {
+                "letter": "D",
+                "text": "Restaurant patrons"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What kind of place is the institute?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A restaurant"
+              },
+              {
+                "letter": "B",
+                "text": "A bookstore"
+              },
+              {
+                "letter": "C",
+                "text": "An art school"
+              },
+              {
+                "letter": "D",
+                "text": "A cooking school"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does the writer ask the readers to do?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Start cooking"
+              },
+              {
+                "letter": "B",
+                "text": "Order more courses"
+              },
+              {
+                "letter": "C",
+                "text": "Keep reading"
+              },
+              {
+                "letter": "D",
+                "text": "Enjoy fine food"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word relinquish in line 10 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "let go"
+              },
+              {
+                "letter": "B",
+                "text": "add to"
+              },
+              {
+                "letter": "C",
+                "text": "share"
+              },
+              {
+                "letter": "D",
+                "text": "discuss"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The words accustomed to in line 13 are closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "interested in"
+              },
+              {
+                "letter": "B",
+                "text": "tired from"
+              },
+              {
+                "letter": "C",
+                "text": "bored by"
+              },
+              {
+                "letter": "D",
+                "text": "used to"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

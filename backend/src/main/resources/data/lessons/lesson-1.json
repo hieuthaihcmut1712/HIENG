@@ -1,0 +1,635 @@
+{
+  "lessonId": 1,
+  "title": "Contracts",
+  "audioUrl": "/api/exercises/lessons/1/audio",
+  "photoUrl": "/images/lessons/lesson-1.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "abide by",
+      "agreement",
+      "assurance",
+      "cancel",
+      "determine",
+      "engaging",
+      "establishment",
+      "obligates",
+      "parties",
+      "provide",
+      "resolve",
+      "specifies"
+    ],
+    "passage": "Contracts are an integral part of the workplace. In simple terms, contracts are an {{1}} between two or more {{2}} that {{3}} terms and {{4}} the parties to follow them. Contracts often include the amount that a client will pay contractors and what services will be provided. For example, in your office, you may have a contract that provides {{5}} that your copier machine or phones will be repaired within a certain amount of time. This service can either be done off-site or at your {{6}} A contract often states ways to {{7}} if quality of work delivered is acceptable. Well-written contracts usually {{8}} ways to {{9}} problems like these when they happen. Before {{10}} in a contract, both parties should think carefully, as they will have to {{11}} BLANK the conditions specified in it. A contract usually specifies how the two parties can {{12}} it if either party fails to meet the terms.",
+    "answers": {
+      "1": "agreement",
+      "2": "parties",
+      "3": "specifies",
+      "4": "obligates",
+      "5": "assurance",
+      "6": "establishment",
+      "7": "determine",
+      "8": "provide",
+      "9": "resolve",
+      "10": "engaging",
+      "11": "abide by",
+      "12": "cancel"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/1/audio",
+      "photoUrl": "/images/lessons/lesson-1.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What problem do the speakers have with the computer company?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It won't renew the contract"
+            },
+            {
+              "letter": "B",
+              "text": "It can't repair the computer"
+            },
+            {
+              "letter": "C",
+              "text": "It sends incorrect bills"
+            },
+            {
+              "letter": "D",
+              "text": "It charges them for extra spare parts"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the contract run out?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In two months"
+            },
+            {
+              "letter": "B",
+              "text": "In nine months"
+            },
+            {
+              "letter": "C",
+              "text": "In one year"
+            },
+            {
+              "letter": "D",
+              "text": "In four years"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman suggest doing?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Asking the company to write a new contract"
+            },
+            {
+              "letter": "B",
+              "text": "Canceling the contract"
+            },
+            {
+              "letter": "C",
+              "text": "Renewing the contract"
+            },
+            {
+              "letter": "D",
+              "text": "Waiting until the contract runs out. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is talking?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A lawyer"
+            },
+            {
+              "letter": "B",
+              "text": "An upset signer of the contract"
+            },
+            {
+              "letter": "C",
+              "text": "A secretary"
+            },
+            {
+              "letter": "D",
+              "text": "Someone who has canceled his agreement"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Which part of the contract are they looking at?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A cancellation clause"
+            },
+            {
+              "letter": "B",
+              "text": "The assurance of quality"
+            },
+            {
+              "letter": "C",
+              "text": "The agreement on payment"
+            },
+            {
+              "letter": "D",
+              "text": "A provision in case of bankruptcy"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When can the parties sign the contract?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In two days"
+            },
+            {
+              "letter": "B",
+              "text": "At the end of the week"
+            },
+            {
+              "letter": "C",
+              "text": "Next week"
+            },
+            {
+              "letter": "D",
+              "text": "In thirty days"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The signers are having a party.\n(B) The men are signing an agreement.\n(C) The provisions are in the cabinet.\n(D) The cancelled flight is on the tarmac.\nPart 2: Question—Response\nNumber 2.\nYou were engaged when you bought the car, right?\n(A) Yes, it's in the cage by the cart.\n(B) No, my fiancé can't drive.\n(C) We bought the car in March.\nNumber 3.\nHaven't you resolved that problem yet?\n(A) We're working on it.\n(B) We have both letters.\n(C) You have my assurance.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] Do you think we will ever resolve our difficulties with\nthe computer company? They keep charging us for\nextra services that they haven't provided.\n[W] They've assured me several times that they will\ncorrect our bills, but they haven't done it yet.\n[M] Last month they charged us for repair services that\nwe never ordered. Maybe we should cancel their\nservices now and find another provider.\n[W] No, we signed an agreement to use their services\nfor only a year. There's just two months left on that\ncontract, then we can sign with a different company.\nComprehension Exercises\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThe last provision in the contract states that if either\nparty determines it is in his best interest to cancel the\ncontract, he is obligated to inform the other immediately\nof his intention. If you both agree, we can specify that\nthe canceling party must communicate his intent at least\nthirty days prior to cancellation. All the rest seems to be\nin order. I can have my assistant write up the agreement\nand have it ready for the two of you to sign at the end of\nthe week."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The two sides were no closer to a final _____ at midnight than they were at noon",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "agreement"
+            },
+            {
+              "letter": "B",
+              "text": "agreeable"
+            },
+            {
+              "letter": "C",
+              "text": "agree"
+            },
+            {
+              "letter": "D",
+              "text": "agreed"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Our union representative _____ members that our rights would be defended",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "assured"
+            },
+            {
+              "letter": "B",
+              "text": "assurance"
+            },
+            {
+              "letter": "C",
+              "text": "assuredly"
+            },
+            {
+              "letter": "D",
+              "text": "assure"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If you _____ your reservation 48 hours in advance, you will not be billed",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "will cancel"
+            },
+            {
+              "letter": "B",
+              "text": "cancel"
+            },
+            {
+              "letter": "C",
+              "text": "cancellation"
+            },
+            {
+              "letter": "D",
+              "text": "canceled"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I don't feel any _____ to give my boss more than two weeks notice when I leave",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "oblige"
+            },
+            {
+              "letter": "B",
+              "text": "obligatory"
+            },
+            {
+              "letter": "C",
+              "text": "obliged"
+            },
+            {
+              "letter": "D",
+              "text": "obligation"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ for terminating the contract were not discussed",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "provide"
+            },
+            {
+              "letter": "B",
+              "text": "provisions"
+            },
+            {
+              "letter": "C",
+              "text": "provider"
+            },
+            {
+              "letter": "D",
+              "text": "provisioning"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The contract calls for the union to _____ who their bargaining representative will be",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "specific"
+            },
+            {
+              "letter": "B",
+              "text": "specification"
+            },
+            {
+              "letter": "C",
+              "text": "specifying"
+            },
+            {
+              "letter": "D",
+              "text": "specify"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Rental Property for Everyone\nMore and more people are investing in rental property these days. Whether you have a small apartment in your house\nto rent, or decide to invest in an apartment or office building, rental property can provide extra income for you and\nyour family. What does every landlord need to know?\nLeases\nA lease is an 16 between a landlord and a tenant. Standard leases are available at most office supply stores,\nand many property owners find them quite satisfactory. Read the standard lease carefully to determine if it meets the\nneeds of your situation. You may want to make some additional ______(17)______. You may want to add a pet clause, for exampie, or make different specifications pertaining to the security deposit. If you decide to make changes to the standard\nlease, you should meet with a lawyer. The lease is the most important tool you have if you need to resolve a dispute\nwith your tenant. When you have a lease written by a lawyer, you ______(18)______ that you have the protection you need.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "agree"
+              },
+              {
+                "letter": "B",
+                "text": "agreed"
+              },
+              {
+                "letter": "C",
+                "text": "agreeable"
+              },
+              {
+                "letter": "D",
+                "text": "agreement"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "provision"
+              },
+              {
+                "letter": "B",
+                "text": "provisions"
+              },
+              {
+                "letter": "C",
+                "text": "provider"
+              },
+              {
+                "letter": "D",
+                "text": "providers"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "assure"
+              },
+              {
+                "letter": "B",
+                "text": "will assure"
+              },
+              {
+                "letter": "C",
+                "text": "are assuring"
+              },
+              {
+                "letter": "D",
+                "text": "are assured"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "6 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following letter and form.\nSantos Office Cleaners Santoé Office Cleaners\n112 Main St. Customer Questionnaire\nWindsor, Ontario\nDate contract signed: March 23, 20—\nDecember 15, 20—\nIYpe of facility:\nMr. James Harrison @ single office\n17 Hartland Road omce building\nWindsor, Ontario private home\nÜ other\nDear Mr. Harrison,\nFrequency of service:\nWe are very sorry that you have decided to cancel your daily\ncleaning service contract with us. In order to assure E weekly\nthat we provide our customers with the best possible O monthly\nservice, we always fry to determine the reasons for O other\ncontact cancellations. Please take a few minutes to fill\nout the enclosed form. This is for our information only; Reason for contract cancellation (choose one):\ncompleting the form does not obligate you to buy any O no longer need service\nproduct or enter into any new agreement with our O signed contract with a different company\ncompany. We appreciate your cooperation. If at any E payrnent dispute not satisfactorily resolved\ntime in the future you decide to renew your contract O specific complaint not resolved\nwith us, please don't hesitate to contact me. O other\nSincerely, Comments: I was always saåsfied with the service\nprovided by your employees. However. I am frustrated\nRosa Santos by your inabiliY to resolve the payment issues.\nOwner"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the purpose of the letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "To find out why Mr. Harrison no longer wants this service"
+              },
+              {
+                "letter": "B",
+                "text": "To ask Mr. Harrison to renew his contract"
+              },
+              {
+                "letter": "C",
+                "text": "To advertise new services provided by the company"
+              },
+              {
+                "letter": "D",
+                "text": "To offer the customer a better contract"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is Ms. Santos's business?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Customer relations"
+              },
+              {
+                "letter": "B",
+                "text": "Cleaning service"
+              },
+              {
+                "letter": "C",
+                "text": "Contract review"
+              },
+              {
+                "letter": "D",
+                "text": "Conflict resolution"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why did this customer cancel the contract?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The company damaged something in his office"
+              },
+              {
+                "letter": "B",
+                "text": "The employees provided unsatisfactory service"
+              },
+              {
+                "letter": "C",
+                "text": "He had a disagreement about his bill"
+              },
+              {
+                "letter": "D",
+                "text": "He doesn't want this type of service anymore"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word assure in letter one, line 2, is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "guarantee"
+              },
+              {
+                "letter": "B",
+                "text": "discover"
+              },
+              {
+                "letter": "C",
+                "text": "prove"
+              },
+              {
+                "letter": "D",
+                "text": "advertise"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word specific in form two, line 15, is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "personal"
+              },
+              {
+                "letter": "B",
+                "text": "important"
+              },
+              {
+                "letter": "C",
+                "text": "repeated"
+              },
+              {
+                "letter": "D",
+                "text": "particular"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

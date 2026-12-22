@@ -1,0 +1,635 @@
+{
+  "lessonId": 4,
+  "title": "Business Planning",
+  "audioUrl": "/api/exercises/lessons/4/audio",
+  "photoUrl": "/images/lessons/lesson-4.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "address",
+      "avoid",
+      "demonstrate",
+      "develop",
+      "evaluation",
+      "gathering",
+      "offered",
+      "primary",
+      "risks",
+      "strategy",
+      "strength",
+      "substitute"
+    ],
+    "passage": "Every business must {{1}} a business plan. The business plan's {{2}} purpose is to improve the entrepreneur's control over the business and to help him {{3}} common mistakes. It is not an overstatement to say that a business will fail or succeed on the {{4}} of its business plan, so there is no {{5}} for a welt-prepared plan. The business plan documents the {{6}} for growing the business. Think of the business plan as a road map that describes in which direction the company is going, what its goals are, and how it is going to get there. In developing the plan, the entrepreneur will conduct research to determine a systematic and realistic {{7}} of the company's chances for success in the marketplace. In creating the plan, the entrepreneur must research the company's target market and define its potential. The entrepreneur must be able to prove through research that customers in the market need the good or service that is {{8}} and that a sufficient number of potential customers exists to support the business. A business plan also looks at the {{9}} the business faces. Chief among these is competitors. The business plan must analyze the company's competition by {{10}} information on competitors' market share, products, and strategies. The plan should {{11}} what distinguishes the entrepreneur's products or services from others already in the market. It is also common for businesses to fail because the owner fails to invest or seek sufficient capital to run the business. A good business plan should {{12}} this issue as well.",
+    "answers": {
+      "1": "develop",
+      "2": "primary",
+      "3": "avoid",
+      "4": "strength",
+      "5": "substitute",
+      "6": "strategy",
+      "7": "evaluation",
+      "8": "offered",
+      "9": "risks",
+      "10": "gathering",
+      "11": "demonstrate",
+      "12": "address"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/4/audio",
+      "photoUrl": "/images/lessons/lesson-4.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How do the speakers feel about Alexa's business plan?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She has gathered too much data"
+            },
+            {
+              "letter": "B",
+              "text": "She has taken on too much risk"
+            },
+            {
+              "letter": "C",
+              "text": "She has made many obvious mistakes"
+            },
+            {
+              "letter": "D",
+              "text": "She is serious-minded and cautious"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How will the man help Alexa?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By doing market research"
+            },
+            {
+              "letter": "B",
+              "text": "By searching for an office"
+            },
+            {
+              "letter": "C",
+              "text": "By pointing out her mistakes"
+            },
+            {
+              "letter": "D",
+              "text": "By nominating her for an award"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "According to the man, what is the most important strategy for success?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Investing in a good sound system"
+            },
+            {
+              "letter": "B",
+              "text": "Having a good business plan"
+            },
+            {
+              "letter": "C",
+              "text": "Eliminating all risk"
+            },
+            {
+              "letter": "D",
+              "text": "Studying the market. best answer"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the topic of the talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Long-term growth plans"
+            },
+            {
+              "letter": "B",
+              "text": "An offer for a leveraged buyout"
+            },
+            {
+              "letter": "C",
+              "text": "How to minimize risk"
+            },
+            {
+              "letter": "D",
+              "text": "Where to borrow funds"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How will the company fund its growth?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Bank loans"
+            },
+            {
+              "letter": "B",
+              "text": "Profits"
+            },
+            {
+              "letter": "C",
+              "text": "Sale of stocks"
+            },
+            {
+              "letter": "D",
+              "text": "Owner investment. the best response"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When will the evaluation begin?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "At the end of this year"
+            },
+            {
+              "letter": "B",
+              "text": "At the beginning of next year"
+            },
+            {
+              "letter": "C",
+              "text": "In two years"
+            },
+            {
+              "letter": "D",
+              "text": "In a few years"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The managers are planning a strategy.\n(B) The president is dressing for dinner.\nThe primary shape is round.\n(D) The demonstrators are avoiding the meeting.\nPart 2: Question—Response\nNumber 2.\nHave you addressed the cost of infrastructure in your\nbusiness plan?\n(A) Those costs are all factored in.\n(B) No, we can't dress so casually.\n(C) These structures are higher than we had\nplanned.\nNumber 3.\nIn what ways has the restaurant grown or developed?\n(A) Its own vegetables in the back gardens.\n(B) It's now a national chain.\nIt is taller and stronger.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[W] Alexa is developing a business plan. I told her you\nmight be able to help her with the market research.\n[MI I'd be happy to offer to help with that. I'm very\nproud of her. Going into business for yourself can be\nrisky but very rewarding.\n[WI I know she is very serious about careful planning to\navoid making obvious mistakes.\n[MI Yes, she has the right approach. The most\nimportant strategy for success is to start with a sound\nbusiness plan.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nNow let's turn to page seventeen of the business plan.\nThis section addresses our strategy for long-term\ndevelopment of the company. In order to minimize risk\nover the long haul, we hope to grow only as quickly as\nthe company can support. In other words, we want to\navoid more borrowing so that the primary funding for\ngrowth comes from profits. We believe that this is the\nbest way to develop a strong company that will not be\nseriously harmed by temporary downtums in the market.\nOn page eighteen you will see our evaluation method\noutlined. The first phase of the evaluation of our\nbusiness plan is set to begin early next year."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "You cannot _____ learning how to use the new software as it will be needed in daily operations from now on",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "avoid"
+            },
+            {
+              "letter": "B",
+              "text": "avoided"
+            },
+            {
+              "letter": "C",
+              "text": "avoiding"
+            },
+            {
+              "letter": "D",
+              "text": "avoidance"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I don't want to intrude, but would you like me to how to use that machine?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "demonstrate"
+            },
+            {
+              "letter": "B",
+              "text": "demonstration"
+            },
+            {
+              "letter": "C",
+              "text": "demonstrative"
+            },
+            {
+              "letter": "D",
+              "text": "demonstrator"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "While you are _____ your business plan, it is a good idea to keep a resource library of valuable materials",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "develop"
+            },
+            {
+              "letter": "B",
+              "text": "development"
+            },
+            {
+              "letter": "C",
+              "text": "developing"
+            },
+            {
+              "letter": "D",
+              "text": "developer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After you turn in your business plan, you will receive a written _____ of your work within two weeks",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "evaluator"
+            },
+            {
+              "letter": "B",
+              "text": "evaluative"
+            },
+            {
+              "letter": "C",
+              "text": "evaluate"
+            },
+            {
+              "letter": "D",
+              "text": "evaluation"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "If we think _____ , we can come up with a plan that promises success",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "strategize"
+            },
+            {
+              "letter": "B",
+              "text": "strategic"
+            },
+            {
+              "letter": "C",
+              "text": "strategically"
+            },
+            {
+              "letter": "D",
+              "text": "strategist"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It is now legal to _____ a generic brand drug for a prescription medicine if you have the patient's consent",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "substitute"
+            },
+            {
+              "letter": "B",
+              "text": "substituted"
+            },
+            {
+              "letter": "C",
+              "text": "substituting"
+            },
+            {
+              "letter": "D",
+              "text": "substitution"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Memo\nTo: Stephen Saunders, President\nFrom: Willa Richardson, Marketing Department\nChanges in market\nIn order to address the changes that are currently taking place in the market, I believe we need to modify our business plan. I ______(16)______ data for the past several months. The information clearly shows that younger and younger people are becoming interested in purchasing products such as ours. We need to develop a __I_Z_ to reach this younger\nage group. We need to redirect some of our resources toward this goal. I think that if we make this a priority over the\nnext year, we will have a much _l_a_ position against our competitors. If we don't, we risk losing the market share\nthat we already have. would like to share the results of my research with you. It demonstrates the need to focus our\nenergy toward this younger age group. Please let me know if we can meet this week to discuss it.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "gather"
+              },
+              {
+                "letter": "B",
+                "text": "am gathering"
+              },
+              {
+                "letter": "C",
+                "text": "had gathered"
+              },
+              {
+                "letter": "D",
+                "text": "have been gathering"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "strategy"
+              },
+              {
+                "letter": "B",
+                "text": "strategize"
+              },
+              {
+                "letter": "C",
+                "text": "strategic"
+              },
+              {
+                "letter": "D",
+                "text": "strategically"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "strong"
+              },
+              {
+                "letter": "B",
+                "text": "more strong"
+              },
+              {
+                "letter": "C",
+                "text": "stronger"
+              },
+              {
+                "letter": "D",
+                "text": "strongest"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "24 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following article.\nWhen developing a plan for a new business, the\nentrepreneur quite naturally wants to eliminate\nrisk. M,7hile it is impossible to avoid some risk, ffe\ngoal is to m.mim.ize itas much as possible. How can\nwe do this? Thorough research and careful planning are åne keys. There are two parts to good\nresearch First, you must demonstrate that there is\na need for the product or service you plan to offer.\nAre there enough people out there who would be\nwilling to pay for it? Second, you must look at your\ncompetition. do you have to offer that your\ncompetitors do not? Is your product or service of\nbetter quality in some way? Is it cheaper or more\neasily available? Is there a niche the market åat\nyour competiton are not addressing? If what you\nhave to offer is identical to what your competitors\nare offering, your business is not likely to be successful. These are some to consider when\nevaluating how well you can measure up agü1St\nthe competition. Once you have evaluated a need\nfor your product or servicz and determined how\nyours will be different from your competitors', you\nare ready to begin the next part of your plan—\nfinancing."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is this article mostly about?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Financing new businesses"
+              },
+              {
+                "letter": "B",
+                "text": "How to price products"
+              },
+              {
+                "letter": "C",
+                "text": "The need for research"
+              },
+              {
+                "letter": "D",
+                "text": "The best marketing strategies"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does the author say about risk?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "We should try to reduce it"
+              },
+              {
+                "letter": "B",
+                "text": "We must avoid it"
+              },
+              {
+                "letter": "C",
+                "text": "We can eliminate it with careful planning"
+              },
+              {
+                "letter": "D",
+                "text": "It is the key to success"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "According to the article, what can lead to the failure of a new business?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Offering a cheaper product"
+              },
+              {
+                "letter": "B",
+                "text": "Selling the exact same product as the competitors sell"
+              },
+              {
+                "letter": "C",
+                "text": "Selling only to a niche in the market"
+              },
+              {
+                "letter": "D",
+                "text": "Offering only services and not products"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word addressing in line 15 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "focusing on"
+              },
+              {
+                "letter": "B",
+                "text": "calling on"
+              },
+              {
+                "letter": "C",
+                "text": "giving up"
+              },
+              {
+                "letter": "D",
+                "text": "staying away from"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word demonstrate in Eine 7 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "felt"
+              },
+              {
+                "letter": "B",
+                "text": "created"
+              },
+              {
+                "letter": "C",
+                "text": "removed"
+              },
+              {
+                "letter": "D",
+                "text": "shown"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -38,6 +38,8 @@ services:
     volumes:
       - ./backend:/app
       - hieng_m2:/root/.m2
+      - ./CD1:/app/CD1:ro
+      - ./CD2:/app/CD2:ro
     depends_on:
       postgres:
         condition: service_healthy

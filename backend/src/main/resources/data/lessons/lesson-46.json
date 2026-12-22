@@ -1,0 +1,635 @@
+{
+  "lessonId": 46,
+  "title": "Doctor's Office",
+  "audioUrl": "/api/exercises/lessons/46/audio",
+  "photoUrl": "/images/lessons/lesson-46.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "annually",
+      "appointment",
+      "assessment",
+      "diagnosing",
+      "effective",
+      "instruments",
+      "manage",
+      "preventing",
+      "recommend",
+      "record",
+      "refer",
+      "serious"
+    ],
+    "passage": "Sooner or later, everyone needs to go to the doctor's office. In fact, it's in your best interest to see your doctor at least {{1}} The better he or she knows you and your health, the more {{2}} your doctor can be. Most people need help in {{3}} routine medical problems they are experiencing, such as symptoms of colds and the flu, allergies, rashes, and earaches. Other times, people visit a doctor for help in {{4}} health problems from ever occurring, through lowering their risk of heart attack or stroke by dieting or exercising. When you arrive for your {{5}}, the doctor's office staff will have ready a {{6}} of ail your visits, so that the doctor has a complete reference of your health. The visit will begin with an {{7}} of your general health and a discussion of any problems that concern you. The doctors may use a variety of {{8}} to get a closer look at you. The doctor will {{9}} your problem and {{10}} a treatment plan. The doctor may prescribe medication, {{11}} you to a specialist more experienced in treating your condition, or order tests to gain more information. In {{12}} cases, he or she may send you to the hospital for care.",
+    "answers": {
+      "1": "annually",
+      "2": "effective",
+      "3": "diagnosing",
+      "4": "preventing",
+      "5": "appointment",
+      "6": "record",
+      "7": "assessment",
+      "8": "instruments",
+      "9": "manage",
+      "10": "recommend",
+      "11": "refer",
+      "12": "serious"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/46/audio",
+      "photoUrl": "/images/lessons/lesson-46.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the doctor recommend that the man do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Research diagnostic methods"
+            },
+            {
+              "letter": "B",
+              "text": "Visit patients"
+            },
+            {
+              "letter": "C",
+              "text": "See a specialist"
+            },
+            {
+              "letter": "D",
+              "text": "Check into the best hospital"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When does the doctor say that the man should do this?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "This afternoon"
+            },
+            {
+              "letter": "B",
+              "text": "Before 10:00"
+            },
+            {
+              "letter": "C",
+              "text": "This month"
+            },
+            {
+              "letter": "D",
+              "text": "In ten months"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man ask the doctor to give him?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "An appointment"
+            },
+            {
+              "letter": "B",
+              "text": "A new diagnosis"
+            },
+            {
+              "letter": "C",
+              "text": "A special treatment"
+            },
+            {
+              "letter": "D",
+              "text": "A copy of his record. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What kind of job is being advertised?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Doctor"
+            },
+            {
+              "letter": "B",
+              "text": "Office manager"
+            },
+            {
+              "letter": "C",
+              "text": "Director"
+            },
+            {
+              "letter": "D",
+              "text": "Office assistant"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How can someone apply for this job?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Send in a résumé"
+            },
+            {
+              "letter": "B",
+              "text": "Make an appointment"
+            },
+            {
+              "letter": "C",
+              "text": "Telephone the office"
+            },
+            {
+              "letter": "D",
+              "text": "Submit records"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is a benefit of the job?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "An annual doctor's appointment"
+            },
+            {
+              "letter": "B",
+              "text": "Three weeks of vacation a year"
+            },
+            {
+              "letter": "C",
+              "text": "A yearly salary raise"
+            },
+            {
+              "letter": "D",
+              "text": "Health insurance"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) He's diagnosing a patient.\n(B) He's making an appointment to play golf.\n(C) He's recommending a restaurant.\n(D) He's playing a musical instrument.\nPart 2: Question—Response\nNumber 2.\nWhat is the most effective way to prevent heart\ndisease?\n(A) Yes, I feel at ease.\n(B) He was born with a heart defect.\nDiet and exercise are the best way.\nNumber 3.\nWhat is that instrument for?\n(A) No, I only use three instruments.\n(B) It's for listening to your heart.\n(C) Yes, I used it before.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[W] I'm recommending that you see a specialist at the\nuniversity hospital for another test.\n[MI That sounds serious. Am 1 0K?\n[W] Don't worry. I often refer patients to specialists who\nhave more experience than I do with the latest\ndiagnostic methods. But you should make your\nappointment soon, before the end of this month, if\npossible.\n[Mj I'll call today. You'll give me a copy of my medical\nrecord to take with me, won't you, Doctor?\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nDr. Sato's office has an opening for an experienced\noffice manager. Responsibilities include keeping track of\nthe doctor's appointments, managing patients' medical\nand insurance records, and overseeing the work of two\noffice assistants who answer the phones and make\nappointments. The successful candidate will be an\neffective organizer and have a serious attitude. Previous\nexperience in a doctor's office is required. Benefits\ninclude competitive salary and three weeks vacation\nannually. Please send a résumé and two letters of\nrecommendation to Dr. Sato before the first of next\nmonth."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Luckily, the test results show no damage from the accident",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "assess"
+            },
+            {
+              "letter": "B",
+              "text": "assessment"
+            },
+            {
+              "letter": "C",
+              "text": "assessing"
+            },
+            {
+              "letter": "D",
+              "text": "assessable"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "This is not an easy _____ to make without the benefit of numerous test results",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "diagnosis"
+            },
+            {
+              "letter": "B",
+              "text": "diagnose"
+            },
+            {
+              "letter": "C",
+              "text": "diagnostic"
+            },
+            {
+              "letter": "D",
+              "text": "diagnosed"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The most effective way to treat illness is to it from ever occurring",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "prevention"
+            },
+            {
+              "letter": "B",
+              "text": "preventable"
+            },
+            {
+              "letter": "C",
+              "text": "preventing"
+            },
+            {
+              "letter": "D",
+              "text": "prevent"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Gabriela did not consistently follow her doctor's and her condition did not improve",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "recommendations"
+            },
+            {
+              "letter": "B",
+              "text": "recommendable"
+            },
+            {
+              "letter": "C",
+              "text": "recommended"
+            },
+            {
+              "letter": "D",
+              "text": "recommending"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Jane's doctor asked her to _____ everything she ate for a week",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "records"
+            },
+            {
+              "letter": "B",
+              "text": "record"
+            },
+            {
+              "letter": "C",
+              "text": "recording"
+            },
+            {
+              "letter": "D",
+              "text": "recorded"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Public health officials are just now realizing the of this disease",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "seriousness"
+            },
+            {
+              "letter": "B",
+              "text": "serious"
+            },
+            {
+              "letter": "C",
+              "text": "seriously"
+            },
+            {
+              "letter": "D",
+              "text": "series"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Welcome to the office of Dr. Shaw. The following office policies are in effect.\n— Please check in with the receptionist when you arrive. If you were given a referral, please tell the receptionist the\nname of the doctor who 16 you.\n— We recognize that sometimes you must cancel your appointment. Cancellations must be made 24 hours ahead of\ntime or you will 17 a missed appointment fee.\n— Please don't call us to find out the results of _l_a_ tests. We will call you when the results are ready.\n— Effective January 1, all bills must be paid in fulf at the time of your visit. We accept all major credit cards.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "will refer"
+              },
+              {
+                "letter": "B",
+                "text": "did refer"
+              },
+              {
+                "letter": "C",
+                "text": "referred"
+              },
+              {
+                "letter": "D",
+                "text": "refers"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "assess"
+              },
+              {
+                "letter": "B",
+                "text": "assessed"
+              },
+              {
+                "letter": "C",
+                "text": "be assessed"
+              },
+              {
+                "letter": "D",
+                "text": "be assessing"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "diagnostically"
+              },
+              {
+                "letter": "B",
+                "text": "diagnostic"
+              },
+              {
+                "letter": "C",
+                "text": "diagnosed"
+              },
+              {
+                "letter": "D",
+                "text": "diagnose"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "294 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following article.\nCaring for Your Health\nYour health is one of your most valuable so caring for it properly is very important. Regular visits to the\ndoctor can help prevent any health problems from becoming serious, You should visit your doctor annually if you\nare in good health. If you have certain health conditions or if your doctor recommends it, you may need more\nfrequent appointments.\nIt is important to have a doctor you can trust. The best way to find one is to get a recommendation from a frustworthy person such as a friend or relative. Call to make an appointment several weeks or even a month ahead of\näme, When you call, you can also ask a few questions about the docto€s backgound, such as which university he\ngot his degree from and how long he has been practicing in the area. You will also want to find out which hospital the doctor is affiliated with. When you arrive for your appointment, make sure you bring a copy of your medicaJ records with you.\nWhen you meet with the doctor, you will want to ask him what his approach to treatment is and what diagnostic\ntools he uses. This way you can find out something about his skills, as well as whether or not he is a person you\ncan talk to and feel comfortable with. Also, take a look around the office. Is it comfortable and organized? Do\nthe instru_ments look clean and well-maintained?\nIf your appointment goes well and you feel comfortable with the doctor, then don't forget to make an appointment for your next physical before you leave the office. If you have any doubts, look around for another doctor.\nHaving a good doctor is an essential part of your health care plan."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who is this article for?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Patients"
+              },
+              {
+                "letter": "B",
+                "text": "Doctors"
+              },
+              {
+                "letter": "C",
+                "text": "Hospital staff"
+              },
+              {
+                "letter": "D",
+                "text": "Medical equipment salespeople"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How often should a healthy person visit the doctor?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Once a month"
+              },
+              {
+                "letter": "B",
+                "text": "Twice a month"
+              },
+              {
+                "letter": "C",
+                "text": "Once a year"
+              },
+              {
+                "letter": "D",
+                "text": "Twice a year"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the best way to find a good doctor?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Look in the phone book"
+              },
+              {
+                "letter": "B",
+                "text": "Call the hospital"
+              },
+              {
+                "letter": "C",
+                "text": "Go to a university"
+              },
+              {
+                "letter": "D",
+                "text": "Ask a friend"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word records in the second paragraph, line 6 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "plans"
+              },
+              {
+                "letter": "B",
+                "text": "documents"
+              },
+              {
+                "letter": "C",
+                "text": "descriptions"
+              },
+              {
+                "letter": "D",
+                "text": "instructions"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word instruments in the third paragraph, line 4 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "equipment"
+              },
+              {
+                "letter": "B",
+                "text": "furniture"
+              },
+              {
+                "letter": "C",
+                "text": "environment"
+              },
+              {
+                "letter": "D",
+                "text": "clothing"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}

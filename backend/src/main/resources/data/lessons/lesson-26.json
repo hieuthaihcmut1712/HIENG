@@ -1,0 +1,635 @@
+{
+  "lessonId": 26,
+  "title": "Property and Departments",
+  "audioUrl": "/api/exercises/lessons/26/audio",
+  "photoUrl": "/images/lessons/lesson-26.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "adjacent",
+      "collaboration",
+      "concentrate",
+      "conducive",
+      "disruptive",
+      "hampered",
+      "inconsiderate",
+      "lobby",
+      "move up",
+      "open to",
+      "opting",
+      "scrutinized"
+    ],
+    "passage": "The layout of any office has an important influence on the atmosphere and operations in the company. The shipping department most likely will not be located next to the customer service department. The noise would be too {{1}} Likewise, locating a kitchen {{2}} to the {{3}} would be {{4}} for office visitors and clients. The marketing department is often situated close to the sales department due to their\n\nnecessary {{5}} Employee productivity may be {{6}} or improved by the arrangement of workers and departments. Employees vie for corner offices as they {{7}} the corporate ladder. They want to be accessible to top management, but not so close that everything that they do is {{8}} At the same time, many companies are {{9}} for open work spaces versus traditional offices. Open spaces are more {{10}} to team projects, where employees interact freely. However, some employees feel that such an environment makes it difficult to {{11}} Employees Imow under which conditions they work the best. If employers are willing to listen and are {{12}} suggestions, they can take advantage of office space and help employees to realize their full potential.",
+    "answers": {
+      "1": "disruptive",
+      "2": "adjacent",
+      "3": "lobby",
+      "4": "inconsiderate",
+      "5": "collaboration",
+      "6": "hampered",
+      "7": "move up",
+      "8": "scrutinized",
+      "9": "opting",
+      "10": "conducive",
+      "11": "concentrate",
+      "12": "open to"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/26/audio",
+      "photoUrl": "/images/lessons/lesson-26.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man think of the current lobby?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "People conduct a lot of conversations there"
+            },
+            {
+              "letter": "B",
+              "text": "It's quite pleasant"
+            },
+            {
+              "letter": "C",
+              "text": "More people should use it"
+            },
+            {
+              "letter": "D",
+              "text": "It's not a good piace for conversations"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What might be disruptive to the business?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Loud conversations in the lobby"
+            },
+            {
+              "letter": "B",
+              "text": "Remodeling work"
+            },
+            {
+              "letter": "C",
+              "text": "The need to scrutinize plans"
+            },
+            {
+              "letter": "D",
+              "text": "A heavy workload"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the new lobby be finished?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "This afternoon"
+            },
+            {
+              "letter": "B",
+              "text": "In two weeks"
+            },
+            {
+              "letter": "C",
+              "text": "Next month"
+            },
+            {
+              "letter": "D",
+              "text": "In four months. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is this talk about?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "How to encourage collaboration"
+            },
+            {
+              "letter": "B",
+              "text": "How to increase productivity"
+            },
+            {
+              "letter": "C",
+              "text": "How to concentrate"
+            },
+            {
+              "letter": "D",
+              "text": "How to design an office"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the problem with a large, open office?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It isn't conducive to collaboration"
+            },
+            {
+              "letter": "B",
+              "text": "It doesn't include options"
+            },
+            {
+              "letter": "C",
+              "text": "Work is easily disrupted"
+            },
+            {
+              "letter": "D",
+              "text": "It isn't adjacent to a lobby"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Why is it important to have a large work room?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To allow staff members to work together"
+            },
+            {
+              "letter": "B",
+              "text": "To maintain a high level of activity"
+            },
+            {
+              "letter": "C",
+              "text": "To increase concentration"
+            },
+            {
+              "letter": "D",
+              "text": "To have a more attractive design"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\nThey're scrutinizing the drawings.\n(B) They're moving up the ladder.\n(C) They're concentrating on the pathway.\n(D) They're working in the street.\nPart 2: Question—Response\nNumber 2.\nWhere is your new office?\n(A) It's adjacent to the lobby.\n(B) i moved up to a new position.\nI'm open to it.\nNumber 3.\nIs your boss open to new ideas?\n(A) Yes, I like to keep the window open.\n(B) Yes, it opens early every day.\n(C) Yes, she always listens to my proposals.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] I hear the remodeling of the office lobby will start\nsoon. I hope the new lobby ends up more conducive to\nconversation than our current lobby is.\n[W] I've spent a lot of time scrutinizing the plans for the\nnew lobby, and I'm quite pleased. I think it will be\neverything you hope for.\n[MI Good. And I hope the remodeling work doesn't take\ntoo long. I am afraid it will be disruptive to our business.\n[WI It shouldn't take more than a few weeks. It will be\nfinished by the middle of next month.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nThe design of an office can contribute a great deal to\nemployee productivity. It is important to plan your office\nspace so that it is conducive to collaboration, yet at the\nsame time allows staff members to concentrate on their\nwork. Many companies opt for a design that includes\nseveral smaller offices adjacent to a lobby rather than\none large one, as they find the level of activity in an\nopen office is often disruptive to work. At the same time,\nit is also important to include at least one larger work\nroom so that staff members can work collaboratively.\nSuch spaces would be used for meetings, team work on\nprojects, and the like."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The data entry clerk is so accustomed to working by herself that I really doubt if she is capable of on this project",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "collaborated"
+            },
+            {
+              "letter": "B",
+              "text": "collaborating"
+            },
+            {
+              "letter": "C",
+              "text": "collaborator"
+            },
+            {
+              "letter": "D",
+              "text": "collaborates"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Sue always _____ so hard on her work that she forgets where she is",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "concentrated"
+            },
+            {
+              "letter": "B",
+              "text": "concentrates"
+            },
+            {
+              "letter": "C",
+              "text": "concentration"
+            },
+            {
+              "letter": "D",
+              "text": "concentrating"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The constant flow of traffic by the researcher's desk proved to be very",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "disruptive"
+            },
+            {
+              "letter": "B",
+              "text": "disrupts"
+            },
+            {
+              "letter": "C",
+              "text": "disruption"
+            },
+            {
+              "letter": "D",
+              "text": "disrupted"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The employee lounge is for everyone's enjoyment so please don't use it",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "inconsiderate"
+            },
+            {
+              "letter": "B",
+              "text": "inconsiderateness"
+            },
+            {
+              "letter": "C",
+              "text": "inconsiderately"
+            },
+            {
+              "letter": "D",
+              "text": "inconsideration"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Some people always _____ for the easy way out",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "opt"
+            },
+            {
+              "letter": "B",
+              "text": "option"
+            },
+            {
+              "letter": "C",
+              "text": "optional"
+            },
+            {
+              "letter": "D",
+              "text": "options"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After close _____ of the options, the managers chose an advertising company to do ail the publicity for the new campaign",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "scrutinize"
+            },
+            {
+              "letter": "B",
+              "text": "scrutinizing"
+            },
+            {
+              "letter": "C",
+              "text": "scrutiny"
+            },
+            {
+              "letter": "D",
+              "text": "scrutable"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Notice\nIn order to maintain a professional office environment that is 16 to work, all staff members are asked to observe\nthe following guidelines.\n• Be —11— of your coworkers. When using an open work area, do not speak in loud voices or turn on radios.\n• Our clients are important. Do not disrupt your coworkers when they are meeting with clients.\n• Remember that the lobby is the first place our clients see when they enter the office. Please —I-a— by doing your\nbest to keep this area clean and neat.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "optional"
+              },
+              {
+                "letter": "B",
+                "text": "conducive"
+              },
+              {
+                "letter": "C",
+                "text": "inscrutable"
+              },
+              {
+                "letter": "D",
+                "text": "collaborative"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "consideration"
+              },
+              {
+                "letter": "B",
+                "text": "considerately"
+              },
+              {
+                "letter": "C",
+                "text": "considerate"
+              },
+              {
+                "letter": "D",
+                "text": "consider"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "can cooperate"
+              },
+              {
+                "letter": "B",
+                "text": "to cooperate"
+              },
+              {
+                "letter": "C",
+                "text": "cooperating"
+              },
+              {
+                "letter": "D",
+                "text": "cooperate"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "166 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following memo.\nMemo\nTo: All omee staff\nFrom: P. Windermere, Office Manager\nParking situation\nAs you may be aware, starting next week, the parking\ngarage will be closed for repairs to the upper level due\nto damage caused by the heav rains last month.\nThere wil be no parking allowed on any level of the\ngarage while the repairs are taking place, as parked\ncars may hamper the work. Cars parked in the garage\nwill be towed at the owners expense. W%.ile the\ngarage is closed, you may opt to park on the street or\nin the lot adjacent to the building. Remember that it\nis a private lot and a fee x,vill be charged. I realize that\nthe parking options will be limited, and I am open to\nany suggestions for solutions to this parking situation\nthat any of you may have. Unfortunately, the repair\nwork will take more than a few weeks. We cannot\nexpect the garage to open again until two months\nfrom now. In the meantime, I thank you for your\ncooperation."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Why will the garage be closed?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "tt needs repairs"
+              },
+              {
+                "letter": "B",
+                "text": "The fees are too high"
+              },
+              {
+                "letter": "C",
+                "text": "Its parking options are limited"
+              },
+              {
+                "letter": "D",
+                "text": "Street parking is better"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What will happen to cars that are parked in the garage?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "They will be charged a fee"
+              },
+              {
+                "letter": "B",
+                "text": "They will be repaired"
+              },
+              {
+                "letter": "C",
+                "text": "They will be towed"
+              },
+              {
+                "letter": "D",
+                "text": "They will be used for work"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "When wili the garage reopen?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "In a week"
+              },
+              {
+                "letter": "B",
+                "text": "In just a few weeks"
+              },
+              {
+                "letter": "C",
+                "text": "In a month"
+              },
+              {
+                "letter": "D",
+                "text": "In two months"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word hamper in line 6 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "allow"
+              },
+              {
+                "letter": "B",
+                "text": "interfere"
+              },
+              {
+                "letter": "C",
+                "text": "encourage"
+              },
+              {
+                "letter": "D",
+                "text": "contribute"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word adjacent in line 9 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "distant"
+              },
+              {
+                "letter": "B",
+                "text": "underneath"
+              },
+              {
+                "letter": "C",
+                "text": "next to"
+              },
+              {
+                "letter": "D",
+                "text": "across from"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

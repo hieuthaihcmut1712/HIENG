@@ -1,0 +1,635 @@
+{
+  "lessonId": 19,
+  "title": "Invoices",
+  "audioUrl": "/api/exercises/lessons/19/audio",
+  "photoUrl": "/images/lessons/lesson-19.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "charges",
+      "compiled",
+      "customer",
+      "discount",
+      "efficient",
+      "estimated",
+      "imposed",
+      "mistake",
+      "order",
+      "promptly",
+      "rectified",
+      "terms"
+    ],
+    "passage": "Mail-order companies need to have an {{1}} process for invoicing and billing customers. When a customer places an {{2}} a list of items must be {{3}} and an invoice generated. The invoice will list the items purchased, along with the cost of each item, and the quantity desired. {{4}} that will be incurred in shipping the items to the {{5}} are also added to the invoice. Sometimes shipping charges are simply {{6}} based on the weight or value of the items ordered. The invoice also shows the {{7}} of payment. Payment is usually due within 30 days. Extra charges are often {{8}} on overdue accounts. Many companies also offer a small {{9}} if invoices are paid promptly. Sometimes items get damaged or lost in transit, or customers discover that the wrong items have been shipped by {{10}} They will usually call the company to have the problem {{11}} Such complaints should be dealt with {{12}} If an item is missing, a replacement will be sent, usually at no additional charge to the customer.",
+    "answers": {
+      "1": "efficient",
+      "2": "order",
+      "3": "compiled",
+      "4": "charges",
+      "5": "customer",
+      "6": "estimated",
+      "7": "terms",
+      "8": "imposed",
+      "9": "discount",
+      "10": "mistake",
+      "11": "rectified",
+      "12": "promptly"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/19/audio",
+      "photoUrl": "/images/lessons/lesson-19.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What do they need to order?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Computers"
+            },
+            {
+              "letter": "B",
+              "text": "Temporary workers"
+            },
+            {
+              "letter": "C",
+              "text": "Order forms"
+            },
+            {
+              "letter": "D",
+              "text": "Office supplies"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man ask the woman to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Compile a list"
+            },
+            {
+              "letter": "B",
+              "text": "Clean the supply closet"
+            },
+            {
+              "letter": "C",
+              "text": "Read the invoice carefully"
+            },
+            {
+              "letter": "D",
+              "text": "Write a check"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the woman place the order?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Before noon"
+            },
+            {
+              "letter": "B",
+              "text": "Tonight"
+            },
+            {
+              "letter": "C",
+              "text": "Tomorrow"
+            },
+            {
+              "letter": "D",
+              "text": "Tuesday. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the topic of the talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Late payments"
+            },
+            {
+              "letter": "B",
+              "text": "Billing customers"
+            },
+            {
+              "letter": "C",
+              "text": "Immediate payment"
+            },
+            {
+              "letter": "D",
+              "text": "Discounts"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How does immediate payment benefit the company?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The company doesn't have to use collections agencies"
+            },
+            {
+              "letter": "B",
+              "text": "The company doesn't have to charge late fees"
+            },
+            {
+              "letter": "C",
+              "text": "The company gains customers"
+            },
+            {
+              "letter": "D",
+              "text": "The company doesn't have to send a bill to the customer. the best response"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How much do immediate payments save per project?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "4 percent"
+            },
+            {
+              "letter": "B",
+              "text": "14 percent"
+            },
+            {
+              "letter": "C",
+              "text": "15 percent"
+            },
+            {
+              "letter": "D",
+              "text": "50 percent"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) She's looking over the orders.\n(B) She's talking to the customers.\n(C) She's ordering more paper by phone.\n(D) She's asking a clerk for a discount.\nPart 2: Question—Response\nNumber 2.\nWhy were there so many mistakes in yesterday's\norders?\n(A) We had two temps working here.\n(B) Seven mistakes.\n(C) Because we improved our system.\nNumber 3.\nHow much was the discount?\n(A) I've compiled the data.\n(B) They placed the order.\n(C) Fifteen percent.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] I've compiled a list of office supplies we need to\norder immediately. The order should go out as soon as\npossible as these are essential items.\n[WI Dont worry. I'll deal with it promptly.\n[M] Please check the supply room before you send out\nthe order, just to be sure I didn't make any mistakes.\nAnd when you receive the invoice, check it over\ncarefully to make sure all the charges are accurate.\n[W] Relax. I'll take care of everything efficiently. Ili\ncheck the supply closet today and send the order out\nfirst thing tomorrow, and I'll make sure all the charges\non the invoice are right.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nAccording to the terms of payment, a customer is\neligible for a discount only if the entire invoice is paid\nupon completion of service. Up-front payment is much\nmore efficient because we don't have to bill the\ncustomer. Also, as soon as we receive payment, it\nbecomes capital. We estimate that up-front payments\nsave us about fifteen percent for each project. This is a\nsignificant amount of money for the company. Therefore,\nit is greatly to our advantage to encourage up-front\npayment as much as we possibly can."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "After we have _____ all of the necessary documents, we will begin our analysis of the data",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "compile"
+            },
+            {
+              "letter": "B",
+              "text": "compiled"
+            },
+            {
+              "letter": "C",
+              "text": "compiling"
+            },
+            {
+              "letter": "D",
+              "text": "compilation"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Though he worked very _____ with machines and figures, he was slow and awkward with customers and coworkers",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "efficient"
+            },
+            {
+              "letter": "B",
+              "text": "efficiently"
+            },
+            {
+              "letter": "C",
+              "text": "efficiency"
+            },
+            {
+              "letter": "D",
+              "text": "efficacy"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Although _____ expenses works well when applying for a contract, clients appreciate itemization on their invoices",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "estimate"
+            },
+            {
+              "letter": "B",
+              "text": "estimator"
+            },
+            {
+              "letter": "C",
+              "text": "estimated"
+            },
+            {
+              "letter": "D",
+              "text": "estimation"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The customers usually pay their invoices promptly in order to avoid the _____ of late charges",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "imposed"
+            },
+            {
+              "letter": "B",
+              "text": "imposingly"
+            },
+            {
+              "letter": "C",
+              "text": "impose"
+            },
+            {
+              "letter": "D",
+              "text": "imposition"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The customer was angry at the _____ on her invoice",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "mistakes"
+            },
+            {
+              "letter": "B",
+              "text": "mistaken"
+            },
+            {
+              "letter": "C",
+              "text": "mistakable"
+            },
+            {
+              "letter": "D",
+              "text": "mistaking"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The client would appreciate it if the invoice could be sent _____ so he can pay it before the end of the fiscal year",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "promptly"
+            },
+            {
+              "letter": "B",
+              "text": "promptness"
+            },
+            {
+              "letter": "C",
+              "text": "prompted"
+            },
+            {
+              "letter": "D",
+              "text": "prompt"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Invoices are an essential part of any business and should be given their due attention. Without invoices, after all, a\nbusiness would not receive payment for services rendered. The 16 of the invoice must be stated clearly, that is,\nthe customer needs to know exactly what he is being charged for and when the payment is due. If a customer\ndiscovers a mistake on the invoice, it should be rectified as soon as possible. If a final charge is much greater than\nthe original estimate, the reason for this should be explained as clearly and simply as possible on the invoice. Some\nbusinesses —17— a late fee on late payments. In such cases, this must also be made clear on the invoice. Finally,\nthe invoice must be sent to the customer —18— in order to encourage timely payment.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "terms"
+              },
+              {
+                "letter": "B",
+                "text": "orders"
+              },
+              {
+                "letter": "C",
+                "text": "discounts"
+              },
+              {
+                "letter": "D",
+                "text": "compilations"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "imposition"
+              },
+              {
+                "letter": "B",
+                "text": "imposing"
+              },
+              {
+                "letter": "C",
+                "text": "imposter"
+              },
+              {
+                "letter": "D",
+                "text": "impose"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "prompt"
+              },
+              {
+                "letter": "B",
+                "text": "prompter"
+              },
+              {
+                "letter": "C",
+                "text": "promptly"
+              },
+              {
+                "letter": "D",
+                "text": "promptness"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "120 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following invoice and letter.\nClary Closets November 15, 20—\n\"Making your world more organized.\"\nClary Closets\nInvoice 18 North Main Street\nChester, VT\nTo: Millicent Pensky\n752 Monfrose Avenue Dear Ms. Clary,\nProctorville, VT\nI am writing to dispute the charges on the invoice I\nDate: November 10, 20— recently received from your company. The invoice\ncontained several mistakes. First, I was told that I\nInitial consultation fee $ 75 would not be charged an initial consultaäon fee if I\nOrganizing four closets $ 800 decided to use your services. Since I did go ahead and\nSupplies $ 225 hire you to organize my closets, I should not have to\npay this fee. Second, the final charge for organizing\nTotal due $1100 my four closets was $250 higher than the ori$nal estimate. I think this is too much and that I should be\nThank you for doing business with us. charged no more than the original estimate. Finally, I\nwas charged for supplies that you ordered without my\nPlease pay by November 30. A 10 percent late fee will authorization. I could have obtained these same supbe imposed on late payments. plies myself at a lower price. Since I did not authorize\nthis charge, I think I should pay a lower price for the\nsupplies.\nI chose Clary Closets to organize my closets because\nseveral of my friends and business associates have\nbeen satisfied customers of yours. However, I find it\ndiffcult to believe that an organizing business can be\nso inemcient when it comes to invoices. Please recti$•'\nthese mistakes and send me a corrected invoice\npromptly.\nSincerely,\nMillicent Pensky"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What did Ms. Pensky hire Ms. Clary to do?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Write invoices"
+              },
+              {
+                "letter": "B",
+                "text": "Collect fees"
+              },
+              {
+                "letter": "C",
+                "text": "Organize closets"
+              },
+              {
+                "letter": "D",
+                "text": "Buy supplies"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "According to the terms of the invoice, how much will Ms. Pensky owe if she pays on December 1?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "$110"
+              },
+              {
+                "letter": "B",
+                "text": "$1100"
+              },
+              {
+                "letter": "C",
+                "text": "$1110"
+              },
+              {
+                "letter": "D",
+                "text": "$1210"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How much was the original estimate?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "$250"
+              },
+              {
+                "letter": "B",
+                "text": "$550"
+              },
+              {
+                "letter": "C",
+                "text": "$800"
+              },
+              {
+                "letter": "D",
+                "text": "$850"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word ordered in line 11 of the letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "bought"
+              },
+              {
+                "letter": "B",
+                "text": "used"
+              },
+              {
+                "letter": "C",
+                "text": "borrowed"
+              },
+              {
+                "letter": "D",
+                "text": "enjoyed"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word rectify in line 20 of the letter is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "explain"
+              },
+              {
+                "letter": "B",
+                "text": "calculate"
+              },
+              {
+                "letter": "C",
+                "text": "fix"
+              },
+              {
+                "letter": "D",
+                "text": "see"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  }
+}

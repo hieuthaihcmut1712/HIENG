@@ -1,0 +1,635 @@
+{
+  "lessonId": 42,
+  "title": "Theater",
+  "audioUrl": "/api/exercises/lessons/42/audio",
+  "photoUrl": "/images/lessons/lesson-42.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "action",
+      "approach",
+      "audience",
+      "created",
+      "dialogue",
+      "elements",
+      "experiences",
+      "occurs",
+      "performance",
+      "rehearsal",
+      "reviews",
+      "setl out"
+    ],
+    "passage": "Many people find nothing as exciting as an evening of live theater. The theater combines great works of literature written for the stage, the talents of great actors, and the efforts of hundreds of skilled artisans who work to create a mood. This mood, {{1}} by the actors, director, and playwright with the supporting {{2}} of sets, lighting, and costumes, is what makes a theatrical {{3}} magical. When the curtain goes up, this magic {{4}} right before your eyes. The director of a play will {{5}} the work from his or her own artistic perspective. Each director has a different vision and this shapes how he or she directs the movement or {{6}} between the characters. Directors use not only their theatrical training, but real-life experiences to create a meaningful, realistic evening. Actors also bring their own artistic and personal {{7}} to their work. This is why every staging of a play is unique. Plays construct another world before your eyes. Ordinary words turn into meaningful {{8}} Costumes and sets can be realistic or symbolic. Everything in a play looks easy, but it takes many weeks of {{9}} to get everything in place. Watching a play from the {{10}} is great fun. To find out if a play is good, look for {{11}} in the newspapers or ask friends. When plays are really popular, the available seats can fill up quickly and the play will {{12}}",
+    "answers": {
+      "1": "created",
+      "2": "elements",
+      "3": "performance",
+      "4": "occurs",
+      "5": "approach",
+      "6": "action",
+      "7": "experiences",
+      "8": "dialogue",
+      "9": "rehearsal",
+      "10": "audience",
+      "11": "reviews",
+      "12": "setl out"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/42/audio",
+      "photoUrl": "/images/lessons/lesson-42.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When did the review appear in the newspaper?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Today"
+            },
+            {
+              "letter": "B",
+              "text": "Yesterday"
+            },
+            {
+              "letter": "C",
+              "text": "Four weeks ago"
+            },
+            {
+              "letter": "D",
+              "text": "Five weeks ago"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the woman say about the play?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She has heard that it is funny"
+            },
+            {
+              "letter": "B",
+              "text": "Tickets are still on sale"
+            },
+            {
+              "letter": "C",
+              "text": "It got a bad review"
+            },
+            {
+              "letter": "D",
+              "text": "The dialogue is hard to understand"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What did the woman do last Friday?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She wrote a review"
+            },
+            {
+              "letter": "B",
+              "text": "She won a prize"
+            },
+            {
+              "letter": "C",
+              "text": "She saw a performance"
+            },
+            {
+              "letter": "D",
+              "text": "She bought tickets. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When can a performance of Romeo and Juliet be seen?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Today"
+            },
+            {
+              "letter": "B",
+              "text": "On Thursday afternoon"
+            },
+            {
+              "letter": "C",
+              "text": "On Sunday morning"
+            },
+            {
+              "letter": "D",
+              "text": "On Thursday evening"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How can you get tickets to the play?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Call the Shakespeare Organization"
+            },
+            {
+              "letter": "B",
+              "text": "Call 656-9025"
+            },
+            {
+              "letter": "C",
+              "text": "Write to the theater"
+            },
+            {
+              "letter": "D",
+              "text": "Order them by e-mail"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where can reviews of the play be read?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In a newspaper"
+            },
+            {
+              "letter": "B",
+              "text": "On a web site"
+            },
+            {
+              "letter": "C",
+              "text": "In a magazine"
+            },
+            {
+              "letter": "D",
+              "text": "At the theater"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "tapescript": "Part 1 : Photo\nNumber 1. Look at the picture marked number 1\n(A) The dancer is rehearsing for a performance.\n(B) The audience is entering the theater.\nThe reviewer is watching the action.\n(D) The actor is approaching the musician.\nPart 2: Question—Response\nNumber 2.\nDo you think tickets will sell out quickly?\n(A) Yes, they'll sell them at the box office.\n(B) Yes, it's a very popular play.\n(C) Yes, I'll tell them about the tickets.\nNumber 3.\nHow long did the performance last?\n(A) No, it was first.\n(B) It was very well-done.\n(C) About an hour and a half.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] Did you read the review of the new musical comedy\nin yesterday's paper?\n[VV) Yes, it sounds great, doesn't it? They say the\ncharming dialogue among the characters is very tunny.\nWould you like to see it?\n[M) Yes, but I've heard the tickets are sold out for the\nentire five-week run. I can't believe it.\n[W] Weil, that often occurs when a play is really great.\nAnd, I have a surprise for you. I already got tickets. I\ncalled the theater last Friday and got them. We're going\nto see the Sunday afternoon performance.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nAudiences can't stop talking about the Shakespeare\nTheater's production of Romeo and Juliet. Reviewers\nhave praised the director's creative new approach to\nthis timeless story. Shouldn't you see it for yourself?\nPerformances are at eight o'clock Thursday through\nSunday evenings and at two o'clock on Saturday and\nSunday afternoons. Order your tickets by e-mail:\ntickets@shakespeare.org. Call 656-9025 for prices and\nother information, or visit our web site at\nwww.shakespeare.org to read play reviews. Tickets are\nexpected to sell out quickly, so order yours today. See\nRomeo and Juliet and experience the magic of live\ntheater."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The director's creativity showed in everything from her _____ to the literary quality of the play to the costumes and sets",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "approaching"
+            },
+            {
+              "letter": "B",
+              "text": "approach"
+            },
+            {
+              "letter": "C",
+              "text": "approachable"
+            },
+            {
+              "letter": "D",
+              "text": "approachability"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Edward is a very talented _____ although he can't sing or dance well at all",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "actor"
+            },
+            {
+              "letter": "B",
+              "text": "acts"
+            },
+            {
+              "letter": "C",
+              "text": "action"
+            },
+            {
+              "letter": "D",
+              "text": "acting"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "As your director, I call upon you to bring your life into your role",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "experienced"
+            },
+            {
+              "letter": "B",
+              "text": "experiencing"
+            },
+            {
+              "letter": "C",
+              "text": "experiential"
+            },
+            {
+              "letter": "D",
+              "text": "experience"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I am not _____ enough to work in the theater, but I certainly enjoy attending it",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "create"
+            },
+            {
+              "letter": "B",
+              "text": "creativeness"
+            },
+            {
+              "letter": "C",
+              "text": "creative"
+            },
+            {
+              "letter": "D",
+              "text": "creativity"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I look forward to the annual _____ of The Nutcracker ballet",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "performance"
+            },
+            {
+              "letter": "B",
+              "text": "performer"
+            },
+            {
+              "letter": "C",
+              "text": "perform"
+            },
+            {
+              "letter": "D",
+              "text": "performable"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "There isn't much time left to _____ before the play opens",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "rehearsals"
+            },
+            {
+              "letter": "B",
+              "text": "rehearse"
+            },
+            {
+              "letter": "C",
+              "text": "rehearsing"
+            },
+            {
+              "letter": "D",
+              "text": "rehearsed"
+            }
+          ],
+          "answer": "B"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "To: _____ Jack Sprague\nFrom: Sabrina Clark\nSubject: Play\nHi Jack,\nI just saw that play that opened recently at the City Theater. You really ought to see it, too. I know you would enjoy\nthe experience. The play combines _1_6_ from both comedy and drama, so it's funny, but it also has an important\nmessage. Some people say this play is boring because there isn't a lot of action, but I think the —17— is very\ncreative. The actors say some really funny lines. The whole performance is superb; you can tell that the actors\nrehearsed a long time before the play opened. You should call the theater today to get a ticket because they will\nprobably sell —IL soon. Let me know how you like the play.\nSabrina",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "elements"
+              },
+              {
+                "letter": "B",
+                "text": "elemental"
+              },
+              {
+                "letter": "C",
+                "text": "elementally"
+              },
+              {
+                "letter": "D",
+                "text": "elementary"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "analogue"
+              },
+              {
+                "letter": "B",
+                "text": "prologue"
+              },
+              {
+                "letter": "C",
+                "text": "dialogue"
+              },
+              {
+                "letter": "D",
+                "text": "catalogue"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "up"
+              },
+              {
+                "letter": "B",
+                "text": "out"
+              },
+              {
+                "letter": "C",
+                "text": "from"
+              },
+              {
+                "letter": "D",
+                "text": "down"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "268 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following theater review.\nAudiences have waited a long time for the opening\nof the play Dusk to Dawn at the City Theater.\nUnfortunately, the long wait only adds to the disappointment of seeing a mediocre play. It is an\nuncomf()rtable experience from start to finish. The\naction is slow and the dialogue boring. The performance by most of the cast is awkward and, on the\nnight I attended at least, many of the actors förgot\ntheir lines. They obviously did not rehearse\nenough before opening night. The plot is trite.\nTheatergoers Irad been told to expect a fresh\napproach to the age-old boy-meets-girl romance\nstory. Instead, we get a story that is dull enough to\ndrive one to tears. Although the play is relatively\nshort—under two hours—the performance is so\ntedious it seems to drag on for three or four hours.\nThe audience Inade an audible sigh of relief when\nthe final curtain dropped. Rather than the predicted sold out performances, I expect that the play\nwill close very shortly. Unfortunately, the producers invested a lot of money in this play, which they\nare not likely to get back. My advice to would-be\ntheatergoers: spend the weekend at the movies\ninstead."
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the reviewer's opinion of the play?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It's very sad"
+              },
+              {
+                "letter": "B",
+                "text": "It's boring"
+              },
+              {
+                "letter": "C",
+                "text": "It's too short"
+              },
+              {
+                "letter": "D",
+                "text": "It's romantic"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How long is the play?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Less than two hours"
+              },
+              {
+                "letter": "B",
+                "text": "Exactly two hours"
+              },
+              {
+                "letter": "C",
+                "text": "Three hours"
+              },
+              {
+                "letter": "D",
+                "text": "Four hours"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does the reviewer predict about the play?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The performances will be sold out"
+              },
+              {
+                "letter": "B",
+                "text": "The producers will make a lot of money"
+              },
+              {
+                "letter": "C",
+                "text": "The play will be made into a movie"
+              },
+              {
+                "letter": "D",
+                "text": "The play will close in a short time"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word experience in line 5 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "act"
+              },
+              {
+                "letter": "B",
+                "text": "wait"
+              },
+              {
+                "letter": "C",
+                "text": "event"
+              },
+              {
+                "letter": "D",
+                "text": "seat"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word rehearse in line 9 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "plan"
+              },
+              {
+                "letter": "B",
+                "text": "sleep"
+              },
+              {
+                "letter": "C",
+                "text": "memorize"
+              },
+              {
+                "letter": "D",
+                "text": "practice"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

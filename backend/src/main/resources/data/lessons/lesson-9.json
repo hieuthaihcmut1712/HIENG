@@ -1,0 +1,635 @@
+{
+  "lessonId": 9,
+  "title": "Electronics",
+  "audioUrl": "/api/exercises/lessons/9/audio",
+  "photoUrl": "/images/lessons/lesson-9.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "disks",
+      "facilitated",
+      "networks",
+      "popular",
+      "processing",
+      "replace",
+      "revolutionize",
+      "sharply",
+      "skills",
+      "software",
+      "storage",
+      "technical"
+    ],
+    "passage": "By the mid-1980s, virtually ail U.S. businesses owned at least one computer. Prices of computers declined {{1}} over the next few years, resulting in a surge in popularity. At the same time, offices started to rely on {{2}} which {{3}} the sharing and processing of data. Such data {{4}} was made possible by improvements in both the hardware and software industries. More recently, data storage {{5}} have undergone their own revolution. Because of {{6}} advancements, the {{7}} capacity of a compact disc increased significantly. In addition, manufacturers of {{8}} offer competitive upgrades to {{9}} competitors' products. Virtually all office workers today are trained in the most {{10}} word processing software. Computers repeatedly {{11}} the workplace, and everyone, no matter how accomplished he or she is with other {{12}} needs to stay abreast of major trends in computer development.",
+    "answers": {
+      "1": "sharply",
+      "2": "networks",
+      "3": "facilitated",
+      "4": "processing",
+      "5": "disks",
+      "6": "technical",
+      "7": "storage",
+      "8": "software",
+      "9": "replace",
+      "10": "popular",
+      "11": "revolutionize",
+      "12": "skills"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/9/audio",
+      "photoUrl": "/images/lessons/lesson-9.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why can't the woman retrieve her file?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "She doesn't know how"
+            },
+            {
+              "letter": "B",
+              "text": "She forgot its name"
+            },
+            {
+              "letter": "C",
+              "text": "It was accidentally deleted"
+            },
+            {
+              "letter": "D",
+              "text": "She can't remember where it's stored"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why does she need the file?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "To do her accounts"
+            },
+            {
+              "letter": "B",
+              "text": "To report the news"
+            },
+            {
+              "letter": "C",
+              "text": "To finish her proposal"
+            },
+            {
+              "letter": "D",
+              "text": "To get information about a store"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What does the man suggest the woman should",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Figure it out herself"
+            },
+            {
+              "letter": "B",
+              "text": "Let him help her"
+            },
+            {
+              "letter": "C",
+              "text": "Improve her skills"
+            },
+            {
+              "letter": "D",
+              "text": "Get help from the IT department. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the speaker's opinion of the process of downloading software?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Anyone can do it"
+            },
+            {
+              "letter": "B",
+              "text": "It requires technical skills"
+            },
+            {
+              "letter": "C",
+              "text": "It's easiest if you download from a remote server"
+            },
+            {
+              "letter": "D",
+              "text": "It's time-consuming"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the intended audience for this talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Computer technicians"
+            },
+            {
+              "letter": "B",
+              "text": "Network managers"
+            },
+            {
+              "letter": "C",
+              "text": "New computer users"
+            },
+            {
+              "letter": "D",
+              "text": "Software writers. the best response"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What will the listeners do next?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Look at a chart"
+            },
+            {
+              "letter": "B",
+              "text": "Turn on their computers"
+            },
+            {
+              "letter": "C",
+              "text": "Connect to the Internet"
+            },
+            {
+              "letter": "D",
+              "text": "Type a web address"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\n(A) The calculators are stored in the closet.\n(B) The computers are linked by a network.\n(C) The technician is replacing a part.\n(D) The worker is reading the software manual.\nPart 2: Question—Response\nNumber 2.\nHow long will it take to replace the hard drive?\n(A) Hard drives are expensive.\n(B) Our technicians have the skills, don't worry.\n(C) A few hours.\nNumber 3.\nCan you understand the technical section?\n(A) That's good advice, thanks.\n(B) I hope so—I'm the technician.\n(C) On page thirteen.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[WI Unfortunately, I dont have the skills to retrieve this\nfile, and I really need it. I was counting on using it to\ncomplete my project proposal.\n[MI Maybe I can help you out. I'm new at this too, but I\ndo know a few things. Are your files stored on the\nnetwork?\n[W] No, they're stored on the company ftp site.\n[MJ Yes, there's a special process you have to use, but\nI'm not sure t can figure it out. You'd better ask\nsomeone in the IT department to help you.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nDownloading software is a simple process. You can\ndownload a file from a remote server, or you can simply\ndownload it from the company network. Once you've\ndone it, you'll see how easy the process is. It really\ntakes no technical skills and, indeed, everyday folks\ndo it every day. Today we are going to practice\ndownloading software from a web site. To facilitate the\nprocess, I have outlined the steps here on this chart. if\nyou get lost, just look up here and follow the steps.\nTechnically speaking, this is a very simple process.\nNow, you all have your computers tumed on and\nconnected to the Intemet, right? Then the next thing\nyou'll do is type in the following web address."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ of the new computer network was apparent among the employees after only a few months",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "popular"
+            },
+            {
+              "letter": "B",
+              "text": "popularize"
+            },
+            {
+              "letter": "C",
+              "text": "popularity"
+            },
+            {
+              "letter": "D",
+              "text": "population"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We will _____ all of our outdated software with the newest versions",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "replacement"
+            },
+            {
+              "letter": "B",
+              "text": "replaced"
+            },
+            {
+              "letter": "C",
+              "text": "replaceable"
+            },
+            {
+              "letter": "D",
+              "text": "replace"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "There is a _____ approach to software design integration that all the big software developers are currently learning",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "revolutionized"
+            },
+            {
+              "letter": "B",
+              "text": "revolutionary"
+            },
+            {
+              "letter": "C",
+              "text": "revolution"
+            },
+            {
+              "letter": "D",
+              "text": "revolt"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "While Fabio's _____ with computers surpasses the technicians, he is unable to communicate his personal needs to the office manager",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "skill"
+            },
+            {
+              "letter": "B",
+              "text": "skilled"
+            },
+            {
+              "letter": "C",
+              "text": "skillful"
+            },
+            {
+              "letter": "D",
+              "text": "skillfully"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The hard disk can _____ up to 25 gigabytes of data",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "stores"
+            },
+            {
+              "letter": "B",
+              "text": "storage"
+            },
+            {
+              "letter": "C",
+              "text": "store"
+            },
+            {
+              "letter": "D",
+              "text": "storing"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The newspaper article on the development of new fiber-optic cables was so full of _____ language that nobody could understand it",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "technical"
+            },
+            {
+              "letter": "B",
+              "text": "technically"
+            },
+            {
+              "letter": "C",
+              "text": "technicality"
+            },
+            {
+              "letter": "D",
+              "text": "technique"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Computer technology has brought about a 16 in the workplace. Now employees all around the country do all or\npart of their jobs from home. This phenomenon is called telecommuting and has been made possible by the\nwidespread use of the internet. Telecommuting has become ______(17)______ among employees, although the reactions of\nemployers are mixed. Some like telecommuting and some don't. But most agree that it facilitates work for employees\nwho live at a distance from the worksite. Telecommuting enables companies to keep skilled employees who move out\nof the area or who have family obligations that require them to stay close to home. ______(18)______ the regular nine-to-five\noffice job? Probably not entirely, but we are sure to see more and more of it in the future.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "revolted"
+              },
+              {
+                "letter": "B",
+                "text": "revolution"
+              },
+              {
+                "letter": "C",
+                "text": "revolutionary"
+              },
+              {
+                "letter": "D",
+                "text": "revolutionize"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "sharp"
+              },
+              {
+                "letter": "B",
+                "text": "technical"
+              },
+              {
+                "letter": "C",
+                "text": "popular"
+              },
+              {
+                "letter": "D",
+                "text": "replaceable"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It replaces"
+              },
+              {
+                "letter": "B",
+                "text": "It witl replace"
+              },
+              {
+                "letter": "C",
+                "text": "Will it replace"
+              },
+              {
+                "letter": "D",
+                "text": "Will it be replaced by"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "56 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two e-mails.\nTo: mary@acme.com fred@acme.com\nFrom: fred@acme.com From: mary@acme.com\nSubject: software training Subject: re: software training\nMary, Fred,\nAs you Imow, we have decided to replace our old soft- I have written up a schedule that will facilitate the\nware •Mth a new program that will facilitate our work training process. There will be eight weekly training\nbetter. Although the new software is not technically sessions all together. Since we have four departments,\ndifficult to use, it is significantly different from our old the easiest way is to send one person from each\nsoftware. The enüre staff will need to be trained to department to each training session duH.ng the first\nuse it. Of course, not everyone can attend a training month. Of course it will be a different person each\nsession together, because we need some staff memweek. We can repeat the process during the second\nbers to be in the office at an times. The trainer sugmonth for the follow up sessions. This way everyone\ngests that each person attend one training session and will have a chance to develop their sldlls on the new\none follow-up session. The sessions will last three to software. I am attaching a copy of the schedule.\nfour hours each. The trainer can be here once a week. Please let me Imow what you diink.\nPlease develop a training schedule so that everyone\ncan be trained over the next two months. Thank you. Mary\nFred"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is true about the new software?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "It's difficult to use"
+              },
+              {
+                "letter": "B",
+                "text": "It's very different from the old software"
+              },
+              {
+                "letter": "C",
+                "text": "It requires many months of training"
+              },
+              {
+                "letter": "D",
+                "text": "It's very expensive"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Which staff members will be trained to use the new software?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Just one from each department"
+              },
+              {
+                "letter": "B",
+                "text": "Fred and Mary only"
+              },
+              {
+                "letter": "C",
+                "text": "Only four of them"
+              },
+              {
+                "letter": "D",
+                "text": "All of them"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How many training sessions will each person attend?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "One"
+              },
+              {
+                "letter": "B",
+                "text": "Two"
+              },
+              {
+                "letter": "C",
+                "text": "Four"
+              },
+              {
+                "letter": "D",
+                "text": "Eight"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word skills in line 9 of the second e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "abilities"
+              },
+              {
+                "letter": "B",
+                "text": "opportunities"
+              },
+              {
+                "letter": "C",
+                "text": "tasks"
+              },
+              {
+                "letter": "D",
+                "text": "ideas"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word replace in line 1 of the first e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "sell"
+              },
+              {
+                "letter": "B",
+                "text": "change"
+              },
+              {
+                "letter": "C",
+                "text": "keep"
+              },
+              {
+                "letter": "D",
+                "text": "locate"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  }
+}

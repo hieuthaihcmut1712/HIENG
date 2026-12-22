@@ -1,0 +1,635 @@
+{
+  "lessonId": 24,
+  "title": "Taxes",
+  "audioUrl": "/api/exercises/lessons/24/audio",
+  "photoUrl": "/images/lessons/lesson-24.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "calculated",
+      "deadline",
+      "filed",
+      "fill out",
+      "gave up",
+      "joint",
+      "owe",
+      "penalized",
+      "prepares",
+      "refund",
+      "spouse",
+      "withhold"
+    ],
+    "passage": "Every year, my wife gathers all of our pay stubs and expense reports and {{1}} to fill out our tax forms. She tries to finish them in March, well before the April 15th {{2}} It's a time-consuming process. There are receipts to find, records to organize, and forms to {{3}} When we first got married, we {{4}} separate returns. But now she marks me as her {{5}} and files the {{6}} retum. It saves us money and saves me time! My wife is very proud of her accuracy. The government has never sent the forms back with corrections. For several years now, we have received a {{7}} But this year, she {{8}} the numbers over and over again and found we had not paid enough taxes throughout the year. She didnt want to {{9}} any money. Finally, she {{10}} and sent in our check. Actually, it was my fault. I had changed jobs and didn't ask my employer to {{11}} enough money from my paychecks. I'm just glad we found and corrected the mistake before we got {{12}}",
+    "answers": {
+      "1": "prepares",
+      "2": "deadline",
+      "3": "fill out",
+      "4": "filed",
+      "5": "spouse",
+      "6": "joint",
+      "7": "refund",
+      "8": "calculated",
+      "9": "owe",
+      "10": "gave up",
+      "11": "withhold",
+      "12": "penalized"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/24/audio",
+      "photoUrl": "/images/lessons/lesson-24.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Who usually prepares the man's taxes?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "The man"
+            },
+            {
+              "letter": "B",
+              "text": "His wife"
+            },
+            {
+              "letter": "C",
+              "text": "The man and his wife together"
+            },
+            {
+              "letter": "D",
+              "text": "An accountant"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When did the man file his taxes last year?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "One month before the deadline"
+            },
+            {
+              "letter": "B",
+              "text": "Two months before the deadline"
+            },
+            {
+              "letter": "C",
+              "text": "One month after the deadline"
+            },
+            {
+              "letter": "D",
+              "text": "Two months after the deadline"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "What is the penalty for missing the deadline?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "1 percent"
+            },
+            {
+              "letter": "B",
+              "text": "2 percent"
+            },
+            {
+              "letter": "C",
+              "text": "9 percent"
+            },
+            {
+              "letter": "D",
+              "text": "10 percent. best answer"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Who is the speaker?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "A tax preparer"
+            },
+            {
+              "letter": "B",
+              "text": "A government tax agent"
+            },
+            {
+              "letter": "C",
+              "text": "A tax filer"
+            },
+            {
+              "letter": "D",
+              "text": "An employer"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "When can the refund check be expected?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In eighteen weeks"
+            },
+            {
+              "letter": "B",
+              "text": "Before six weeks"
+            },
+            {
+              "letter": "C",
+              "text": "In four weeks"
+            },
+            {
+              "letter": "D",
+              "text": "In ten weeks at the latest"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What does the speaker offer to do?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Calculate the amount to withhold from the paycheck"
+            },
+            {
+              "letter": "B",
+              "text": "Make an arrangement with the employer"
+            },
+            {
+              "letter": "C",
+              "text": "Show the listener a fee schedule"
+            },
+            {
+              "letter": "D",
+              "text": "Send in the tax payment"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked number 1.\n(A) She's filling out a form.\n(B) She's preparing dinner.\n(C) She's filing her nails.\n(D) She's calculating the total.\nPart 2: Question—Response\nNumber 2.\nHow much do I owe?\nAbout 125 dollars.\n(B) I own two cars.\n(C) I paid what I owed.\nNumber 3.\nWhen do I have to file my income taxes?\n(A) It's only about a mile from here.\n(B) We received an incoming fax.\n(C) The deadline is April 15th.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] I'm no good with numbers, so my spouse usually\nfiles our taxes. She does all the calculations and fills out\nthe forms.\nIWI You're lucky, then. I usually have to pay an\naccountant to prepare my taxes, and even then I\nsometimes miss the deadline.\n[MI I did that once. Last year was the one time I filed\nour taxes, but I did it two months after the deadline and\nhad to pay a huge penalty.\nIWI Yes, the penalty.is ten percent of what you owe,\nisn't it? I guess that's why your spouse is the one who\nusually files your taxes.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nYou will be getting a refund check of four hundred sixty\ndollars, and you can expect to receive it in eight to ten\nweeks. While I know that it's nice to get a refund check,\nI always tell my clients that it's better for you/ finances\nto avoid overpaying taxes in the first place. If you'd like,\nI can do some calculations which will show exactly how\nmuch you should ask your employer to withhold from\nyour check in the future, and I'd only charge a small fee\nfor this service."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "According to my _____ we owe a lot of money in taxes this year",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "calculations"
+            },
+            {
+              "letter": "B",
+              "text": "calculated"
+            },
+            {
+              "letter": "C",
+              "text": "calculators"
+            },
+            {
+              "letter": "D",
+              "text": "calculate"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Those _____ on my desk contain all the information we'll need for preparing our taxes",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "filed"
+            },
+            {
+              "letter": "B",
+              "text": "files"
+            },
+            {
+              "letter": "C",
+              "text": "file"
+            },
+            {
+              "letter": "D",
+              "text": "filing"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "It is usually advantageous for spouses to file their income taxes",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "joints"
+            },
+            {
+              "letter": "B",
+              "text": "jointly"
+            },
+            {
+              "letter": "C",
+              "text": "joint"
+            },
+            {
+              "letter": "D",
+              "text": "jointed"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We didn't know we had to claim the interest from our savings account and were _____ for the error",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "penalize"
+            },
+            {
+              "letter": "B",
+              "text": "penalizing"
+            },
+            {
+              "letter": "C",
+              "text": "penalty"
+            },
+            {
+              "letter": "D",
+              "text": "penalized"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The _____ of the forms took much less time than we expected",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "preparatory"
+            },
+            {
+              "letter": "B",
+              "text": "preparation"
+            },
+            {
+              "letter": "C",
+              "text": "prepared"
+            },
+            {
+              "letter": "D",
+              "text": "prepares"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "I didn't overpay my taxes this year so I didnt get a",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "refunded"
+            },
+            {
+              "letter": "B",
+              "text": "refundable"
+            },
+            {
+              "letter": "C",
+              "text": "refund"
+            },
+            {
+              "letter": "D",
+              "text": "refunds"
+            }
+          ],
+          "answer": "C"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "Smith & Johnson\nTax Preparation\nWe take away the headaches of tax time.\n—16— your own taxes can be frustrating and often leads to costly errors in calculations. Are you ready to give up\ntrying to fill —17— your tax forms on your own? Smiti & Johnson Tax Preparation can help youl\nPeople who use professional tax preparers get larger refunds and avoid _lß_ for underpayment and missed\ndeadlines.\nMake tax time easier. Call us today. You owe it to yourself.",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Prepare"
+              },
+              {
+                "letter": "B",
+                "text": "To prepare"
+              },
+              {
+                "letter": "C",
+                "text": "Preparing"
+              },
+              {
+                "letter": "D",
+                "text": "Preparation"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "in"
+              },
+              {
+                "letter": "B",
+                "text": "up"
+              },
+              {
+                "letter": "C",
+                "text": "out"
+              },
+              {
+                "letter": "D",
+                "text": "through"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "pennants"
+              },
+              {
+                "letter": "B",
+                "text": "penalties"
+              },
+              {
+                "letter": "C",
+                "text": "penumbras"
+              },
+              {
+                "letter": "D",
+                "text": "peninsulas"
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "152 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following letter.\nApril 1, 20—\nMr. Roger Earnshaw\n2943 Northern Boulevard\nNew Orange, NH\nDear Mr. Earnshaw,\nEnclosed are your completed tax forms, which I have prepared for you at your request. I am sorry to report that you\nnot receive the $500 refund that you expected. Instead, my calculations show that you owe $450 in taxes, as well as an\nadditional penalty of $45 for underpayment of toces. The reason for this is that you and your spouse have chosen not to\nfile your tææs jointly this year. You may want to reconsider this for the future since, as you can see, it is more costly for\nmarried couples to file separately. If you and your spouse wish to continue to file separately, you may want to ask your\nemployer to withhold a greater amount from your paychecks so that you don't end up owing money again next year. This\nwill be even more important if you get the salary increase that you have been hoping for.\nWrite out a check for the taxes that you still owe and the penalty and mail it together with your tax forms before the\nApril 15 deadline. Please let me know if I can be of any further assistance.\nSincerely,\nKathleen O'Hara\nCPA"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "Who wrote the letter?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "A tax agent"
+              },
+              {
+                "letter": "B",
+                "text": "A tu preparer"
+              },
+              {
+                "letter": "C",
+                "text": "Mr. Earnshaw's spouse"
+              },
+              {
+                "letter": "D",
+                "text": "Mr. Earnshaw's employer"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What is the total amount that Mr. Earnshaw owes?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "$45"
+              },
+              {
+                "letter": "B",
+                "text": "$450"
+              },
+              {
+                "letter": "C",
+                "text": "$495"
+              },
+              {
+                "letter": "D",
+                "text": "$500"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does Ms. O'Hara recommend to Mr. Earnshaw to improve his tax situation?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Get married"
+              },
+              {
+                "letter": "B",
+                "text": "File separately"
+              },
+              {
+                "letter": "C",
+                "text": "Ask for a salary increase"
+              },
+              {
+                "letter": "D",
+                "text": "Withhold more from his checks"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word jointly in line 4 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "together"
+              },
+              {
+                "letter": "B",
+                "text": "apart"
+              },
+              {
+                "letter": "C",
+                "text": "on time"
+              },
+              {
+                "letter": "D",
+                "text": "finally"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word deadline in line 9 is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "holiday"
+              },
+              {
+                "letter": "B",
+                "text": "schedule"
+              },
+              {
+                "letter": "C",
+                "text": "anniversary"
+              },
+              {
+                "letter": "D",
+                "text": "due date"
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    }
+  }
+}

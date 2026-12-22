@@ -1,0 +1,635 @@
+{
+  "lessonId": 5,
+  "title": "Conferences",
+  "audioUrl": "/api/exercises/lessons/5/audio",
+  "photoUrl": "/images/lessons/lesson-5.jpg",
+  "cloze": {
+    "instruction": "Choose the word that best completes each blank in the passage.",
+    "wordBank": [
+      "accommodate",
+      "arrangements",
+      "associations",
+      "attending",
+      "get in touch",
+      "hotd",
+      "location",
+      "overcrowded",
+      "register",
+      "select",
+      "sessions",
+      "take part in"
+    ],
+    "passage": "Many {{1}} and organizations hold annual conferences so that their members can {{2}} with each other and {{3}} educational programs. When planning a conference, event coordinators try to have a variety of {{4}} so people {{5}} can {{6}} a workshop or meeting that best suits their needs. When making {{7}} for a conference, they look for a site that will {{8}} all their needs. The site should be able to {{9}} the number of people expected to attend, without the meeting rooms being {{10}}. Good event coordinators tour the site before making a final decision because brochures cannot show all the necessary details. Having meetings in a fun {{11}} can really encourage people to {{12}} for the meeting.",
+    "answers": {
+      "1": "associations",
+      "2": "get in touch",
+      "3": "take part in",
+      "4": "sessions",
+      "5": "attending",
+      "6": "select",
+      "7": "arrangements",
+      "8": "accommodate",
+      "9": "hotd",
+      "10": "overcrowded",
+      "11": "location",
+      "12": "register"
+    }
+  },
+  "miniTest": {
+    "totalQuestions": 23,
+    "listeningTotal": 9,
+    "readingTotal": 14,
+    "listening": {
+      "audioUrl": "/api/exercises/lessons/5/audio",
+      "photoUrl": "/images/lessons/lesson-5.jpg",
+      "questions": [
+        {
+          "number": 1,
+          "part": "listening",
+          "toeicPart": 1,
+          "prompt": "Look at the photo and choose the statement that best describes what you see.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Statement (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Statement (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Statement (C)"
+            },
+            {
+              "letter": "D",
+              "text": "Statement (D)"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 2,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "part": "listening",
+          "toeicPart": 2,
+          "prompt": "Listen to the question and choose the best response.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Response (A)"
+            },
+            {
+              "letter": "B",
+              "text": "Response (B)"
+            },
+            {
+              "letter": "C",
+              "text": "Response (C)"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 4,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "Why are they having difficulty arranging a site for the conference?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "It's a busy time of year"
+            },
+            {
+              "letter": "B",
+              "text": "They procrastinated"
+            },
+            {
+              "letter": "C",
+              "text": "Their group is large"
+            },
+            {
+              "letter": "D",
+              "text": "The coordinator has been sick"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 5,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "When will the conference take place?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "At the end of this month"
+            },
+            {
+              "letter": "B",
+              "text": "Next month"
+            },
+            {
+              "letter": "C",
+              "text": "At the end of this year"
+            },
+            {
+              "letter": "D",
+              "text": "Next year"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 6,
+          "part": "listening",
+          "toeicPart": 3,
+          "prompt": "How many people do they expect at the conference?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Two hundred"
+            },
+            {
+              "letter": "B",
+              "text": "Four hundred"
+            },
+            {
+              "letter": "C",
+              "text": "Five hundred"
+            },
+            {
+              "letter": "D",
+              "text": "Ten hundred. best answer"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 7,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "What is the topic of the talk?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Accommodating disabled people"
+            },
+            {
+              "letter": "B",
+              "text": "Legal responsibility for off-site events"
+            },
+            {
+              "letter": "C",
+              "text": "Arranging conferences"
+            },
+            {
+              "letter": "D",
+              "text": "Preparing convention catalogs"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "Where are the speakers?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "In a hospital"
+            },
+            {
+              "letter": "B",
+              "text": "Off site"
+            },
+            {
+              "letter": "C",
+              "text": "At a party"
+            },
+            {
+              "letter": "D",
+              "text": "At a convention center. the best response"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "number": 9,
+          "part": "listening",
+          "toeicPart": 4,
+          "prompt": "How should attendees request a special interpreter?",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "By asking for one at the time of registration"
+            },
+            {
+              "letter": "B",
+              "text": "By getting in touch with the head of the facility"
+            },
+            {
+              "letter": "C",
+              "text": "By registering ahead of the other attendees"
+            },
+            {
+              "letter": "D",
+              "text": "By requesting one when they arrive at a session"
+            }
+          ],
+          "answer": "A"
+        }
+      ],
+      "tapescript": "Part 1: Photo\nNumber 1. Look at the picture marked Number 1.\nThe attendees are registering at the desk.\n(B) The organizers are selecting a podium.\nThe banquet room is overcrowded.\n(D) The participants are attending a session.\nPart 2: Question—Response\nNumber 2.\nHow many will attend the conference?\n(A) On Thursday.\n(B) At least one hundred folks.\n(C) We've made the arrangements.\nNumber 3.\nWas the room overcrowded?\n(A) No, the crowd waited.\n(B) That, and hot, too.\n(C) The room was number two hundred twelve.\nPart 3: Conversation\nNumbers 4 through 6 relate to the following\nconversation.\n[M] Has the committee selected a site for our\nconference next year?\nIWI Not yet. It's difficult to find a site that can\naccommodate a group of our size. We dont want our\nsessions to be overcrowded.\n[M] That's true. And if our projections are correct, we\ncan expect around 500 people to attend. But we need to\nhave a site selected by the end of next month.\nIWI We have some possibilities in mind. Well know\nsoon if any of them will work out.\nPart 4: Talk\nQuestions 7 through 9 relate to the following\nrecording.\nAll conference facilities need to provide reasonable\naccommodation for people with disabilities. Disabled\nindividuals need to be able to take part in every session\nthat is being offered. In case a session is held in an offsite location, we are not responsible for providing\naccommodation. But for any event held at our facility,\nwe need to make the necessary arrangements for\ndisabled participants. Most areas of our facility are\nhandicapped accessible, but in some situations we need\nto make further accommodations. For example,\nconference planners are asked to get in touch with us\nahead of time if any attendees wit' require special\ninterpreters for the hearing impaired. To facilitate this,\nconference planners usually ask attendees to request\ninterpreters at the time that they register for the\nconference."
+    },
+    "reading": {
+      "part5": [
+        {
+          "number": 10,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The banquet room could _____ up to 750 for dinner",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "accommodated"
+            },
+            {
+              "letter": "B",
+              "text": "accommodate"
+            },
+            {
+              "letter": "C",
+              "text": "accommodation"
+            },
+            {
+              "letter": "D",
+              "text": "accommodating"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 11,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "Helen made the final _____ for use of the conference room with the hotel's general manager",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "arranging"
+            },
+            {
+              "letter": "B",
+              "text": "arrange"
+            },
+            {
+              "letter": "C",
+              "text": "arrangement"
+            },
+            {
+              "letter": "D",
+              "text": "arranged"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "For most people, Samco is _____ with computer chip production",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "associate"
+            },
+            {
+              "letter": "B",
+              "text": "associated"
+            },
+            {
+              "letter": "C",
+              "text": "associating"
+            },
+            {
+              "letter": "D",
+              "text": "association"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "number": 13,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "We expect that fewer guests wilt _____ the evening gala",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "attend"
+            },
+            {
+              "letter": "B",
+              "text": "attending"
+            },
+            {
+              "letter": "C",
+              "text": "attention"
+            },
+            {
+              "letter": "D",
+              "text": "attendance"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 14,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "The association's members were asked to for the special session welt in advance because space in the lecture hall was limited",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "register"
+            },
+            {
+              "letter": "B",
+              "text": "registration"
+            },
+            {
+              "letter": "C",
+              "text": "registering"
+            },
+            {
+              "letter": "D",
+              "text": "registrar"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "number": 15,
+          "part": "reading",
+          "toeicPart": 5,
+          "prompt": "By adding more class _____ , the staff was able to please more members",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "select"
+            },
+            {
+              "letter": "B",
+              "text": "selective"
+            },
+            {
+              "letter": "C",
+              "text": "selecting"
+            },
+            {
+              "letter": "D",
+              "text": "selections"
+            }
+          ],
+          "answer": "D"
+        }
+      ],
+      "part6": {
+        "instruction": "Choose the word or phrase that best completes each blank in the passage.",
+        "passage": "All members of the Countywide Small Business Owners Association are invited to take part in our annual conference,\nto be held on March 31 at the Grand Hotel in Marysville.\nThe conference begins at 8:30 A.M. with an address by this year's guest, Cynthia Quinn, owner of Designs by Cynthia,\nInc., and winner of numerous business and community awards. Morning small group sessions begin at 9:30.\nAttendees can —16— from a variety of session topics including Financing Your New Business; Selecting the Best\nLocation; and Formulas for Success. Lunch will be served at 12:30, followed by afternoon small group sessions at\n2:00.\nThis is the Association's most popular event, so ______(17)______ early to assure your place. Fill out the form below and send\nit to the Association Secretary by March I. To arrange overnight _l_a_ at the Grand Hotel, get in touch with the hotel\nreservations clerk at 498-1231. Mention the conference _____ (B) must register\nin order to get a special discount price. _____ (C) registering\n(D) register",
+        "questions": [
+          {
+            "number": 16,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (16).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "select"
+              },
+              {
+                "letter": "B",
+                "text": "selection"
+              },
+              {
+                "letter": "C",
+                "text": "selective"
+              },
+              {
+                "letter": "D",
+                "text": "selectively"
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (17).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "will register 18. accommodate"
+              },
+              {
+                "letter": "B",
+                "text": "accommodating"
+              },
+              {
+                "letter": "C",
+                "text": "accommodations"
+              },
+              {
+                "letter": "D",
+                "text": "accommodates"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 18,
+            "part": "reading",
+            "toeicPart": 6,
+            "prompt": "Choose the best word or phrase for blank (18).",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "accommodate"
+              },
+              {
+                "letter": "B",
+                "text": "accommodating"
+              },
+              {
+                "letter": "C",
+                "text": "accommodations"
+              },
+              {
+                "letter": "D",
+                "text": "accommodates"
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      "part7": {
+        "instruction": "Read the passage(s) and choose the best answer to each question.",
+        "passages": [
+          "30 600 ESSENTIAL WORDS FOR THE TOEIC TEST\nQuestions 19—23 refer to the following two e-mails.\nTo: Max Sullivan To: Martha Reynolds\nFrom: Martha Reynolds From: Max Sullivan\nSubj: Conference Subj: Re: Conference\nMax, Martha,\nI have been working on the for our In regard to selecting a location for the conference, I\nupcoming conference. I've looked into the City think the Convenåon Center is better than the\nConvention Center, and I think it is the most conve- Mayfield Hotel. The hotel is much too small.\nnient location. It is close to public transportation and Remember, we plan to hold at least five sessions at a\nhotels. The accommodaäons are also excellent. The time. We couldn't do that at the hotel. We expect\nrooms are large, and we can reserve up to ten meetmore people to take part in the convenåon this year,\ning rooms. However, the price is almost 50% more so it is important to have a space that can accommothan we agreed we could spend. The other choice is date everyone. About the price, I think we can\nthe Mayfield Hotel. Mmy associations bold their conrearrange budget a bit in order to be able to pay\nventions there. It is a nice place, and the price is reafor it. So go ahead and reserve the space at the\nsonable. However, it is not close to the subway. Also, Convenåon Center.\nit is much smaller than the Convention Center. I think\nwe could only get three meeting rooms. Would that be Max\nenough? Please get in touch with me today to let me\nwhat you think. I need to reserve a place soon.\nMartha"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What are these e-mails about?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The date of the conference"
+              },
+              {
+                "letter": "B",
+                "text": "The conference site"
+              },
+              {
+                "letter": "C",
+                "text": "The topics of the conference sessions"
+              },
+              {
+                "letter": "D",
+                "text": "The number of conference attendees"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 20,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "How many meeting rooms will they need?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "Only three"
+              },
+              {
+                "letter": "B",
+                "text": "At least five"
+              },
+              {
+                "letter": "C",
+                "text": "Up to ten"
+              },
+              {
+                "letter": "D",
+                "text": "Almost 50"
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "number": 21,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "What does Max prefer about the Convention Center?",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "The price"
+              },
+              {
+                "letter": "B",
+                "text": "The location"
+              },
+              {
+                "letter": "C",
+                "text": "The size"
+              },
+              {
+                "letter": "D",
+                "text": "The people"
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "number": 22,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The words get in touch in line 14 of the first e-mail are closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "offer"
+              },
+              {
+                "letter": "B",
+                "text": "discuss"
+              },
+              {
+                "letter": "C",
+                "text": "provide"
+              },
+              {
+                "letter": "D",
+                "text": "contact"
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "number": 23,
+            "part": "reading",
+            "toeicPart": 7,
+            "prompt": "The word selecting in line 1 of the second e-mail is closest in meaning to",
+            "choices": [
+              {
+                "letter": "A",
+                "text": "choosing"
+              },
+              {
+                "letter": "B",
+                "text": "reserving"
+              },
+              {
+                "letter": "C",
+                "text": "comparing"
+              },
+              {
+                "letter": "D",
+                "text": "seeking"
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    }
+  }
+}
